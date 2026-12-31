@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/residence/tex/film_paused.png" id="1_mmind"]
+
+[resource]
+resource_name = "arch_screen_paused"
+albedo_color = Color(0.01, 0.01, 0.01, 1)
+roughness = 0.2
+emission_enabled = true
+emission_energy_multiplier = 2.4
+emission_texture = ExtResource("1_mmind")

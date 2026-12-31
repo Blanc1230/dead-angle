@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/shaders/arch_ground.gdshader" id="1_oae31"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="2_8otmt"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/moss_c.webp" id="3_i5uuy"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/moss_n.webp" id="4_skaf2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mulch_c.webp" id="5_hc0s5"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mulch_n.webp" id="6_0jp2d"]
+
+[resource]
+resource_name = "arch_garden_ground"
+render_priority = 0
+shader = ExtResource("1_oae31")
+shader_parameter/soil_c = ExtResource("5_hc0s5")
+shader_parameter/soil_n = ExtResource("6_0jp2d")
+shader_parameter/moss_c = ExtResource("3_i5uuy")
+shader_parameter/moss_n = ExtResource("4_skaf2")
+shader_parameter/mask = ExtResource("2_8otmt")
+shader_parameter/moss_amount = null
+shader_parameter/moss_tint = null

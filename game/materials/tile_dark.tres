@@ -1,0 +1,30 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_grid.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/stoneware_c.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/stoneware_n.webp" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="6"]
+
+[resource]
+resource_name = "tile_dark"
+shader = ExtResource("1")
+shader_parameter/tex_c = ExtResource("2")
+shader_parameter/tex_n = ExtResource("3")
+shader_parameter/mask_macro = ExtResource("4")
+shader_parameter/mask_wear = ExtResource("5")
+shader_parameter/mask_detail = ExtResource("6")
+shader_parameter/tile = Vector2(1.6, 1.6)
+shader_parameter/cell = Vector2(0.6, 0.6)
+shader_parameter/joint = 0.003
+shader_parameter/joint_color = Color(0.1216, 0.1216, 0.1216, 1)
+shader_parameter/joint_depth = 0.4
+shader_parameter/bevel = 0.0012
+shader_parameter/cell_tone = 0.08
+shader_parameter/cell_tilt = 0.003
+shader_parameter/macro_tone = 0.06
+shader_parameter/detail_normal = 0.12
+shader_parameter/dust = 0.15
+shader_parameter/grime = 0.1
+metadata/surface = &"tile"

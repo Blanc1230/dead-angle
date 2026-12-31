@@ -1,0 +1,31 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_layered.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/paint_metal_c.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/paint_metal_n.webp" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="6"]
+
+[resource]
+resource_name = "paint_door_green"
+shader = ExtResource("1")
+shader_parameter/tex_c = ExtResource("2")
+shader_parameter/tex_n = ExtResource("3")
+shader_parameter/mask_macro = ExtResource("4")
+shader_parameter/mask_wear = ExtResource("5")
+shader_parameter/mask_detail = ExtResource("6")
+shader_parameter/tile = Vector2(0.55, 0.55)
+shader_parameter/tint = Color(0.5451, 0.6235, 0.5412, 1)
+shader_parameter/macro_tone = 0.07
+shader_parameter/macro_rough = 0.1
+shader_parameter/normal_scale = 0.8
+shader_parameter/detail_normal = 0.08
+shader_parameter/grime = 0.7
+shader_parameter/grime_height = 0.22
+shader_parameter/hands = 1.0
+shader_parameter/scratches = 0.7
+shader_parameter/edge_wear = 0.7
+shader_parameter/edge_color = Color(0.6078, 0.5608, 0.4706, 1)
+shader_parameter/streaks = 0.2
+metadata/surface = &"wood"

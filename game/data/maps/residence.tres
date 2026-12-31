@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MapInfo" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/map_info.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"residence"
+name_key = &"MAP_RESIDENCE"
+desc_key = &"MAPDESC_RESIDENCE"
+architecture_key = &"MAPARCH_RESIDENCE"
+conditions_key = &"MAPCOND_RESIDENCE"
+time_of_day = "23:40"
+scene_path = "res://maps/residence/residence.scn"
+preview_path = "res://assets/ui/previews/residence.png"
+enemies_min = 5
+enemies_max = 12
+order = 0

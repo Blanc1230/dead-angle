@@ -1,0 +1,114 @@
+keys,en,zh_TW
+OBJ_CLEAR,Neutralise every hostile,制伏所有敵人
+OBJ_CLEAR_LISTEN,Stay still and listen. Someone is moving,停下來，仔細聽，有人在移動
+OBJ_CLEAR_LATE,More of them have arrived. Neutralise every hostile,又有人抵達。制伏所有敵人
+OBJ_FIND_DOCUMENT_CASE,Find the document case,找出文件箱
+OBJ_FIND_DATA_DRIVE,Find the data drive,找出資料硬碟
+OBJ_FIND_SAMPLE_BOX,Find the cooling box with the samples,找出裝有檢體的冷藏箱
+OBJ_FIND_LEDGER,Find the register,找出帳冊
+OBJ_FIND_KEY_MODULE,Find the signing module,找出簽章模組
+OBJ_FIND_HINT,Search the marked room,搜索標示的房間
+OBJ_EXTRACT,Leave through any exit,從任一出口離開
+OBJ_SURVIVE_PREPARE,Take up a position. They are on their way,找好位置，敵人正在路上
+OBJ_SURVIVE_1,"A few of them, from one side",人數不多，從同一側來
+OBJ_SURVIVE_2,They have changed sides,他們換了方向
+OBJ_SURVIVE_3,"Two groups, two ways in",兩組人，兩條路線
+OBJ_SURVIVE_4,Someone has switched off the lights,有人把燈關了
+OBJ_SURVIVE_5,"Everyone who is left, from every side",剩下的人全都來了，四面八方
+OBJ_SURVIVE_MORE,They keep coming. Hold out,他們還在來，撐住
+OBJ_SURVIVE_REST,Resupply before they return,趁敵人回來前完成補給
+OBJ_SURVIVE_EXTRACT,It is quiet for the moment. Leave through any exit,暫時安靜了，從任一出口離開
+TASK_SURVIVAL,"Survive five assaults, then leave",撐過五波攻勢後離開
+TASK_TRAINING,Follow the tape through the hall,沿著地上的膠帶走過整個訓練館
+PROMPT_TAKE_SAMPLES,Hold to take the cooling box,長按取走冷藏箱
+PROMPT_TAKE_LEDGER,Hold to take the register,長按取走帳冊
+PROMPT_TAKE_KEY,Hold to take the signing module,長按取走簽章模組
+INFO_LATE_RESIDENCE,Radio: A second car has stopped in the forecourt.,無線電：前庭又停了一輛車。
+INFO_LATE_WARD17,Radio: Somebody has opened the loading yard.,無線電：有人打開了卸貨場的門。
+INFO_LATE_LEVEL38,Radio: The goods lift is moving.,無線電：貨梯正在運轉。
+INFO_LATE_ANY,Radio: More of them have just come in.,無線電：又有人進來了。
+INFO_PURSUIT,Radio: They are regrouping. Do not wait.,無線電：他們正在重新集結，別等了。
+INTEL_ROOM,Last movement seen in: {room}.,最後看見有人活動的地點：{room}。
+INTEL_SEARCHED,Already searched without result: {room}.,已經搜過、沒有結果的地點：{room}。
+INTEL_FIRST,The first group was seen near: {room}.,第一組人最後出現在：{room}附近。
+INTEL_NONE,No observation from inside.,沒有來自內部的觀察回報。
+LIST_COMMA,", ",、
+BRIEF_ANY_CLEARANCE_1,"{place}, {time}. {weather}. We expect {a} to {b} opponents. Go through the building until nobody is left who can stop you.",{place}，{time}，{weather}。預估敵人 {a} 到 {b} 名。逐一搜索，直到沒有人能阻止你。
+UNKNOWN_ANY_CLEARANCE_1,"Unknown: where they are, and whether they expect you.",未知：他們在哪裡，以及是否料到你會來。
+BRIEF_ANY_RECOVERY_1,"{place}, {time}. {weather}. We expect {a} to {b} opponents. One thing in this building must not stay here. Find it, then leave through any exit.",{place}，{time}，{weather}。預估敵人 {a} 到 {b} 名。這裡有一件東西不能留下。找到它，再從任一出口離開。
+UNKNOWN_ANY_RECOVERY_1,Unknown: the room.,未知：東西在哪個房間。
+BRIEF_ANY_SURVIVAL_1,"{place}, {time}. {weather}. They know where you are and will come in five assaults, about {n} people in all. Hold out, then leave through any exit.",{place}，{time}，{weather}。他們知道你在哪裡，會分五波進攻，總共約 {n} 人。撐過去，再從任一出口離開。
+UNKNOWN_ANY_SURVIVAL_1,Unknown: the side they come from.,未知：他們會從哪一側來。
+BRIEF_RESIDENCE_CLEARANCE_1,"A private house outside the city, {time}, heavy rain. The owners left on Thursday. Tonight at nine the alarm was switched off with the correct code. We count {a} to {b} people inside. Go through the house until nobody is left who can stop you.",城外的私人住宅，{time}，大雨。屋主週四就離開了，今晚九點，警報卻被人用正確的密碼解除。估計屋內有 {a} 到 {b} 人。逐一搜索，直到沒有人能阻止你。
+UNKNOWN_RESIDENCE_CLEARANCE_1,"Unknown: who gave them the code, and how many of them are below ground, where the rain covers every sound.",未知：是誰給了他們密碼，以及地下層有多少人，雨聲會蓋過那裡的一切動靜。
+BRIEF_RESIDENCE_CLEARANCE_2,"A private house outside the city, {time}, heavy rain. The housekeeper heard voices at nine, left through the garden and has not gone back. She saw one car arrive and another one pass slowly without stopping. We expect {a} to {b} people in all. Clear the house.",城外的私人住宅，{time}，大雨。管家九點聽見說話聲，從花園離開後就沒有再回去。她看見一輛車抵達，另一輛放慢速度經過卻沒有停。預估總共 {a} 到 {b} 人。肅清整棟房子。
+UNKNOWN_RESIDENCE_CLEARANCE_2,Unknown: where the second car is now. Some of them may arrive while you are inside.,未知：第二輛車現在在哪裡。你進屋之後，可能還有人會到。
+BRIEF_RESIDENCE_RECOVERY_1,"A private house outside the city, {time}, heavy rain. The house records its own cameras, and tonight they saw a face that was never supposed to be there. The data drive was pulled out and is still in the building. {a} to {b} people are inside. Find the drive and leave through any exit.",城外的私人住宅，{time}，大雨。這棟房子會錄下自己的監視畫面，今晚拍到了一張不該出現的臉。資料硬碟被拔走，但還在屋內。裡面有 {a} 到 {b} 人。找到硬碟，再從任一出口離開。
+UNKNOWN_RESIDENCE_RECOVERY_1,"Unknown: the room, and whether they know what they are sitting on.",未知：硬碟在哪個房間，以及他們知不知道它就在身邊。
+BRIEF_RESIDENCE_RECOVERY_2,"A private house outside the city, {time}, heavy rain. The owner kept the deeds of three companies in one document case, and he left without it. The court opens in the morning. {a} to {b} people have moved in since Thursday. Bring the case out through any exit.",城外的私人住宅，{time}，大雨。屋主把三家公司的契據放在同一個文件箱裡，離開時卻沒有帶走。法院明早就要開庭。週四之後，已有 {a} 到 {b} 人進駐。把文件箱從任一出口帶出來。
+UNKNOWN_RESIDENCE_RECOVERY_2,Unknown: where he put it down. He was in a hurry and remembers only that he meant to come back.,未知：他把箱子放在哪裡。當時他走得很急，只記得自己打算回來拿。
+BRIEF_RESIDENCE_RECOVERY_3,"A private house outside the city, {time}, heavy rain. The household accounts were kept by hand, and the last forty pages have nothing to do with the household. We need the register. {a} to {b} people are inside. Take it and leave through any exit.",城外的私人住宅，{time}，大雨。這個家的帳一直是手寫的，最後四十頁卻和家用毫無關係。我們需要那本帳冊。屋內有 {a} 到 {b} 人。拿到它，再從任一出口離開。
+UNKNOWN_RESIDENCE_RECOVERY_3,"Unknown: the room, and who else has already read it.",未知：帳冊在哪個房間，以及還有誰已經讀過。
+BRIEF_RESIDENCE_SURVIVAL_1,"A private house outside the city, {time}, heavy rain. You are inside, and they know it. The road is under water, so nobody will reach you soon. Expect five assaults, about {n} people in all. Supplies are left between them. Hold the house, then leave through any exit.",城外的私人住宅，{time}，大雨。你人在屋內，而他們知道。道路淹水，短時間內不會有人趕到。預計有五波攻勢，總共約 {n} 人。每波之間會有補給。守住這棟房子，再從任一出口離開。
+UNKNOWN_RESIDENCE_SURVIVAL_1,Unknown: the side each of them chooses. The rain covers their steps until they reach the glass.,未知：每一波會選擇哪一側。在他們走到玻璃前，雨聲會蓋過腳步。
+BRIEF_RESIDENCE_SURVIVAL_2,"A private house outside the city, {time}, heavy rain. The person they are looking for left an hour ago. Every minute they spend on you is a minute of head start. Expect five assaults, about {n} people in all. Then leave through any exit.",城外的私人住宅，{time}，大雨。他們要找的人一小時前就離開了。他們在你身上多花一分鐘，那個人就多一分鐘。預計有五波攻勢，總共約 {n} 人。之後從任一出口離開。
+UNKNOWN_RESIDENCE_SURVIVAL_2,Unknown: when they notice that you are alone.,未知：他們什麼時候會發現這裡只有你一個人。
+BRIEF_WARD17_CLEARANCE_1,"Ward 17, the last open wing of a city hospital that is being closed in stages, {time}, overcast. The night desk stopped answering at four. {a} to {b} people are in the building, and none of them is on the roster. Search it until nobody is left who can stop you.",第十七病區，一間分期停用的市立醫院裡最後還開著的一翼，{time}，陰天。四點之後，夜間值班台就不再接電話。建築裡有 {a} 到 {b} 人，沒有一個在班表上。逐一搜索，直到沒有人能阻止你。
+UNKNOWN_WARD17_CLEARANCE_1,"Unknown: how many wait below, along the pipes. Half of the lamps are dead and the curtains are drawn.",未知：地下的管線走道裡等著多少人。一半的燈已經不亮，布簾全都拉上了。
+BRIEF_WARD17_CLEARANCE_2,"Ward 17, a hospital wing on its last night, {time}, overcast. The lorries that empty the building are due at six. Somebody came earlier: {a} to {b} people in all, not all of them at once. Clear the building before the drivers arrive.",第十七病區，醫院這一翼的最後一夜，{time}，陰天。清空建築的貨車預定六點到，有人卻來得更早：總共 {a} 到 {b} 人，而且不是同時到。在司機抵達前肅清整棟建築。
+UNKNOWN_WARD17_CLEARANCE_2,Unknown: who is still on the way. Listen for the loading yard.,未知：還有誰在路上。留意卸貨場的聲音。
+BRIEF_WARD17_RECOVERY_1,"Ward 17, a hospital wing that is being closed, {time}, overcast. One cooling box of tissue samples was never signed out. It shows what the patients of this ward were given. {a} to {b} people are looking for it. Bring it out through any exit.",第十七病區，正在停用的醫院側翼，{time}，陰天。有一箱冷藏的組織檢體從未辦理簽出，它能證明這個病區的病人被施打了什麼。有 {a} 到 {b} 人正在找它。把它從任一出口帶出來。
+UNKNOWN_WARD17_RECOVERY_1,"Unknown: the room, and how long the box stays cold.",未知：箱子在哪個房間，以及它還能保冷多久。
+BRIEF_WARD17_RECOVERY_2,"Ward 17, a hospital wing that is being closed, {time}, overcast. The patient archive was deleted on Monday. A technician copied it to one data drive before that and hid the drive in the building. {a} to {b} people are inside. Find it and leave through any exit.",第十七病區，正在停用的醫院側翼，{time}，陰天。病歷資料庫在週一被刪除。在那之前，一名技術員把它備份到一顆硬碟，藏在這棟建築裡。裡面有 {a} 到 {b} 人。找到它，再從任一出口離開。
+UNKNOWN_WARD17_RECOVERY_2,Unknown: the hiding place. The technician has not come home.,未知：藏匿的地點。那名技術員至今沒有回家。
+BRIEF_WARD17_RECOVERY_3,"Ward 17, a hospital wing that is being closed, {time}, overcast. The register of controlled drugs was kept on paper: every ampoule, every signature. One name appears too often. {a} to {b} people are inside. Take the register and leave through any exit.",第十七病區，正在停用的醫院側翼，{time}，陰天。管制藥品的帳冊一直是紙本，每一支安瓿、每一個簽名都在上面。有個名字出現得太頻繁了。裡面有 {a} 到 {b} 人。拿到帳冊，再從任一出口離開。
+UNKNOWN_WARD17_RECOVERY_3,"Unknown: where the book was last used, and who came back for it.",未知：這本帳冊最後在哪裡被使用，以及是誰回來找它。
+BRIEF_WARD17_SURVIVAL_1,"Ward 17, a hospital wing on its last night, {time}, overcast. The ambulance with the witness has gone, and you stayed so that it could go. They will come back in five assaults, about {n} people in all. Supplies are left between them. Hold out, then leave through any exit.",第十七病區，醫院這一翼的最後一夜，{time}，陰天。載著證人的救護車已經離開，你留下來，它才走得了。他們會分五波回來，總共約 {n} 人。每波之間會有補給。撐過去，再從任一出口離開。
+UNKNOWN_WARD17_SURVIVAL_1,"Unknown: the stairs they choose. The corridor is long enough to see them, and long enough to be seen.",未知：他們會走哪座樓梯。走廊夠長，看得見他們，也夠長到讓你被看見。
+BRIEF_WARD17_SURVIVAL_2,"Ward 17, a hospital wing on its last night, {time}, overcast. Help cannot be here before sunrise. They know that as well as you do. Expect five assaults, about {n} people in all. When it is quiet, leave through any exit.",第十七病區，醫院這一翼的最後一夜，{time}，陰天。支援在日出前到不了，你知道，他們也知道。預計有五波攻勢，總共約 {n} 人。等安靜下來，再從任一出口離開。
+UNKNOWN_WARD17_SURVIVAL_2,Unknown: how long the lamps last. Keep your own light for the moment you need it.,未知：這些燈還能亮多久。把你自己的手電筒留到真正需要的時候。
+BRIEF_LEVEL38_CLEARANCE_1,"Level 38, the offices of an investment fund in the city centre, {time}, clear sky, low sun. The market has closed, the lifts are locked and nobody answers the phones. {a} to {b} armed people hold the floor. Clear it until nobody is left who can stop you.",三十八樓，市中心一家投資基金的辦公室，{time}，晴朗，夕陽低垂。股市已經收盤，電梯上鎖，電話無人接聽。這層樓有 {a} 到 {b} 名武裝人員。逐一肅清，直到沒有人能阻止你。
+UNKNOWN_LEVEL38_CLEARANCE_1,"Unknown: what they are waiting for. The glass shows them to you, and you to them.",未知：他們在等什麼。玻璃讓你看見他們，也讓他們看見你。
+BRIEF_LEVEL38_CLEARANCE_2,"Level 38, the offices of an investment fund in the city centre, {time}, clear sky, low sun. The cameras have been sending the same minute of an empty reception for an hour. Behind it we expect {a} to {b} people in all. Clear the floor.",三十八樓，市中心一家投資基金的辦公室，{time}，晴朗，夕陽低垂。一小時以來，監視器一直重播同一分鐘的空蕩接待處。畫面背後，預估總共有 {a} 到 {b} 人。肅清這層樓。
+UNKNOWN_LEVEL38_CLEARANCE_2,Unknown: who else has a key to the goods lift. Some of them may still be on the way up.,未知：還有誰握有貨梯的鑰匙。可能還有人正在上樓。
+BRIEF_LEVEL38_RECOVERY_1,"Level 38, the offices of an investment fund in the city centre, {time}, clear sky, low sun. One signing module releases every payment of the fund. It was pulled from its rack an hour ago and has not left the floor. {a} to {b} people are up here. Take it and leave through any exit.",三十八樓，市中心一家投資基金的辦公室，{time}，晴朗，夕陽低垂。這家基金的每一筆付款，都要靠同一個簽章模組放行。一小時前它從機架上被拔走，但還沒離開這層樓。上面有 {a} 到 {b} 人。拿到它，再從任一出口離開。
+UNKNOWN_LEVEL38_RECOVERY_1,"Unknown: the room, and whether the transfer has already been prepared.",未知：模組在哪個房間，以及轉帳是否已經準備就緒。
+BRIEF_LEVEL38_RECOVERY_2,"Level 38, the offices of an investment fund in the city centre, {time}, clear sky, low sun. An auditor packed her working papers into a document case and called us from her desk. Then the line went dead. {a} to {b} people are on the floor. Bring the case out through any exit.",三十八樓，市中心一家投資基金的辦公室，{time}，晴朗，夕陽低垂。一名稽核人員把工作底稿收進文件箱，從座位上打電話給我們，接著線路就斷了。這層樓有 {a} 到 {b} 人。把文件箱從任一出口帶出來。
+UNKNOWN_LEVEL38_RECOVERY_2,Unknown: where she left it. She was walking while she talked.,未知：她把箱子留在哪裡。通話時她一直在走動。
+BRIEF_LEVEL38_RECOVERY_3,"Level 38, the offices of an investment fund in the city centre, {time}, clear sky, low sun. The last ten minutes of trading exist only once, on a data drive that somebody took out of the server room. {a} to {b} people are on the floor. Find it and leave through any exit.",三十八樓，市中心一家投資基金的辦公室，{time}，晴朗，夕陽低垂。收盤前最後十分鐘的交易只剩一份紀錄，存在一顆被人從伺服器機房取走的硬碟裡。這層樓有 {a} 到 {b} 人。找到它，再從任一出口離開。
+UNKNOWN_LEVEL38_RECOVERY_3,"Unknown: the room, and who wanted those ten minutes to disappear.",未知：硬碟在哪個房間，以及是誰想讓那十分鐘消失。
+BRIEF_LEVEL38_SURVIVAL_1,"Level 38, the offices of an investment fund in the city centre, {time}, clear sky, low sun. The lifts stay locked until they decide otherwise, and they have decided to come up. Expect five assaults, about {n} people in all. Supplies are left between them. Hold out, then leave through any exit.",三十八樓，市中心一家投資基金的辦公室，{time}，晴朗，夕陽低垂。電梯要不要開，由他們決定，而他們已經決定上來。預計有五波攻勢，總共約 {n} 人。每波之間會有補給。撐過去，再從任一出口離開。
+UNKNOWN_LEVEL38_SURVIVAL_1,Unknown: the core or the glass side. The sun is in your eyes in one of them.,未知：他們會從服務核還是玻璃帷幕那側來。其中一側，你得迎著陽光。
+BRIEF_LEVEL38_SURVIVAL_2,"Level 38, the offices of an investment fund in the city centre, {time}, clear sky, low sun. The transfer needs your signature or your absence. You have refused the first. Expect five assaults, about {n} people in all, then leave through any exit.",三十八樓，市中心一家投資基金的辦公室，{time}，晴朗，夕陽低垂。這筆轉帳需要你的簽名，或者你的消失。你已經拒絕了前者。預計有五波攻勢，總共約 {n} 人，之後從任一出口離開。
+UNKNOWN_LEVEL38_SURVIVAL_2,Unknown: how much daylight is left when the last of them arrive.,未知：最後一批人抵達時，天光還剩多少。
+TRAIN_BRIEF,"An old press shop, artificial light, no opponents. Yellow tape leads past every exercise once and ends at a small house with {n} steel targets. Each exercise can be skipped with {skip}. Nothing here can be failed.",舊沖壓廠房，室內照明，沒有敵人。黃色膠帶會帶你依序走過每個練習，最後是一棟有 {n} 個鋼靶的小屋。每項練習都能按 {skip} 跳過。在這裡不會失敗。
+TRAIN_UNKNOWN,Unknown: which posts in the house are taken today. They change every time.,未知：今天小屋裡哪些位置有標靶。每次都會改變。
+TRAIN_MOVE,Follow the tape: {keys},沿著膠帶前進：{keys}
+TRAIN_SPRINT,Run a few steps. Running is heard through walls: {keys},跑幾步。牆後也聽得見跑步聲：{keys}
+TRAIN_CROUCH,Crouch and pass under the beam. Low steps are quiet: {keys},蹲下通過橫樑。低姿態的腳步比較安靜：{keys}
+TRAIN_LEAN,Look round the corner without showing yourself: {keys},從轉角探頭觀察，不暴露自己：{keys}
+TRAIN_DOOR,Open the door: {keys},打開這扇門：{keys}
+TRAIN_PEEK,Hold the key and ease the door open a hand's width: {keys},按住按鍵，把門慢慢推開一道縫：{keys}
+TRAIN_AIM,Aim down the sights: {keys},舉槍瞄準：{keys}
+TRAIN_FIRE,Drop the steel target from the line. Let the sight settle first: {keys},從射擊線擊倒鋼靶。先讓準星穩下來：{keys}
+TRAIN_RELOAD,Reload before the magazine is empty: {keys},在彈匣打完前先換彈：{keys}
+TRAIN_FIREMODE,Change the fire mode: {keys},切換射擊模式：{keys}
+TRAIN_SWAP,Draw the other weapon. It is faster than a reload: {keys},切換另一把武器，比換彈更快：{keys}
+TRAIN_LIGHT,Switch the light on. Others see it too: {keys},開啟手電筒，別人同樣看得見它：{keys}
+TRAIN_DARK,Find and drop a target in the dark,在黑暗中找到並擊倒一個標靶
+TRAIN_UTILITY,Use your device. Throw it through the opening and turn away: {keys},使用你的裝備。從開口投進去，然後轉身：{keys}
+TRAIN_PLAN,Go to the plan of the house,走到小屋的平面圖前
+TRAIN_READY,Step to the line at the door. The clock starts when you go in,走到門前的線上。踏進去就開始計時
+TRAIN_HOUSE,Drop every steel target in the house,擊倒小屋裡所有鋼靶
+TRAIN_SKIP,{key} skips this exercise,按 {key} 跳過這項練習
+OBJ_TRAINING_FREE,Free practice. Targets reset on their own,自由練習，標靶會自動復位
+SCORE_OBJECTIVES,Objectives,任務目標
+SCORE_TIME,Time / par,時間／標準時間
+SCORE_ACCURACY,Accuracy,命中率
+SCORE_DAMAGE,Damage avoided,避免受傷
+SCORE_NOISE,Loud moments,暴露聲響
+SCORE_DIFFICULTY,Difficulty factor,難度係數
+LOAD_FIRST_NOTE,Your Mac compiles the materials once after an installation. This takes a minute or two.,安裝後，這台 Mac 需要編譯一次材質，大約需要一兩分鐘。
+LOAD_WARM,"Checking weapons, glass and light",正在檢查武器、玻璃與光線
+LOAD_FIRST_COUNT,First start: preparing materials {n} of {m},第一次啟動：正在準備材質 {n}／{m}
+LOAD_FIRST_MISSION,"First start: preparing materials {n} of {m}. Once only, it takes about a minute",第一次啟動：正在準備材質 {n}／{m}，僅此一次，約需一分鐘

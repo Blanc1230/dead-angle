@@ -1,0 +1,675 @@
+{
+"door/wood_handle": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -12.8,
+"lufs": -17.9,
+"dur": 0.302,
+"ch": 1,
+"peak": -1.5,
+"centroid": 2604,
+"bands": [
+-11.3,
+-7.3,
+-7.4,
+-15.8
+],
+"src": [
+"153558",
+"164524",
+"232763",
+"324508",
+"324509",
+"Door_handle_creaking"
+],
+"frames": 0
+},
+"door/wood_open": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -14.0,
+"lufs": -18.9,
+"dur": 0.72,
+"ch": 1,
+"peak": -1.5,
+"centroid": 710,
+"bands": [
+-4.7,
+-3.4,
+-8.2,
+-19.9
+],
+"src": [
+"153558",
+"216881",
+"324503",
+"324504",
+"324508",
+"324509",
+"330276"
+],
+"frames": 0
+},
+"door/wood_close": {
+"n": 5,
+"ext": "wav",
+"loop": false,
+"loud": -14.9,
+"lufs": -20.5,
+"dur": 0.459,
+"ch": 1,
+"peak": -1.5,
+"centroid": 1023,
+"bands": [
+-3.7,
+-5.9,
+-7.4,
+-16.7
+],
+"src": [
+"153558",
+"216881",
+"324503",
+"324504",
+"324508",
+"324509",
+"330276"
+],
+"frames": 0
+},
+"door/wood_slam": {
+"n": 5,
+"ext": "wav",
+"loop": false,
+"loud": -9.9,
+"lufs": -16.5,
+"dur": 0.59,
+"ch": 1,
+"peak": -1.5,
+"centroid": 419,
+"bands": [
+-2.8,
+-4.5,
+-12.0,
+-22.0
+],
+"src": [
+"324508",
+"324509",
+"402465",
+"406625",
+"406628"
+],
+"frames": 0
+},
+"door/wood_creak": {
+"n": 5,
+"ext": "wav",
+"loop": false,
+"loud": -17.4,
+"lufs": -22.0,
+"dur": 1.372,
+"ch": 1,
+"peak": -1.5,
+"centroid": 1700,
+"bands": [
+-32.6,
+-6.8,
+-1.3,
+-21.3
+],
+"src": [
+"104094",
+"104096",
+"104103",
+"216881",
+"398919"
+],
+"frames": 0
+},
+"door/wood_locked": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -11.5,
+"lufs": -15.3,
+"dur": 0.39,
+"ch": 1,
+"peak": -1.5,
+"centroid": 2868,
+"bands": [
+-5.8,
+-6.7,
+-6.4,
+-11.6
+],
+"src": [
+"164524",
+"164567",
+"164649",
+"324509"
+],
+"frames": 0
+},
+"door/metal_handle": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -14.5,
+"lufs": -19.0,
+"dur": 0.312,
+"ch": 1,
+"peak": -1.5,
+"centroid": 2368,
+"bands": [
+-9.3,
+-6.8,
+-4.6,
+-11.0
+],
+"src": [
+"153558",
+"324508",
+"324509",
+"Metal_rotary_knob"
+],
+"frames": 0
+},
+"door/metal_open": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -12.0,
+"lufs": -22.4,
+"dur": 0.9,
+"ch": 1,
+"peak": -1.5,
+"centroid": 825,
+"bands": [
+-4.9,
+-3.6,
+-6.9,
+-17.9
+],
+"src": [
+"153558",
+"324508",
+"324509",
+"48980"
+],
+"frames": 0
+},
+"door/metal_close": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -6.9,
+"lufs": -12.7,
+"dur": 1.02,
+"ch": 1,
+"peak": -1.5,
+"centroid": 516,
+"bands": [
+-2.0,
+-5.7,
+-10.6,
+-17.7
+],
+"src": [
+"153558",
+"216881",
+"324503",
+"324504",
+"324508",
+"324509",
+"330276",
+"48980"
+],
+"frames": 0
+},
+"door/metal_slam": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -7.3,
+"lufs": -13.6,
+"dur": 1.4,
+"ch": 1,
+"peak": -1.5,
+"centroid": 417,
+"bands": [
+-1.8,
+-6.2,
+-10.5,
+-22.3
+],
+"src": [
+"334683",
+"406197",
+"48980"
+],
+"frames": 0
+},
+"door/metal_creak": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -11.5,
+"lufs": -16.1,
+"dur": 1.487,
+"ch": 1,
+"peak": -1.5,
+"centroid": 939,
+"bands": [
+-44.1,
+-1.1,
+-7.1,
+-39.5
+],
+"src": [
+"104096",
+"104103",
+"216881",
+"398919",
+"Open_metallic_door"
+],
+"frames": 0
+},
+"door/metal_locked": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -10.9,
+"lufs": -16.2,
+"dur": 0.57,
+"ch": 1,
+"peak": -1.5,
+"centroid": 1358,
+"bands": [
+-4.7,
+-6.3,
+-4.6,
+-14.8
+],
+"src": [
+"164561",
+"164649",
+"Metal_rotary_knob"
+],
+"frames": 0
+},
+"door/hospital_handle": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -13.5,
+"lufs": -19.2,
+"dur": 0.435,
+"ch": 1,
+"peak": -1.5,
+"centroid": 2519,
+"bands": [
+-7.4,
+-11.7,
+-4.6,
+-9.6
+],
+"src": [
+"153558",
+"324508",
+"324509",
+"Metal_rotary_knob"
+],
+"frames": 0
+},
+"door/hospital_open": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -12.8,
+"lufs": -19.4,
+"dur": 0.83,
+"ch": 1,
+"peak": -1.5,
+"centroid": 985,
+"bands": [
+-8.2,
+-2.7,
+-5.6,
+-18.4
+],
+"src": [
+"153558",
+"324508",
+"324509"
+],
+"frames": 0
+},
+"door/hospital_close": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -12.1,
+"lufs": -17.9,
+"dur": 0.409,
+"ch": 1,
+"peak": -1.5,
+"centroid": 801,
+"bands": [
+-5.2,
+-3.7,
+-6.4,
+-22.2
+],
+"src": [
+"153558",
+"216881",
+"324503",
+"324504",
+"324508",
+"324509",
+"330276"
+],
+"frames": 0
+},
+"door/hospital_slam": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -9.9,
+"lufs": -17.0,
+"dur": 0.562,
+"ch": 1,
+"peak": -1.5,
+"centroid": 534,
+"bands": [
+-4.6,
+-2.8,
+-10.8,
+-21.6
+],
+"src": [
+"324508",
+"324509",
+"402465",
+"406625",
+"406628"
+],
+"frames": 0
+},
+"door/hospital_creak": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -15.3,
+"lufs": -21.7,
+"dur": 1.237,
+"ch": 1,
+"peak": -1.5,
+"centroid": 2283,
+"bands": [
+-36.2,
+-11.0,
+-0.9,
+-14.5
+],
+"src": [
+"104094",
+"104096",
+"104103",
+"216881",
+"398919",
+"Open_metallic_door"
+],
+"frames": 0
+},
+"door/hospital_locked": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -12.1,
+"lufs": -17.9,
+"dur": 0.52,
+"ch": 1,
+"peak": -1.5,
+"centroid": 2895,
+"bands": [
+-6.3,
+-7.6,
+-4.3,
+-8.5
+],
+"src": [
+"164567",
+"164649",
+"Metal_rotary_knob"
+],
+"frames": 0
+},
+"door/swing_push": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -10.1,
+"lufs": -15.4,
+"dur": 0.35,
+"ch": 1,
+"peak": -1.5,
+"centroid": 370,
+"bands": [
+-3.8,
+-2.8,
+-12.8,
+-36.8
+],
+"src": [
+"164561",
+"389665"
+],
+"frames": 0
+},
+"door/swing_open": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -11.4,
+"lufs": -14.8,
+"dur": 1.438,
+"ch": 1,
+"peak": -1.5,
+"centroid": 446,
+"bands": [
+-4.1,
+-2.9,
+-10.3,
+-32.2
+],
+"src": [
+"104094",
+"104096",
+"164567",
+"216881",
+"398919"
+],
+"frames": 0
+},
+"door/swing_close": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -12.2,
+"lufs": -21.5,
+"dur": 1.12,
+"ch": 1,
+"peak": -1.5,
+"centroid": 290,
+"bands": [
+-2.9,
+-3.3,
+-15.4,
+-42.6
+],
+"src": [
+"164567"
+],
+"frames": 0
+},
+"door/swing_slam": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -10.2,
+"lufs": -22.1,
+"dur": 1.227,
+"ch": 1,
+"peak": -1.5,
+"centroid": 314,
+"bands": [
+-2.1,
+-5.2,
+-14.2,
+-22.9
+],
+"src": [
+"164566",
+"164567",
+"164569",
+"406625"
+],
+"frames": 0
+},
+"door/glass_handle": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -13.4,
+"lufs": -19.4,
+"dur": 0.16,
+"ch": 1,
+"peak": -1.5,
+"centroid": 706,
+"bands": [
+-9.2,
+-1.9,
+-6.2,
+-42.9
+],
+"src": [
+"389665"
+],
+"frames": 0
+},
+"door/glass_open": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -12.0,
+"lufs": -19.8,
+"dur": 0.8,
+"ch": 1,
+"peak": -1.5,
+"centroid": 414,
+"bands": [
+-3.6,
+-3.5,
+-9.9,
+-34.1
+],
+"src": [
+"324503",
+"378866"
+],
+"frames": 0
+},
+"door/glass_close": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -12.8,
+"lufs": -18.6,
+"dur": 0.55,
+"ch": 1,
+"peak": -1.5,
+"centroid": 441,
+"bands": [
+-3.6,
+-3.1,
+-11.3,
+-26.3
+],
+"src": [
+"324503",
+"324504",
+"330276"
+],
+"frames": 0
+},
+"door/glass_slam": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -9.3,
+"lufs": -17.8,
+"dur": 0.8,
+"ch": 1,
+"peak": -1.5,
+"centroid": 546,
+"bands": [
+-3.8,
+-3.3,
+-9.8,
+-22.0
+],
+"src": [
+"324508",
+"402465",
+"406625",
+"406628"
+],
+"frames": 0
+},
+"door/glass_creak": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -15.2,
+"lufs": -20.4,
+"dur": 1.1,
+"ch": 1,
+"peak": -1.5,
+"centroid": 986,
+"bands": [
+-23.5,
+-2.7,
+-3.6,
+-43.1
+],
+"src": [
+"378866"
+],
+"frames": 0
+},
+"door/glass_locked": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -11.9,
+"lufs": -17.1,
+"dur": 0.434,
+"ch": 1,
+"peak": -1.5,
+"centroid": 1284,
+"bands": [
+-4.2,
+-4.5,
+-6.6,
+-12.8
+],
+"src": [
+"164649"
+],
+"frames": 0
+}
+}

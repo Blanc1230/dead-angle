@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_glass.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_glass.webp" id="4"]
+
+[resource]
+resource_name = "glass_wired"
+shader = ExtResource("1")
+shader_parameter/mask_macro = ExtResource("2")
+shader_parameter/mask_wear = ExtResource("3")
+shader_parameter/tex_prints = ExtResource("4")
+shader_parameter/wire = 1.0
+shader_parameter/wire_size = 0.1
+shader_parameter/prints = 0.5
+shader_parameter/dirt = 0.45
+shader_parameter/absorb = 0.12
+shader_parameter/waviness = 0.03
+metadata/surface = &"glass"

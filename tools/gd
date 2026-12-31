@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""DEAD ANGLE engine wrapper. Serialises access to the shared import cache and caps the number of
+simultaneous game windows, so several workers can use one project without corrupting it.
+
+  tools/gd import                      reimport assets               (exclusive)
+  tools/gd check                       compile every script/scene/shader, list errors
+  tools/gd headless [-t SEC] -- ARGS   run the project with no window
+  tools/gd tool [-w] [-t SEC] res://x.gd [--k=v]   run a tool script (extends Node, func run()) with all
+                                       autoloads available; -w opens a window so it can render.
+                                       Stops within seconds of a script error instead of hanging.
+  tools/gd run [-t SEC] -- ARGS        run the game in a window       (max 2 at once)
+  tools/gd perf [-t SEC] -- ARGS       run alone, nothing else active (exclusive)
+  tools/gd editor [-t SEC] -- ARGS     run the windowed editor        (exclusive; bakes)
+  tools/gd export                      build build/DEAD ANGLE.app     (exclusive, opens a window for the shader baker)
+Game user arguments go after a second "--", e.g.  tools/gd run -- -- --qa=shot --map=residence
+Exit code 124 means timeout. The full log path is printed when the output is trimmed."""
+import fcntl, os, re, shutil, signal, subprocess, sys, tempfile, time
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+GODOT = os.path.join(ROOT, "tools/godot-4.8/Godot.app/Contents/MacOS/Godot")
+GAME = os.path.join(ROOT, "game"); LOCKS = os.path.join(ROOT, "tools/.locks"); os.makedirs(LOCKS, exist_ok=True)
+ANSI = re.compile(r"\x1b\[[0-9;]*m")
+NOISE = re.compile(r"^(Godot Engine v|Metal \d|\s*$|TextServer:|Using \"|\[ +\d+% \]|\[ DONE \]|.*\| Started|reimport:|update_scripts|first_scan|loading_editor)")
+def lock(name, mode):
+    f = open(os.path.join(LOCKS, name), "a+"); fcntl.flock(f, mode); return f
+def project(mode, long=False):
+    """Fair project lock. A waiting exclusive job (import, export, bake, perf) holds the gate, so newer shared runs
+    queue behind it instead of overtaking it for ever. Runs allowed more than LONG seconds also take the second lock
+    "long": an exclusive job waits for them first with the gate still open, so short runs go on meanwhile."""
+    keep = []
+    if mode == fcntl.LOCK_EX or long: g = lock("longgate", mode); keep.append(lock("long", mode)); g.close()
+    gate = lock("gate", mode); keep.append(lock("project", mode)); gate.close(); return keep
+LONG = 300
+def slot(name, n):
+    while True:
+        for i in range(n):
+            f = open(os.path.join(LOCKS, f"{name}{i}"), "a+")
+            try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB); return f
+            except BlockingIOError: f.close()
+        time.sleep(0.4)
+def execute(args, timeout, keep=160, fail_fast=False, noise=None):
+    log = tempfile.NamedTemporaryFile("w+", suffix=".log", prefix="gd_", delete=False, errors="replace")
+    t0 = time.time(); p = subprocess.Popen([GODOT, *args], stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
+    try:
+        if fail_fast:
+            seen = None
+            while p.poll() is None:
+                time.sleep(0.25); now = time.time()
+                if now - t0 > timeout: raise subprocess.TimeoutExpired("godot", timeout)
+                if seen is None and "SCRIPT ERROR" in open(log.name, errors="replace").read(): seen = now
+                if seen and now - seen > 3: print("[gd] stopped after a script error"); raise subprocess.TimeoutExpired("godot", timeout)
+            code = p.returncode
+        else: code = p.wait(timeout)
+    except (subprocess.TimeoutExpired, KeyboardInterrupt):
+        os.killpg(p.pid, signal.SIGTERM); time.sleep(1)
+        if p.poll() is None: os.killpg(p.pid, signal.SIGKILL)
+        code = 124
+    out = [l for l in ANSI.sub("", open(log.name, errors="replace").read()).splitlines() if not NOISE.match(l) and not (noise and re.search(noise, l))]
+    if len(out) > keep: print("\n".join(out[: keep // 2])); print(f"... {len(out) - keep} lines trimmed, full log: {log.name}"); out = out[-keep // 2:]
+    print("\n".join(out)); print(f"[gd] exit {code} in {time.time() - t0:.1f}s"); return code
+def keep_text():
+    """The game reads locale/*.csv itself. As imported translations they would be missing from the exported app."""
+    d = os.path.join(GAME, "locale")
+    for f in os.listdir(d):
+        if f.endswith(".translation"): os.remove(os.path.join(d, f))
+        if f.endswith(".csv") and 'importer="keep"' not in (open(os.path.join(d, f + ".import")).read() if os.path.exists(os.path.join(d, f + ".import")) else ""):
+            open(os.path.join(d, f + ".import"), "w").write('[remap]\n\nimporter="keep"\n')
+def main():
+    if len(sys.argv) < 2: print(__doc__); return 2
+    cmd, rest = sys.argv[1], sys.argv[2:]; t = {"import": 900, "export": 900, "editor": 1500}.get(cmd, 90)
+    if rest[:1] == ["-t"]: t = float(rest[1]); rest = rest[2:]
+    if rest[:1] == ["--"]: rest = rest[1:]
+    if cmd == "import": k = project(fcntl.LOCK_EX); keep_text(); return execute(["--headless", "--path", GAME, "--import"], t)
+    if cmd == "export":
+        k = project(fcntl.LOCK_EX); os.makedirs(os.path.join(ROOT, "build"), exist_ok=True)
+        # The shader baker takes a third off the first start (measured 189 s -> 121 s). It is skipped silently without a
+        # window, and it packs whatever an earlier export left in .godot/exported, so that goes first.
+        shutil.rmtree(os.path.join(GAME, ".godot/exported"), ignore_errors=True); keep_text()
+        return execute(["--path", GAME, "--windowed", "--export-release", "macOS", os.path.join(ROOT, "build/DEAD ANGLE.app")], t, noise="is_inside_tree|scene/3d/node_3d.cpp")
+    if cmd == "editor": k = project(fcntl.LOCK_EX); return execute(["--path", GAME, "-e", *rest], t)
+    if cmd == "perf": k = project(fcntl.LOCK_EX); return execute(["--path", GAME, *rest], t)
+    if cmd == "check": s = slot("cpu", 6); k = project(fcntl.LOCK_SH, t > LONG); return execute(["--headless", "--path", GAME, "-s", "res://qa/check_all.gd", *rest], t)
+    if cmd == "headless": s = slot("cpu", 6); k = project(fcntl.LOCK_SH, t > LONG); return execute(["--headless", "--path", GAME, *rest], t)
+    if cmd == "tool":
+        w = rest[:1] == ["-w"]; rest = rest[1:] if w else rest
+        if rest[:1] == ["-t"]: t = float(rest[1]); rest = rest[2:]
+        s = slot("win", 2) if w else slot("cpu", 6); k = project(fcntl.LOCK_SH, t > LONG)
+        return execute([*([] if w else ["--headless"]), "--path", GAME, *(["--windowed", "--resolution", "1920x1080"] if w else []), "-s", "res://qa/tool_runner.gd", "--", "--qa=tool", "--tool=" + rest[0], *rest[1:]], t, fail_fast=True)
+    if cmd == "run": s = slot("win", 2); k = project(fcntl.LOCK_SH, t > LONG); return execute(["--path", GAME, *rest], t)
+    print(__doc__); return 2
+sys.exit(main())

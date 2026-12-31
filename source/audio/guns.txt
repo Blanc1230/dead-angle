@@ -1,0 +1,13 @@
+# Files of the CC0 Free Firearm Sound Library mirror, pinned commit. folder | files
+Master Tracks/Walther PPQ | X_2 X_3 X_4 X_5 X_6 X_9 X_11 X_12 X_15 X_17 X_18 X_24 X_28 X_43 X_45 X_42 X_47 X_41 X_30 X_29
+Prepared SFX/Walther PPQ | X_39P X_31P
+Master Tracks/Savage 10 .300 Blackout | T_20
+Master Tracks/AR-15 | D_2 D_3 D_4 D_5 D_8 D_9 D_11 D_13 D_14 D_16 D_19 D_20 D_21 D_31 D_27 D_25
+Prepared SFX/AR-15 | D_32P D_24P
+Prepared SFX/Carl Gustav M45 | G_31P G_20P
+Prepared SFX/Savage 10 .300 Blackout | T_17P T_27P
+Master Tracks/Carl Gustav M45_Swedish K | G_2 G_3 G_8 G_9
+Prepared SFX/Nova | O_21P O_17P
+Prepared SFX/CD | H_21P H_16P
+Master Tracks/Nova | O_0 O_1 O_2 O_3 O_4 O_5 O_6 O_7 O_8 O_11 O_12 O_18
+Master Tracks/Ruger 10.22 | Q_0

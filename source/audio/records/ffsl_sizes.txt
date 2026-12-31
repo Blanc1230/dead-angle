@@ -1,0 +1,116 @@
+200 2941006 Master Tracks/Walther PPQ/X_11.wav
+200 7042094 Master Tracks/Walther PPQ/X_12.wav
+200 2560022 Master Tracks/Walther PPQ/X_15.wav
+200 3564614 Master Tracks/Walther PPQ/X_17.wav
+200 2547838 Master Tracks/Walther PPQ/X_18.wav
+200 1435662 Master Tracks/Walther PPQ/X_2.wav
+200 7635014 Master Tracks/Walther PPQ/X_23.wav
+200 2447750 Master Tracks/Walther PPQ/X_24.wav
+200 5643054 Master Tracks/Walther PPQ/X_26.wav
+200 4373886 Master Tracks/Walther PPQ/X_28.wav
+200 64997270 Master Tracks/Walther PPQ/X_29.wav
+200 2854926 Master Tracks/Walther PPQ/X_3.wav
+200 10514310 Master Tracks/Walther PPQ/X_30.wav
+200 10918302 Master Tracks/Walther PPQ/X_31.wav
+200 38777550 Master Tracks/Walther PPQ/X_38.wav
+200 18135150 Master Tracks/Walther PPQ/X_39.wav
+200 5705766 Master Tracks/Walther PPQ/X_4.wav
+200 15016278 Master Tracks/Walther PPQ/X_41.wav
+200 15810974 Master Tracks/Walther PPQ/X_42.wav
+200 17297606 Master Tracks/Walther PPQ/X_43.wav
+200 7732238 Master Tracks/Walther PPQ/X_44.wav
+200 9064598 Master Tracks/Walther PPQ/X_45.wav
+200 11342510 Master Tracks/Walther PPQ/X_47.wav
+200 6971438 Master Tracks/Walther PPQ/X_5.wav
+200 5275678 Master Tracks/Walther PPQ/X_6.wav
+200 5410846 Master Tracks/Walther PPQ/X_9.wav
+200 18582766 Master Tracks/Savage 10 .300 Blackout/T_15.wav
+200 8424066 Master Tracks/Savage 10 .300 Blackout/T_20.wav
+200 8302038 Master Tracks/Savage 10 .300 Blackout/T_21.wav
+200 13915038 Master Tracks/Savage 10 .300 Blackout/T_28.wav
+200 5608942 Master Tracks/Savage 10 .300 Blackout/T_29.wav
+200 9745486 Master Tracks/Savage 10 .300 Blackout/T_30.wav
+200 11171142 Master Tracks/Savage 10 .300 Blackout/T_31.wav
+200 1110102 Master Tracks/AR-15/D_11.wav
+200 2216006 Master Tracks/AR-15/D_13.wav
+200 1552598 Master Tracks/AR-15/D_14.wav
+200 1228622 Master Tracks/AR-15/D_16.wav
+200 15437406 Master Tracks/AR-15/D_17.wav
+200 7650806 Master Tracks/AR-15/D_18.wav
+200 2953262 Master Tracks/AR-15/D_19.wav
+200 14540630 Master Tracks/AR-15/D_2.wav
+200 1028846 Master Tracks/AR-15/D_20.wav
+200 2337950 Master Tracks/AR-15/D_21.wav
+200 7475454 Master Tracks/AR-15/D_24.wav
+200 7770366 Master Tracks/AR-15/D_25.wav
+200 15880326 Master Tracks/AR-15/D_27.wav
+200 17162502 Master Tracks/AR-15/D_28.wav
+200 8569142 Master Tracks/AR-15/D_3.wav
+200 19932246 Master Tracks/AR-15/D_31.wav
+200 12718734 Master Tracks/AR-15/D_32.wav
+200 3248198 Master Tracks/AR-15/D_4.wav
+200 3420230 Master Tracks/AR-15/D_5.wav
+200 2142270 Master Tracks/AR-15/D_8.wav
+200 2461798 Master Tracks/AR-15/D_9.wav
+200 1945290 Master Tracks/Carl Gustav M45_Swedish K/G_10.wav
+200 7542006 Master Tracks/Carl Gustav M45_Swedish K/G_2.wav
+200 10214066 Master Tracks/Carl Gustav M45_Swedish K/G_20.wav
+200 11231922 Master Tracks/Carl Gustav M45_Swedish K/G_25.wav
+200 11279778 Master Tracks/Carl Gustav M45_Swedish K/G_26.wav
+200 4326234 Master Tracks/Carl Gustav M45_Swedish K/G_3.wav
+200 12052206 Master Tracks/Carl Gustav M45_Swedish K/G_31.wav
+200 11474130 Master Tracks/Carl Gustav M45_Swedish K/G_32.wav
+200 13542266 Master Tracks/Carl Gustav M45_Swedish K/G_33.wav
+200 13665578 Master Tracks/Carl Gustav M45_Swedish K/G_35.wav
+200 3130566 Master Tracks/Carl Gustav M45_Swedish K/G_8.wav
+200 2269898 Master Tracks/Carl Gustav M45_Swedish K/G_9.wav
+200 26116350 Master Tracks/Marvel Suppressed .22 Handgun/J_0.wav
+200 25501830 Master Tracks/Marvel Suppressed .22 Handgun/J_1.wav
+200 28727406 Master Tracks/Marvel Suppressed .22 Handgun/J_2.wav
+200 13601670 Master Tracks/Marvel Suppressed .22 Handgun/J_3.wav
+200 14560374 Master Tracks/Marvel Suppressed .22 Handgun/J_4.wav
+200 8902550 Master Tracks/Ruger 10.22/Q_0.wav
+200 3280802 Master Tracks/Ruger 10.22/Q_1.wav
+200 15028534 Master Tracks/Ruger 10.22/Q_34.wav
+200 21585746 Master Tracks/Mossberg/N_27.wav
+200 20511458 Master Tracks/Mossberg/N_28.wav
+200 16362102 Master Tracks/Mossberg/N_30.wav
+200 6688750 Master Tracks/Nova/O_0.wav
+200 4822438 Master Tracks/Nova/O_1.wav
+200 8720754 Master Tracks/Nova/O_10.wav
+200 6650094 Master Tracks/Nova/O_11.wav
+200 4793646 Master Tracks/Nova/O_12.wav
+200 4589354 Master Tracks/Nova/O_13.wav
+200 12913054 Master Tracks/Nova/O_14.wav
+200 13568614 Master Tracks/Nova/O_15.wav
+200 12300814 Master Tracks/Nova/O_16.wav
+200 11121166 Master Tracks/Nova/O_17.wav
+200 30044422 Master Tracks/Nova/O_18.wav
+200 30855766 Master Tracks/Nova/O_19.wav
+200 7671782 Master Tracks/Nova/O_2.wav
+200 10533110 Master Tracks/Nova/O_20.wav
+200 25463654 Master Tracks/Nova/O_21.wav
+200 21490798 Master Tracks/Nova/O_3.wav
+200 4872694 Master Tracks/Nova/O_4.wav
+200 4658014 Master Tracks/Nova/O_5.wav
+200 3377210 Master Tracks/Nova/O_6.wav
+200 3274230 Master Tracks/Nova/O_7.wav
+200 1232822 Master Tracks/Nova/O_8.wav
+200 8514826 Master Tracks/Nova/O_9.wav
+200 3739958 Prepared SFX/AR-15/D_24P.wav
+200 5889684 Prepared SFX/AR-15/D_32P.wav
+200 4358492 Prepared SFX/CD/H_16P.wav
+200 3473324 Prepared SFX/CD/H_21P.wav
+200 5109268 Prepared SFX/Carl Gustav M45/G_20P.wav
+200 5150622 Prepared SFX/Carl Gustav M45/G_22P.wav
+200 2688076 Prepared SFX/Carl Gustav M45/G_24P.wav
+200 5294180 Prepared SFX/Carl Gustav M45/G_31P.wav
+200 6773400 Prepared SFX/Carl Gustav M45/G_33P.wav
+200 5233972 Prepared SFX/Carl Gustav M45/G_35P.wav
+200 3799488 Prepared SFX/Nova/O_17P.wav
+200 3931936 Prepared SFX/Nova/O_21P.wav
+200 4399758 Prepared SFX/Savage 10 .300 Blackout/T_17P.wav
+200 4153180 Prepared SFX/Savage 10 .300 Blackout/T_27P.wav
+200 5461338 Prepared SFX/Walther PPQ/X_31P.wav
+200 9069762 Prepared SFX/Walther PPQ/X_39P.wav
+{'Walther PPQ': 286016380, 'Savage 10 .300 Blackout': 75749478, 'AR-15': 150837494, 'Carl Gustav M45_Swedish K': 102673940, 'Marvel Suppressed .22 Handgun': 108507630, 'Ruger 10.22': 27211886, 'Mossberg': 58459306, 'Nova': 238158012, 'Prepared': 78526438} 1126.140564 115 115

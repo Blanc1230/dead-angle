@@ -1,0 +1,46 @@
+#!/usr/bin/env python3
+"""Makes the public copy of the project in build/public and looks for things that must not be public.
+  tools/publish            copies, then checks; exit code 1 and a list when something private, too big or broken is found
+  tools/publish --check    only checks what is there
+Never push this repository itself: its old commits name the owner's home folder. build/public has a history of its own.
+The front page of the public copy is docs/PUBLIC_README.md."""
+import fnmatch, getpass, os, re, shutil, subprocess, sys
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT = os.path.join(R, "build/public")
+# working notes, test records, trial files; the videos are too big for a repository
+SKIP = ["CLAUDE.md", "README.md", "docs/PUBLIC_README.md", "docs/BRIEF.md", "docs/RULES.md", "docs/PROGRESS.md", "docs/DEVLOG.md", "docs/qa/*", "docs/research/*", "docs/media/*",
+        "game/qa/tools/fix_*", "game/maps/*/fix_*", "game/qa/bake_ward/*", "*.DS_Store"]
+MAX = 95 * 1024 * 1024          # GitHub refuses files of 100 MiB
+
+def said(*cmd): return subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True).stdout.strip()
+
+def copy():
+    files = [f for f in said("git", "-C", R, "ls-files", "-z").split("\0") if f and not any(fnmatch.fnmatch(f, s) for s in SKIP) and os.path.exists(os.path.join(R, f))]
+    os.makedirs(OUT, exist_ok=True)
+    for n in os.listdir(OUT):
+        if n != ".git": p = os.path.join(OUT, n); shutil.rmtree(p) if os.path.isdir(p) and not os.path.islink(p) else os.remove(p)
+    for d in {os.path.dirname(f) for f in files}: os.makedirs(os.path.join(OUT, d), exist_ok=True)
+    for i in range(0, len(files), 1): subprocess.run(["cp", "-c", os.path.join(R, files[i]), os.path.join(OUT, files[i])], check=False) if os.path.getsize(os.path.join(R, files[i])) > 1 << 20 else shutil.copy(os.path.join(R, files[i]), os.path.join(OUT, files[i]))
+    shutil.copy(os.path.join(R, "docs/PUBLIC_README.md"), os.path.join(OUT, "README.md")); return len(files)
+
+def check():
+    """Names are taken from this Mac at run time, so that they do not have to stand here."""
+    names = {getpass.getuser(), os.path.basename(os.path.expanduser("~")), said("id", "-F"), said("scutil", "--get", "ComputerName"), said("scutil", "--get", "LocalHostName"), said("git", "config", "--global", "user.email"), said("git", "config", "--global", "user.name")}
+    names = [n.encode() for n in names if len(n) > 3]; bad = []; total = count = 0
+    path = re.compile(rb"/Users/(?!Shared\b)[A-Za-z0-9._-]+|/private/tmp/[c]laude|/home/[a-z]+/"); mail = re.compile(rb"[A-Za-z0-9._%+-]{2,}@(?:gmail|icloud|me|mac|outlook|hotmail|yahoo|proton)[A-Za-z.]*\.[a-z]{2,}")
+    for d, ds, fs in os.walk(OUT):
+        ds[:] = [x for x in ds if x != ".git"]
+        for f in fs:
+            p = os.path.join(d, f); rel = os.path.relpath(p, OUT); size = os.path.getsize(p); total += size; count += 1
+            if size > MAX: bad.append(f"too big: {rel} {size >> 20} MiB")
+            data = open(p, "rb").read()
+            for n in names:
+                if n.lower() in data.lower(): bad.append(f"names the owner or this Mac: {rel}"); break
+            hit = path.search(data) or mail.search(data)
+            if hit: bad.append(f"private path or address: {rel}: {hit.group(0)[:60]!r}")
+            if f.endswith(".md"):
+                for l in re.findall(r"\]\(([^)#\s]+)", data.decode("utf-8", "replace")):
+                    if not re.match(r"[a-z]+:|\.\./\.\./(issues|releases)", l) and not os.path.exists(os.path.join(d, l.replace("%20", " "))): bad.append(f"dead link: {rel} -> {l}")
+    print(f"PUBLIC files={count} size={total / 1e9:.2f} GB problems={len(bad)}"); print("\n".join(sorted(set(bad))[:80])); return bad
+
+if "--check" not in sys.argv: print("copied", copy(), "files to build/public")
+sys.exit(1 if check() else 0)

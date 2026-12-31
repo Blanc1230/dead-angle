@@ -1,0 +1,1593 @@
+{
+"walnut": {
+"from": "walnut_plain",
+"params": {
+"hands": 0.0,
+"dust": 0.1
+}
+},
+"walnut_dark": {
+"from": "wood_espresso",
+"params": {
+"hands": 0.0
+}
+},
+"oak": {
+"from": "wood_oak_desk",
+"params": {
+"tint": [
+0.93,
+0.88,
+0.82
+]
+}
+},
+"firewood": {
+"from": "wood_oak_desk",
+"params": {
+"tint": [
+0.86,
+0.78,
+0.68
+],
+"rough_add": 0.35,
+"normal_scale": 1.8,
+"dust": 0.3
+}
+},
+"wood_charred": {
+"from": "wood_espresso",
+"params": {
+"tint": [
+0.35,
+0.33,
+0.32
+],
+"rough_add": 0.4,
+"normal_scale": 2.0,
+"dust": 0.5
+}
+},
+"charcoal": {
+"color": [
+0.055,
+0.05,
+0.05
+],
+"rough": 0.95
+},
+"fire_soot": {
+"color": [
+0.07,
+0.065,
+0.06
+],
+"rough": 0.9
+},
+"void": {
+"color": [
+0.008,
+0.008,
+0.008
+],
+"rough": 1.0,
+"spec": 0.0
+},
+"metal_black": {
+"from": "steel_black",
+"params": {
+"hands": 0.0,
+"dust": 0.12,
+"detail_normal": 0.06
+}
+},
+"metal_grey": {
+"from": "metal_painted_grey",
+"params": {
+"hands": 0.0,
+"grime": 0.15,
+"dust": 0.12,
+"scratches": 0.1,
+"edge_wear": 0.1
+}
+},
+"metal_white": {
+"from": "metal_painted_white",
+"params": {
+"hands": 0.0,
+"grime": 0.15,
+"dust": 0.1,
+"scratches": 0.1,
+"edge_wear": 0.08
+}
+},
+"enamel_white": {
+"from": "metal_painted_white",
+"params": {
+"hands": 0.0,
+"grime": 0.0,
+"dust": 0.0,
+"scratches": 0.0,
+"edge_wear": 0.0
+}
+},
+"alu_brushed": {
+"from": "steel_brushed",
+"params": {
+"hands": 0.0,
+"tint": [
+0.84,
+0.84,
+0.85
+],
+"rough_add": 0.1,
+"scratches": 0.05,
+"tile": [
+0.13,
+0.13
+],
+"normal_scale": 0.45
+}
+},
+"alu_cast": {
+"from": "metal_painted_grey",
+"params": {
+"hands": 0.0,
+"grime": 0.05,
+"dust": 0.1,
+"scratches": 0.1,
+"edge_wear": 0.0,
+"metallic": 0.85,
+"tint": [
+0.92,
+0.92,
+0.93
+],
+"rough_add": -0.05
+}
+},
+"steel_brushed": {
+"from": "steel_brushed",
+"params": {
+"hands": 0.0,
+"grime": 0.0
+}
+},
+"steel_polished": {
+"color": [
+0.86,
+0.86,
+0.87
+],
+"rough": 0.09,
+"metal": 1.0
+},
+"steel_galvanized": {
+"from": "steel_galvanized",
+"params": {
+"dust": 0.25
+}
+},
+"brass": {
+"from": "brass_aged",
+"params": {
+"hands": 0.0,
+"macro_tone": 0.1,
+"scratches": 0.1,
+"edge_wear": 0.2
+}
+},
+"copper": {
+"from": "brass_aged",
+"params": {
+"hands": 0.0,
+"tint": [
+0.85,
+0.47,
+0.32
+],
+"macro_tone": 0.2
+}
+},
+"marble_black": {
+"from": "marble_dark_plain",
+"params": {}
+},
+"marble_white": {
+"from": "marble_light_plain",
+"params": {}
+},
+"granite": {
+"from": "granite_counter",
+"params": {}
+},
+"fabric_sofa": {
+"from": "fabric_wool_grey",
+"params": {
+"tint": [
+1.62,
+1.55,
+1.42
+],
+"crease": 0.5
+}
+},
+"fabric_grey": {
+"from": "fabric_wool_grey",
+"params": {}
+},
+"fabric_charcoal": {
+"from": "fabric_wool_dark",
+"params": {}
+},
+"fabric_blue": {
+"from": "fabric_wool_grey",
+"params": {
+"tint": [
+0.5,
+0.62,
+0.8
+]
+}
+},
+"fabric_green": {
+"from": "fabric_wool_grey",
+"params": {
+"tint": [
+0.72,
+0.82,
+0.66
+]
+}
+},
+"fabric_black": {
+"from": "fabric_wool_dark",
+"params": {
+"tint": [
+0.36,
+0.36,
+0.37
+]
+}
+},
+"wool_throw": {
+"from": "wool_rug",
+"params": {
+"tint": [
+0.6,
+0.42,
+0.28
+],
+"tile": [
+0.55,
+0.55
+]
+}
+},
+"linen_ochre": {
+"from": "fabric_linen",
+"params": {
+"tint": [
+0.72,
+0.47,
+0.22
+],
+"crease": 0.5
+}
+},
+"linen_pale": {
+"from": "fabric_linen",
+"params": {
+"crease": 0.5
+}
+},
+"linen_white": {
+"from": "fabric_bedding",
+"params": {
+"tint": [
+1.12,
+1.12,
+1.1
+],
+"crease": 0.45
+}
+},
+"linen_grey": {
+"from": "fabric_linen",
+"params": {
+"tint": [
+0.62,
+0.63,
+0.65
+],
+"crease": 0.5
+}
+},
+"linen_dark": {
+"from": "fabric_linen",
+"params": {
+"tint": [
+0.33,
+0.35,
+0.39
+],
+"crease": 0.5
+}
+},
+"curtain_heavy": {
+"from": "fabric_curtain",
+"params": {
+"tint": [
+0.66,
+0.62,
+0.57
+],
+"translucency": 0.12
+}
+},
+"shade_linen": {
+"albedo": "res://assets/textures/surf/linen_c.webp",
+"uv": [
+3.7,
+3.7
+],
+"color": [
+1.0,
+0.93,
+0.82
+],
+"rough": 0.9,
+"emission": [
+1.0,
+0.68,
+0.38
+],
+"energy": 0.9,
+"emission_tex": "res://assets/textures/surf/linen_c.webp"
+},
+"leather_cognac": {
+"from": "leather_cognac",
+"params": {
+"crease": 0.6
+}
+},
+"leather_black": {
+"from": "leather_black",
+"params": {
+"crease": 0.4
+}
+},
+"rug_wool": {
+"from": "wool_rug",
+"params": {}
+},
+"rug_dark": {
+"from": "wool_rug",
+"params": {
+"tint": [
+0.42,
+0.4,
+0.4
+]
+}
+},
+"plastic_black": {
+"from": "plastic_black",
+"params": {
+"hands": 0.0,
+"dust": 0.1,
+"scratches": 0.08,
+"tint": [
+0.17,
+0.17,
+0.172
+]
+}
+},
+"plastic_dark": {
+"from": "plastic_black",
+"params": {
+"hands": 0.0,
+"dust": 0.1,
+"scratches": 0.1,
+"tint": [
+0.235,
+0.235,
+0.24
+]
+}
+},
+"plastic_grey": {
+"from": "plastic_grey",
+"params": {
+"hands": 0.0,
+"dust": 0.1,
+"scratches": 0.1
+}
+},
+"plastic_white": {
+"from": "plastic_white",
+"params": {
+"hands": 0.0,
+"dust": 0.08,
+"scratches": 0.1
+}
+},
+"rubber_black": {
+"from": "rubber_black",
+"params": {
+"dust": 0.15
+}
+},
+"vinyl_record": {
+"color": [
+0.018,
+0.018,
+0.02
+],
+"rough": 0.22,
+"clearcoat": 0.4
+},
+"ceramic_white": {
+"color": [
+0.88,
+0.87,
+0.84
+],
+"rough": 0.12,
+"clearcoat": 0.5
+},
+"ceramic_black": {
+"color": [
+0.1,
+0.098,
+0.095
+],
+"rough": 0.38
+},
+"paper": {
+"from": "paper",
+"params": {}
+},
+"cardboard": {
+"from": "cardboard",
+"params": {}
+},
+"tint_paper": {
+"color": [
+1,
+1,
+1
+],
+"rough": 0.7
+},
+"tint_cloth": {
+"color": [
+1,
+1,
+1
+],
+"rough": 0.85,
+"normal": "res://assets/textures/surf/linen_n.webp",
+"uv": [
+6,
+6
+],
+"normal_scale": 0.5
+},
+"tint_plastic": {
+"color": [
+1,
+1,
+1
+],
+"rough": 0.42
+},
+"tint_gloss": {
+"color": [
+1,
+1,
+1
+],
+"rough": 0.16
+},
+"tint_leather": {
+"color": [
+1,
+1,
+1
+],
+"rough": 0.5
+},
+"tint_metal": {
+"color": [
+1,
+1,
+1
+],
+"rough": 0.35,
+"metal": 1.0
+},
+"glass_clear": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.42,
+0.48,
+0.47
+],
+"density": 0.045,
+"edge": 0.6,
+"roughness_base": 0.03,
+"mask_macro": "res://assets/textures/surf/mask_macro.webp",
+"edge_power": 2.2
+}
+},
+"glass_bottle": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.02,
+0.05,
+0.02
+],
+"density": 0.8,
+"edge": 0.97,
+"roughness_base": 0.04,
+"mask_macro": "res://assets/textures/surf/mask_macro.webp"
+}
+},
+"glass_smoke": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.02,
+0.02,
+0.022
+],
+"density": 0.7,
+"edge": 0.95,
+"roughness_base": 0.04,
+"mask_macro": "res://assets/textures/surf/mask_macro.webp"
+}
+},
+"glass_black": {
+"color": [
+0.012,
+0.012,
+0.014
+],
+"rough": 0.05,
+"spec": 0.55,
+"no_vcol": true
+},
+"glass_wine": {
+"color": [
+0.13,
+0.008,
+0.018
+],
+"rough": 0.04,
+"spec": 0.5,
+"clearcoat": 0.6,
+"clearcoat_rough": 0.03,
+"no_vcol": true
+},
+"mirror": {
+"color": [
+0.92,
+0.93,
+0.93
+],
+"rough": 0.015,
+"metal": 1.0,
+"no_vcol": true
+},
+"screen_off": {
+"color": [
+0.012,
+0.012,
+0.014
+],
+"rough": 0.12,
+"spec": 0.5,
+"no_vcol": true
+},
+"screen_amber": {
+"color": [
+0.02,
+0.015,
+0.01
+],
+"albedo": "res://assets/models/_props/tex/lcd_amp.png",
+"rough": 0.2,
+"emission_tex": "res://assets/models/_props/tex/lcd_amp.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.1,
+"no_vcol": true
+},
+"bulb_warm": {
+"color": [
+1.0,
+0.9,
+0.75
+],
+"rough": 0.5,
+"emission": [
+1.0,
+0.68,
+0.36
+],
+"energy": 14.0,
+"no_vcol": true
+},
+"light_warm": {
+"color": [
+1.0,
+0.92,
+0.8
+],
+"rough": 0.5,
+"emission": [
+1.0,
+0.7,
+0.4
+],
+"energy": 7.0,
+"no_vcol": true
+},
+"light_cool": {
+"color": [
+0.95,
+0.97,
+1.0
+],
+"rough": 0.5,
+"emission": [
+0.92,
+0.96,
+1.0
+],
+"energy": 5.0,
+"no_vcol": true
+},
+"light_neutral": {
+"color": [
+1.0,
+0.97,
+0.92
+],
+"rough": 0.5,
+"emission": [
+1.0,
+0.88,
+0.72
+],
+"energy": 5.0,
+"no_vcol": true
+},
+"ember": {
+"color": [
+0.12,
+0.03,
+0.01
+],
+"rough": 0.9,
+"emission": [
+1.0,
+0.22,
+0.04
+],
+"energy": 5.0,
+"no_vcol": true
+},
+"led_red": {
+"color": [
+0.3,
+0.01,
+0.01
+],
+"emission": [
+1.0,
+0.06,
+0.03
+],
+"energy": 4.0,
+"no_vcol": true
+},
+"led_green": {
+"color": [
+0.02,
+0.2,
+0.04
+],
+"emission": [
+0.15,
+1.0,
+0.25
+],
+"energy": 3.0,
+"no_vcol": true
+},
+"led_amber": {
+"color": [
+0.3,
+0.15,
+0.01
+],
+"emission": [
+1.0,
+0.5,
+0.06
+],
+"energy": 3.0,
+"no_vcol": true
+},
+"led_blue": {
+"color": [
+0.02,
+0.05,
+0.3
+],
+"emission": [
+0.12,
+0.35,
+1.0
+],
+"energy": 4.0,
+"no_vcol": true
+},
+"art_field": {
+"albedo": "res://assets/models/_props/tex/art_field.png",
+"rough": 0.78,
+"no_vcol": true
+},
+"art_ink": {
+"albedo": "res://assets/models/_props/tex/art_ink.png",
+"rough": 0.9,
+"no_vcol": true
+},
+"art_strata": {
+"albedo": "res://assets/models/_props/tex/art_strata.png",
+"rough": 0.8,
+"no_vcol": true
+},
+"art_arcs": {
+"albedo": "res://assets/models/_props/tex/art_arcs.png",
+"rough": 0.7,
+"no_vcol": true
+},
+"art_photo": {
+"albedo": "res://assets/models/_props/tex/art_photo.png",
+"rough": 0.55,
+"no_vcol": true
+},
+"photo_mat": {
+"color": [
+0.9,
+0.89,
+0.86
+],
+"rough": 0.95
+},
+"photos": {
+"albedo": "res://assets/models/_props/tex/photos.png",
+"rough": 0.4,
+"no_vcol": true
+},
+"record_sleeves": {
+"albedo": "res://assets/models/_props/tex/record_sleeves.png",
+"rough": 0.55,
+"no_vcol": true
+},
+"record_label": {
+"albedo": "res://assets/models/_props/tex/record_label.png",
+"rough": 0.6,
+"no_vcol": true
+},
+"wine_label": {
+"albedo": "res://assets/models/_props/tex/wine_label.png",
+"rough": 0.7,
+"no_vcol": true
+},
+"book_spines": {
+"albedo": "res://assets/models/_props/tex/book_spines.png",
+"rough": 0.75,
+"no_vcol": true
+},
+"book_covers": {
+"albedo": "res://assets/models/_props/tex/book_covers.png",
+"rough": 0.42,
+"no_vcol": true
+},
+"page_text": {
+"albedo": "res://assets/models/_props/tex/page_text.png",
+"rough": 0.9,
+"no_vcol": true
+},
+"documents": {
+"albedo": "res://assets/models/_props/tex/documents.png",
+"rough": 0.88,
+"no_vcol": true,
+"two_sided": true
+},
+"paper_edge": {
+"color": [
+0.8,
+0.77,
+0.69
+],
+"rough": 0.95
+},
+"tissue": {
+"color": [
+0.92,
+0.92,
+0.9
+],
+"rough": 1.0,
+"two_sided": true
+},
+"towel_white": {
+"from": "fabric_linen",
+"params": {
+"tint": [
+1.5,
+1.55,
+1.68
+],
+"tile": [
+0.16,
+0.16
+],
+"normal_scale": 2.2,
+"crease": 0.5,
+"sheen": 0.35
+}
+},
+"towel_grey": {
+"from": "fabric_linen",
+"params": {
+"tint": [
+0.74,
+0.78,
+0.86
+],
+"tile": [
+0.16,
+0.16
+],
+"normal_scale": 2.2,
+"crease": 0.5,
+"sheen": 0.35
+}
+},
+"porcelain": {
+"color": [
+0.9,
+0.9,
+0.88
+],
+"rough": 0.1,
+"clearcoat": 0.6,
+"clearcoat_rough": 0.04
+},
+"stone_tray": {
+"from": "concrete_smooth",
+"params": {
+"tint": [
+0.62,
+0.62,
+0.63
+],
+"grime": 0.0,
+"streaks": 0.0,
+"hands": 0.0
+}
+},
+"concrete_cast_p": {
+"from": "concrete_smooth",
+"params": {
+"tint": [
+0.86,
+0.85,
+0.83
+],
+"grime": 0.2,
+"hands": 0.0,
+"streaks": 0.15,
+"tile": [
+1.6,
+1.6
+]
+}
+},
+"granite_rough": {
+"from": "concrete_smooth",
+"params": {
+"tint": [
+0.5,
+0.5,
+0.49
+],
+"normal_scale": 2.2,
+"rough_add": 0.12,
+"tile": [
+1.0,
+1.0
+]
+}
+},
+"boiler_lcd": {
+"albedo": "res://assets/models/_props/tex/lcd_boiler.png",
+"rough": 0.2,
+"no_vcol": true,
+"emission_tex": "res://assets/models/_props/tex/lcd_boiler.png",
+"energy": 0.7
+},
+"phone_lcd": {
+"albedo": "res://assets/models/_props/tex/lcd_phone.png",
+"rough": 0.2,
+"no_vcol": true,
+"emission_tex": "res://assets/models/_props/tex/lcd_phone.png",
+"energy": 0.35
+},
+"hob_marks": {
+"albedo": "res://assets/models/_props/tex/hob_marks.png",
+"rough": 0.06,
+"no_vcol": true,
+"emission_tex": "res://assets/models/_props/tex/hob_marks.png",
+"energy": 0.3
+},
+"screen_clock": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/screen_clock.png",
+"rough": 0.18,
+"spec": 0.5,
+"emission_tex": "res://assets/models/_props/tex/screen_clock.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.2,
+"no_vcol": true
+},
+"pipe_foam": {
+"color": [
+0.06,
+0.06,
+0.065
+],
+"rough": 0.95
+},
+"tape": {
+"color": [
+0.56,
+0.43,
+0.27
+],
+"rough": 0.35
+},
+"tape_grey": {
+"color": [
+0.4,
+0.41,
+0.42
+],
+"rough": 0.4
+},
+"coat_wet": {
+"color": [
+1,
+1,
+1
+],
+"rough": 0.42,
+"spec": 0.5,
+"normal": "res://assets/textures/surf/linen_n.webp",
+"uv": [
+4,
+4
+],
+"normal_scale": 0.6
+},
+"metal_mesh": {
+"from": "steel_brushed",
+"params": {
+"tint": [
+0.45,
+0.45,
+0.46
+],
+"rough_add": 0.15
+}
+},
+"glass_frost": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.75,
+0.8,
+0.8
+],
+"density": 0.42,
+"edge": 0.75,
+"roughness_base": 0.5,
+"mask_macro": "res://assets/textures/surf/mask_macro.webp"
+}
+},
+"liquid_water": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.4,
+0.52,
+0.55
+],
+"density": 0.06,
+"edge": 0.45,
+"roughness_base": 0.02,
+"mask_macro": "res://assets/textures/surf/mask_macro.webp",
+"smear": 0.0
+}
+},
+"liquid_whisky": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.62,
+0.3,
+0.06
+],
+"density": 0.66,
+"edge": 0.92,
+"edge_power": 2.0,
+"roughness_base": 0.02,
+"smear": 0.0
+}
+},
+"liquid_coffee": {
+"color": [
+0.045,
+0.02,
+0.01
+],
+"rough": 0.08,
+"no_vcol": true
+},
+"liquid_juice": {
+"color": [
+0.72,
+0.36,
+0.05
+],
+"rough": 0.15,
+"no_vcol": true
+},
+"liquid_jam": {
+"color": [
+0.22,
+0.02,
+0.025
+],
+"rough": 0.12,
+"no_vcol": true
+},
+"food_meat": {
+"albedo": "res://assets/models/_props/tex/food_meat.png",
+"rough": 0.42,
+"no_vcol": true,
+"uv": [
+9,
+9
+]
+},
+"food_bread": {
+"albedo": "res://assets/models/_props/tex/food_bread.png",
+"rough": 0.85,
+"no_vcol": true,
+"uv": [
+7,
+7
+]
+},
+"food_crumb": {
+"albedo": "res://assets/models/_props/tex/food_crumb.png",
+"rough": 0.95,
+"no_vcol": true,
+"uv": [
+10,
+10
+]
+},
+"food_green": {
+"albedo": "res://assets/models/_props/tex/food_green.png",
+"rough": 0.5,
+"no_vcol": true,
+"uv": [
+8,
+8
+]
+},
+"food_orange": {
+"albedo": "res://assets/models/_props/tex/food_orange.png",
+"rough": 0.45,
+"no_vcol": true,
+"uv": [
+6,
+6
+]
+},
+"food_sauce": {
+"color": [
+0.3,
+0.09,
+0.03
+],
+"rough": 0.18
+},
+"food_apple": {
+"color": [
+0.5,
+0.055,
+0.04
+],
+"rough": 0.28
+},
+"food_apple_green": {
+"color": [
+0.45,
+0.52,
+0.12
+],
+"rough": 0.3
+},
+"food_lemon": {
+"color": [
+0.85,
+0.66,
+0.08
+],
+"rough": 0.45
+},
+"food_cheese": {
+"color": [
+0.86,
+0.68,
+0.34
+],
+"rough": 0.5
+},
+"wax": {
+"color": [
+0.88,
+0.84,
+0.74
+],
+"rough": 0.4,
+"transmission": [
+0.3,
+0.24,
+0.15
+]
+},
+"flame": {
+"color": [
+1,
+0.7,
+0.3
+],
+"emission": [
+1.0,
+0.55,
+0.16
+],
+"energy": 9.0,
+"no_vcol": true
+},
+"cork": {
+"albedo": "res://assets/models/_props/tex/cork.png",
+"rough": 0.9,
+"no_vcol": true,
+"uv": [
+12,
+12
+]
+},
+"foil_red": {
+"color": [
+0.28,
+0.03,
+0.03
+],
+"rough": 0.35,
+"metal": 0.8
+},
+"bark": {
+"albedo": "res://assets/models/_props/tex/bark.png",
+"normal": "res://assets/models/_props/tex/bark_n.png",
+"rough": 0.92,
+"uv": [
+4,
+2
+],
+"no_vcol": true
+},
+"stem": {
+"color": [
+0.16,
+0.24,
+0.08
+],
+"rough": 0.6
+},
+"leaf_foliage": {
+"shader": "res://assets/models/_props/foliage.gdshader",
+"params": {
+"tex": "res://assets/models/_props/tex/foliage.png"
+}
+},
+"oak_office": {
+"from": "wood_oak_desk",
+"params": {
+"tint": [
+1.0,
+1.0,
+1.0
+],
+"rough_add": 0.05
+}
+},
+"screens": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/screens.png",
+"rough": 0.18,
+"spec": 0.5,
+"emission_tex": "res://assets/models/_props/tex/screens.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.5,
+"no_vcol": true
+},
+"cctv": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/cctv.png",
+"rough": 0.18,
+"spec": 0.5,
+"emission_tex": "res://assets/models/_props/tex/cctv.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.1,
+"no_vcol": true
+},
+"presentation": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/presentation.png",
+"rough": 0.18,
+"spec": 0.5,
+"emission_tex": "res://assets/models/_props/tex/presentation.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.4,
+"no_vcol": true
+},
+"presentation_projected": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/presentation.png",
+"rough": 0.95,
+"spec": 0.1,
+"emission_tex": "res://assets/models/_props/tex/presentation.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 0.55,
+"no_vcol": true
+},
+"vending_front": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/vending_front.png",
+"rough": 0.18,
+"spec": 0.5,
+"emission_tex": "res://assets/models/_props/tex/vending_front.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.7,
+"no_vcol": true
+},
+"panel_copier": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/panel_copier.png",
+"rough": 0.18,
+"spec": 0.5,
+"emission_tex": "res://assets/models/_props/tex/panel_copier.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.0,
+"no_vcol": true
+},
+"panel_lift": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/panel_lift.png",
+"rough": 0.18,
+"spec": 0.5,
+"emission_tex": "res://assets/models/_props/tex/panel_lift.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.6,
+"no_vcol": true
+},
+"panel_vending": {
+"color": [
+0.02,
+0.02,
+0.02
+],
+"albedo": "res://assets/models/_props/tex/panel_vending.png",
+"rough": 0.18,
+"spec": 0.5,
+"emission_tex": "res://assets/models/_props/tex/panel_vending.png",
+"emission": [
+1,
+1,
+1
+],
+"energy": 1.6,
+"no_vcol": true
+},
+"keys": {
+"albedo": "res://assets/models/_props/tex/keys.png",
+"rough": 0.55,
+"no_vcol": true
+},
+"laptop_keys": {
+"albedo": "res://assets/models/_props/tex/laptop_keys.png",
+"rough": 0.5,
+"no_vcol": true
+},
+"touchpad": {
+"color": [
+0.33,
+0.335,
+0.34
+],
+"rough": 0.28,
+"metal": 0.6
+},
+"sticky": {
+"albedo": "res://assets/models/_props/tex/sticky.png",
+"rough": 0.9,
+"no_vcol": true
+},
+"notebook_page": {
+"albedo": "res://assets/models/_props/tex/notebook_page.png",
+"rough": 0.92,
+"no_vcol": true
+},
+"whiteboard": {
+"albedo": "res://assets/models/_props/tex/whiteboard.png",
+"rough": 0.16,
+"no_vcol": true,
+"spec": 0.5
+},
+"signs": {
+"albedo": "res://assets/models/_props/tex/signs.png",
+"rough": 0.45,
+"no_vcol": true
+},
+"sign_hydrant": {
+"albedo": "res://assets/models/_props/tex/sign_hydrant.png",
+"rough": 0.35,
+"no_vcol": true
+},
+"box_labels": {
+"albedo": "res://assets/models/_props/tex/box_labels.png",
+"rough": 0.85,
+"no_vcol": true
+},
+"patch_panel": {
+"albedo": "res://assets/models/_props/tex/patch_panel.png",
+"rough": 0.45,
+"no_vcol": true
+},
+"mesh_black": {
+"albedo": "res://assets/models/_props/tex/chair_mesh.png",
+"rough": 0.8,
+"uv": [
+9,
+9
+],
+"alpha": "scissor",
+"cut": 0.45,
+"two_sided": true,
+"no_vcol": true
+},
+"rack_mesh": {
+"albedo": "res://assets/models/_props/tex/perforated.png",
+"rough": 0.5,
+"metal": 0.3,
+"uv": [
+22,
+22
+],
+"no_vcol": true
+},
+"rack_mesh_door": {
+"albedo": "res://assets/models/_props/tex/perforated.png",
+"rough": 0.5,
+"metal": 0.3,
+"uv": [
+11,
+11
+],
+"alpha": "scissor",
+"cut": 0.4,
+"no_vcol": true
+},
+"white_mesh": {
+"color": [
+0.62,
+0.62,
+0.6
+],
+"rough": 0.6
+},
+"blind_fabric": {
+"albedo": "res://assets/textures/surf/linen_c.webp",
+"uv": [
+3.7,
+3.7
+],
+"color": [
+0.6,
+0.6,
+0.6
+],
+"rough": 0.9,
+"transmission": [
+0.42,
+0.36,
+0.28
+],
+"two_sided": true,
+"no_vcol": true
+},
+"glass_tint": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.18,
+0.34,
+0.3
+],
+"density": 0.16,
+"edge": 0.6,
+"roughness_base": 0.03,
+"mask_macro": "res://assets/textures/surf/mask_macro.webp"
+}
+},
+"glass_water": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.35,
+0.55,
+0.68
+],
+"density": 0.16,
+"edge": 0.6,
+"roughness_base": 0.05,
+"mask_macro": "res://assets/textures/surf/mask_macro.webp"
+}
+},
+"glass_smoke_l": {
+"shader": "res://assets/models/_props/prop_glass.gdshader",
+"params": {
+"body": [
+0.05,
+0.05,
+0.052
+],
+"density": 0.3,
+"edge": 0.8,
+"roughness_base": 0.04,
+"mask_macro": "res://assets/textures/surf/mask_macro.webp"
+}
+},
+"diffuser_off": {
+"color": [
+0.8,
+0.8,
+0.78
+],
+"rough": 0.55
+},
+"bulb_soft": {
+"color": [
+1,
+0.92,
+0.8
+],
+"rough": 0.5,
+"emission": [
+1.0,
+0.8,
+0.55
+],
+"energy": 14.0,
+"no_vcol": true
+},
+"succulent": {
+"color": [
+0.27,
+0.36,
+0.22
+],
+"rough": 0.5
+},
+"steel_fine": {
+"color": [
+0.7,
+0.7,
+0.7
+],
+"rough": 0.24,
+"metal": 1.0
+}
+}

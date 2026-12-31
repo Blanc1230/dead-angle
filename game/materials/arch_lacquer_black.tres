@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "arch_lacquer_black"
+albedo_color = Color(0.006, 0.006, 0.0065, 1)
+roughness = 0.09

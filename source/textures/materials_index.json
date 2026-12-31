@@ -1,0 +1,342 @@
+{
+ "concrete_board": {
+  "surface": "concrete",
+  "note": "board-marked wall, planks upright, tie holes"
+ },
+ "concrete_board_h": {
+  "surface": "concrete",
+  "note": "board-marked wall, planks horizontal"
+ },
+ "concrete_smooth": {
+  "surface": "concrete",
+  "note": "cast in smooth formwork, cloudy"
+ },
+ "concrete_panel": {
+  "surface": "concrete",
+  "note": "large cast panels with joints and four tie holes"
+ },
+ "concrete_ceiling": {
+  "surface": "concrete",
+  "note": "smooth light soffit"
+ },
+ "concrete_floor": {
+  "surface": "concrete",
+  "note": "power-floated and sealed floor"
+ },
+ "concrete_floor_rough": {
+  "surface": "concrete",
+  "note": "garage and plant room floor"
+ },
+ "walnut_panel": {
+  "surface": "wood",
+  "note": "veneered wall panels, satin, shadow gap"
+ },
+ "walnut_plain": {
+  "surface": "wood",
+  "note": "continuous veneer for furniture and doors"
+ },
+ "walnut_floor": {
+  "surface": "wood",
+  "note": "oiled planks along V"
+ },
+ "wood_espresso": {
+  "surface": "wood",
+  "note": "near-black stained oak"
+ },
+ "wood_oak_desk": {
+  "surface": "wood",
+  "note": "pale oak veneer for desks and panels"
+ },
+ "plaster_white": {
+  "surface": "plaster",
+  "note": "rolled matt white"
+ },
+ "plaster_warm": {
+  "surface": "plaster",
+  "note": "rolled matt warm grey-beige"
+ },
+ "plaster_grey": {
+  "surface": "plaster",
+  "note": "rolled matt mid grey"
+ },
+ "plaster_dark": {
+  "surface": "plaster",
+  "note": "charcoal accent wall"
+ },
+ "plaster_old": {
+  "surface": "plaster",
+  "note": "uneven older plaster with hairline cracks"
+ },
+ "wall_ward_green": {
+  "surface": "plaster",
+  "note": "two-tone hospital paint: green dado to 1.25 m, off-white above"
+ },
+ "wall_ward_white": {
+  "surface": "plaster",
+  "note": "aged off-white hospital paint"
+ },
+ "wall_ward_green_plain": {
+  "surface": "plaster",
+  "note": "green paint without band"
+ },
+ "ceiling_ward": {
+  "surface": "plaster",
+  "note": "stained plaster ceiling"
+ },
+ "marble_dark": {
+  "surface": "stone",
+  "note": "polished black slabs with fine veins"
+ },
+ "marble_dark_plain": {
+  "surface": "stone",
+  "note": "one polished slab: counters, table tops"
+ },
+ "marble_light": {
+  "surface": "stone",
+  "note": "honed pale marble slabs"
+ },
+ "marble_light_plain": {
+  "surface": "stone",
+  "note": "one pale slab"
+ },
+ "granite_counter": {
+  "surface": "stone",
+  "note": "dark speckled counter"
+ },
+ "terrazzo": {
+  "surface": "stone",
+  "note": "ground terrazzo with brass strips"
+ },
+ "tile_bath": {
+  "surface": "tile",
+  "note": "small glazed off-white tile, brick bond"
+ },
+ "tile_wet": {
+  "surface": "tile",
+  "note": "dark stoneware, wet film"
+ },
+ "tile_dark": {
+  "surface": "tile",
+  "note": "dark stoneware, dry"
+ },
+ "tile_ward": {
+  "surface": "tile",
+  "note": "old white wall tile, dirty joints"
+ },
+ "tile_ward_floor": {
+  "surface": "tile",
+  "note": "worn grey mosaic floor of wet rooms"
+ },
+ "glass_clear": {
+  "surface": "glass",
+  "note": "clean float glass, faint prints"
+ },
+ "glass_dirty": {
+  "surface": "glass",
+  "note": "neglected pane"
+ },
+ "glass_tinted": {
+  "surface": "glass",
+  "note": "grey solar glazing"
+ },
+ "glass_wired": {
+  "surface": "glass",
+  "note": "old wired safety glass"
+ },
+ "glass_frosted": {
+  "surface": "glass",
+  "note": "acid-etched: near things readable, far things dissolve"
+ },
+ "glass_reeded": {
+  "surface": "glass",
+  "note": "vertical flutes"
+ },
+ "glass_edge": {
+  "surface": "glass",
+  "note": "narrow sides of panes: polished green edge"
+ },
+ "mirror": {
+  "surface": "glass",
+  "note": "silvered mirror"
+ },
+ "screen_off": {
+  "surface": "glass",
+  "note": "dark display"
+ },
+ "lens_dark": {
+  "surface": "glass",
+  "note": "camera and sensor windows"
+ },
+ "light_panel_cool": {
+  "surface": "plastic",
+  "note": "lit diffuser, 4000 K"
+ },
+ "light_panel_warm": {
+  "surface": "plastic",
+  "note": "lit diffuser, 2900 K"
+ },
+ "light_panel_off": {
+  "surface": "plastic",
+  "note": "the same, dark"
+ },
+ "metal_perforated": {
+  "surface": "metal",
+  "note": "black perforated sheet, 5 mm holes: rack doors, vents"
+ },
+ "steel_brushed": {
+  "surface": "metal",
+  "note": "brushed stainless, grain along U"
+ },
+ "steel_scratched": {
+  "surface": "metal",
+  "note": "used stainless: carts, kick plates, sinks"
+ },
+ "steel_black": {
+  "surface": "metal",
+  "note": "black powder coat, frames"
+ },
+ "steel_galvanized": {
+  "surface": "metal",
+  "note": "spangled zinc: ducts, trays"
+ },
+ "brass_aged": {
+  "surface": "metal",
+  "note": "brass with brown patina"
+ },
+ "bronze_dark": {
+  "surface": "metal",
+  "note": "dark bronze anodised"
+ },
+ "metal_painted_grey": {
+  "surface": "metal",
+  "note": "sprayed grey enamel"
+ },
+ "metal_painted_white": {
+  "surface": "metal",
+  "note": "sprayed white enamel"
+ },
+ "paint_door_green": {
+  "surface": "wood",
+  "note": "old gloss door paint, worn at hand height"
+ },
+ "enamel_rusted": {
+  "surface": "metal",
+  "note": "chipped white enamel with rust"
+ },
+ "carpet_dark": {
+  "surface": "carpet",
+  "note": "charcoal cut pile"
+ },
+ "carpet_office": {
+  "surface": "carpet",
+  "note": "loop-pile tiles laid quarter-turned"
+ },
+ "wool_rug": {
+  "surface": "carpet",
+  "note": "pale woven wool"
+ },
+ "vinyl_ward": {
+  "surface": "vinyl",
+  "note": "worn sheet vinyl with welded seams along V"
+ },
+ "rubber_floor": {
+  "surface": "vinyl",
+  "note": "flecked rubber tile"
+ },
+ "ceiling_tile": {
+  "surface": "plaster",
+  "note": "mineral-fibre boards in a white T-grid"
+ },
+ "ceiling_tile_old": {
+  "surface": "plaster",
+  "note": "the same, yellowed and water-marked"
+ },
+ "asphalt_wet": {
+  "surface": "wet",
+  "note": "rain-soaked asphalt with puddles, drops falling"
+ },
+ "paving_wet": {
+  "surface": "wet",
+  "note": "layered stone slabs in rain"
+ },
+ "soil_garden": {
+  "surface": "soil",
+  "note": "damp bark and soil"
+ },
+ "gravel": {
+  "surface": "stone",
+  "note": "dark river gravel"
+ },
+ "gravel_wet": {
+  "surface": "stone",
+  "note": "the same in rain"
+ },
+ "moss": {
+  "surface": "soil",
+  "note": "cushion moss"
+ },
+ "felt_acoustic": {
+  "surface": "fabric",
+  "note": "pressed felt wall panels"
+ },
+ "fabric_linen": {
+  "surface": "fabric",
+  "note": "undyed linen"
+ },
+ "fabric_wool_grey": {
+  "surface": "fabric",
+  "note": "grey wool upholstery"
+ },
+ "fabric_wool_dark": {
+  "surface": "fabric",
+  "note": "charcoal wool"
+ },
+ "fabric_bedding": {
+  "surface": "fabric",
+  "note": "washed white cotton"
+ },
+ "fabric_curtain": {
+  "surface": "fabric",
+  "note": "heavy unlined drape, translucent"
+ },
+ "fabric_ward_curtain": {
+  "surface": "fabric",
+  "note": "pale sage privacy curtain"
+ },
+ "fabric_sheer": {
+  "surface": "fabric",
+  "note": "thin white voile"
+ },
+ "leather_black": {
+  "surface": "fabric",
+  "note": "black aniline leather"
+ },
+ "leather_cognac": {
+  "surface": "fabric",
+  "note": "cognac leather, waxed"
+ },
+ "rubber_black": {
+  "surface": "plastic",
+  "note": "black rubber"
+ },
+ "plastic_white": {
+  "surface": "plastic",
+  "note": "aged white housing"
+ },
+ "plastic_black": {
+  "surface": "plastic",
+  "note": "black textured housing"
+ },
+ "plastic_grey": {
+  "surface": "plastic",
+  "note": "equipment grey"
+ },
+ "paper": {
+  "surface": "paper",
+  "note": "uncoated paper"
+ },
+ "cardboard": {
+  "surface": "paper",
+  "note": "brown board"
+ }
+}

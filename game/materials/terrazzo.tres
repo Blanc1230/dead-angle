@@ -1,0 +1,34 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_grid.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/terrazzo_c.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/terrazzo_n.webp" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="6"]
+
+[resource]
+resource_name = "terrazzo"
+shader = ExtResource("1")
+shader_parameter/tex_c = ExtResource("2")
+shader_parameter/tex_n = ExtResource("3")
+shader_parameter/mask_macro = ExtResource("4")
+shader_parameter/mask_wear = ExtResource("5")
+shader_parameter/mask_detail = ExtResource("6")
+shader_parameter/tile = Vector2(1, 1)
+shader_parameter/cell = Vector2(1.2, 1.2)
+shader_parameter/joint = 0.004
+shader_parameter/joint_color = Color(0.5412, 0.4353, 0.2471, 1)
+shader_parameter/joint_metal = 1.0
+shader_parameter/joint_rough = 0.38
+shader_parameter/joint_depth = 0.0
+shader_parameter/bevel = 0.0005
+shader_parameter/cell_tone = 0.04
+shader_parameter/cell_tilt = 0.001
+shader_parameter/macro_tone = 0.07
+shader_parameter/macro_rough = 0.14
+shader_parameter/detail_normal = 0.02
+shader_parameter/scratches = 0.2
+shader_parameter/dust = 0.15
+shader_parameter/grime = 0.2
+metadata/surface = &"stone"

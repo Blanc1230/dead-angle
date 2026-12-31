@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MapInfo" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/map_info.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"ward17"
+name_key = &"MAP_WARD17"
+desc_key = &"MAPDESC_WARD17"
+architecture_key = &"MAPARCH_WARD17"
+conditions_key = &"MAPCOND_WARD17"
+time_of_day = "04:17"
+scene_path = "res://maps/ward17/ward17.scn"
+preview_path = "res://assets/ui/previews/ward17.png"
+enemies_min = 8
+enemies_max = 18
+order = 1

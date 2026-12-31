@@ -1,0 +1,213 @@
+{
+"weapons/halden6/own": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -13.2,
+"lufs": -19.2,
+"dur": 0.471,
+"ch": 2,
+"peak": -0.6,
+"centroid": 745,
+"bands": [
+-4.0,
+-4.0,
+-7.7,
+-17.0
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_27",
+"D_31",
+"D_32P",
+"D_8"
+],
+"frames": 0
+},
+"weapons/halden6/near": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -12.2,
+"lufs": -18.3,
+"dur": 0.471,
+"ch": 1,
+"peak": -0.6,
+"centroid": 708,
+"bands": [
+-4.0,
+-3.9,
+-7.8,
+-17.9
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_27",
+"D_31",
+"D_32P",
+"D_8"
+],
+"frames": 0
+},
+"weapons/halden6/tail_small": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.1,
+"lufs": -17.8,
+"dur": 1.027,
+"ch": 2,
+"peak": -1.0,
+"centroid": 776,
+"bands": [
+-6.3,
+-3.2,
+-6.2,
+-21.2
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_27",
+"D_31",
+"D_32P",
+"D_8"
+],
+"frames": 0
+},
+"weapons/halden6/tail_medium": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.0,
+"lufs": -17.9,
+"dur": 1.427,
+"ch": 2,
+"peak": -1.0,
+"centroid": 585,
+"bands": [
+-3.8,
+-3.9,
+-7.9,
+-23.9
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_27",
+"D_31",
+"D_32P",
+"D_8"
+],
+"frames": 0
+},
+"weapons/halden6/tail_large": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -8.7,
+"lufs": -17.3,
+"dur": 2.577,
+"ch": 2,
+"peak": -1.0,
+"centroid": 608,
+"bands": [
+-4.2,
+-3.6,
+-7.7,
+-24.6
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_27",
+"D_31",
+"D_32P",
+"D_8"
+],
+"frames": 0
+},
+"weapons/halden6/tail_corridor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -10.0,
+"lufs": -18.4,
+"dur": 1.877,
+"ch": 2,
+"peak": -1.0,
+"centroid": 527,
+"bands": [
+-3.6,
+-4.0,
+-8.9,
+-23.8
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_27",
+"D_31",
+"D_32P",
+"D_8"
+],
+"frames": 0
+},
+"weapons/halden6/tail_outdoor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.6,
+"lufs": -15.6,
+"dur": 3.064,
+"ch": 2,
+"peak": -1.0,
+"centroid": 584,
+"bands": [
+-7.8,
+-1.6,
+-8.8,
+-34.7
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_27",
+"D_31",
+"D_32P",
+"D_8"
+],
+"frames": 0
+},
+"weapons/halden6/far": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -10.1,
+"lufs": -18.6,
+"dur": 1.903,
+"ch": 1,
+"peak": -1.0,
+"centroid": 503,
+"bands": [
+-6.3,
+-1.6,
+-11.6,
+-42.3
+],
+"src": [
+"D_24P",
+"D_25"
+],
+"frames": 0
+}
+}

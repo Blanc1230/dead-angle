@@ -1,0 +1,31 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_grid.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/stoneware_c.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/stoneware_n.webp" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="6"]
+
+[resource]
+resource_name = "tile_ward_floor"
+shader = ExtResource("1")
+shader_parameter/tex_c = ExtResource("2")
+shader_parameter/tex_n = ExtResource("3")
+shader_parameter/mask_macro = ExtResource("4")
+shader_parameter/mask_wear = ExtResource("5")
+shader_parameter/mask_detail = ExtResource("6")
+shader_parameter/tile = Vector2(1.2, 1.2)
+shader_parameter/cell = Vector2(0.1, 0.1)
+shader_parameter/joint = 0.003
+shader_parameter/joint_color = Color(0.2902, 0.2745, 0.2431, 1)
+shader_parameter/joint_depth = 0.6
+shader_parameter/bevel = 0.0018
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/cell_tone = 0.16
+shader_parameter/cell_tilt = 0.008
+shader_parameter/macro_tone = 0.12
+shader_parameter/dust = 0.35
+shader_parameter/grime = 0.6
+shader_parameter/scratches = 0.3
+metadata/surface = &"tile"

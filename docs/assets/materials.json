@@ -1,0 +1,362 @@
+[
+ {
+  "name": "Asphalt025C",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Asphalt025C",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/asphalt_c.webp, _n.webp"
+ },
+ {
+  "name": "Carpet012",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Carpet012",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/carpet_pile_c.webp, _n.webp"
+ },
+ {
+  "name": "Carpet016",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Carpet016",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/wool_rug_c.webp, _n.webp"
+ },
+ {
+  "name": "Concrete031",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Concrete031",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/concrete_cast_c.webp, _n.webp"
+ },
+ {
+  "name": "Concrete034",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Concrete034",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/concrete_fine_c.webp, _n.webp"
+ },
+ {
+  "name": "Concrete044A",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Concrete044A",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/concrete_board"
+ },
+ {
+  "name": "Fabric030",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Fabric030",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/wool_weave_c.webp, _n.webp"
+ },
+ {
+  "name": "Fabric066",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Fabric066",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/curtain_weave_c.webp, _n.webp"
+ },
+ {
+  "name": "Fingerprints002",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Fingerprints002",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/mask_wear.webp, decals/hand_smear"
+ },
+ {
+  "name": "Fingerprints009",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Fingerprints009",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/mask_glass.webp"
+ },
+ {
+  "name": "Granite002A",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Granite002A",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/granite_c.webp, _n.webp"
+ },
+ {
+  "name": "Gravel024",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Gravel024",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/gravel_c.webp, _n.webp"
+ },
+ {
+  "name": "Ground048",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Ground048",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/mulch_c.webp, _n.webp"
+ },
+ {
+  "name": "Leaking007",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Leaking007",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/decals/damp_base"
+ },
+ {
+  "name": "Leaking012B",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Leaking012B",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/mask_wear.webp"
+ },
+ {
+  "name": "Leaking012C",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Leaking012C",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/decals/drips_wide"
+ },
+ {
+  "name": "Leather026",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Leather026",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/leather_c.webp, _n.webp"
+ },
+ {
+  "name": "Marble012",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Marble012",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/marble_pale_c.webp, _n.webp"
+ },
+ {
+  "name": "Marble016",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Marble016",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/marble_black_c.webp, _n.webp"
+ },
+ {
+  "name": "Metal027",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Metal027",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/powder_black_c.webp, _n.webp"
+ },
+ {
+  "name": "Moss002",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Moss002",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/moss_c.webp, _n.webp"
+ },
+ {
+  "name": "PaintedMetal010",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/PaintedMetal010",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/enamel_rust_c.webp, _n.webp"
+ },
+ {
+  "name": "PaintedPlaster017",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/PaintedPlaster017",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/plaster_old_c.webp, _n.webp"
+ },
+ {
+  "name": "PavingStones127",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/PavingStones127",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/slabs_dark_c.webp, _n.webp"
+ },
+ {
+  "name": "Plastic012B",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Plastic012B",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/plastic_worn_c.webp, _n.webp"
+ },
+ {
+  "name": "Rubber001",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Rubber001",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/rubber_fleck_c.webp, _n.webp"
+ },
+ {
+  "name": "Rubber004",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Rubber004",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/rubber_c.webp, _n.webp"
+ },
+ {
+  "name": "Scratches003",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Scratches003",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/mask_wear.webp, surf/steel_scratch"
+ },
+ {
+  "name": "Scratches005",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Scratches005",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/mask_wear.webp, surf/steel_scratch"
+ },
+ {
+  "name": "SurfaceImperfections003",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/SurfaceImperfections003",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/mask_wear.webp, surf/mask_glass.webp"
+ },
+ {
+  "name": "SurfaceImperfections014",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/SurfaceImperfections014",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/mask_wear.webp, decals/dust_film"
+ },
+ {
+  "name": "Terrazzo001",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Terrazzo001",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/terrazzo_c.webp, _n.webp"
+ },
+ {
+  "name": "Wallpaper002C",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Wallpaper002C",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/decals/mould_a"
+ },
+ {
+  "name": "Wood051",
+  "creator": "ambientCG (Lennart Demes)",
+  "source_url": "https://ambientcg.com/a/Wood051",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/concrete_board; game/assets/textures/surf/espresso_c.webp, _n.webp"
+ },
+ {
+  "name": "garage_floor",
+  "creator": "Jenelle van Heerden (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/garage_floor",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/concrete_ground_c.webp, _n.webp"
+ },
+ {
+  "name": "linoleum_brown",
+  "creator": "Rob Tuytel (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/linoleum_brown",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/linoleum_c.webp, _n.webp"
+ },
+ {
+  "name": "rough_linen",
+  "creator": "colormass, Rico Cilliers (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/rough_linen",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/linen_c.webp, _n.webp"
+ },
+ {
+  "name": "walnut_veneer",
+  "creator": "Jenelle van Heerden (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/walnut_veneer",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "recoloured to a calibrated albedo, resized, channels repacked, partly combined with own noise",
+  "project_path": "game/assets/textures/surf/oak_c.webp, _n.webp; game/assets/textures/surf/walnut_c.webp, _n.webp"
+ },
+ {
+  "name": "belfast_sunset_puresky",
+  "creator": "Dimitrios Savva, Greg Zaal, Jarod Guest (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/belfast_sunset_puresky",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "none (colour is changed in the sky shader)",
+  "project_path": "game/assets/hdri/belfast_sunset_puresky.hdr"
+ },
+ {
+  "name": "kloppenheim_07_puresky",
+  "creator": "Greg Zaal, Jarod Guest (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/kloppenheim_07_puresky",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "none (colour is changed in the sky shader)",
+  "project_path": "game/assets/hdri/kloppenheim_07_puresky.hdr"
+ }
+]

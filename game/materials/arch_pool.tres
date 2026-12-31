@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/shaders/arch_pool.gdshader" id="1_6h136"]
+
+[resource]
+resource_name = "arch_pool"
+render_priority = 0
+shader = ExtResource("1_6h136")
+shader_parameter/deep = null
+shader_parameter/ring_size = null
+shader_parameter/ring_strength = null

@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_grid.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/oak_c.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/oak_n.webp" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="6"]
+
+[resource]
+resource_name = "wood_oak_desk"
+shader = ExtResource("1")
+shader_parameter/tex_c = ExtResource("2")
+shader_parameter/tex_n = ExtResource("3")
+shader_parameter/mask_macro = ExtResource("4")
+shader_parameter/mask_wear = ExtResource("5")
+shader_parameter/mask_detail = ExtResource("6")
+shader_parameter/tile = Vector2(1.5, 1.8)
+shader_parameter/cell = Vector2(1.6, 1.8)
+shader_parameter/joint = 0.0
+shader_parameter/rough_add = 0.02
+shader_parameter/cell_tone = 0.05
+shader_parameter/macro_tone = 0.05
+shader_parameter/hands = 0.0
+shader_parameter/dust = 0.1
+metadata/surface = &"wood"

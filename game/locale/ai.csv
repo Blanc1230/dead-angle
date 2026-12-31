@@ -1,0 +1,90 @@
+keys,en,zh_TW
+AI_SUSPICIOUS_1,What was that?,那是什麼聲音？
+AI_SUSPICIOUS_2,You hear that?,你有聽到嗎？
+AI_SUSPICIOUS_3,Somebody there?,有人在那邊嗎？
+AI_SUSPICIOUS_4,Hold on...,等一下……
+AI_WARN_1,Who's there? Show yourself!,是誰？給我出來！
+AI_WARN_2,I'll shoot! I mean it!,我會開槍！我是說真的！
+AI_INVESTIGATE_1,I'm going to check.,我過去看看。
+AI_INVESTIGATE_2,Taking a look.,我去看一下。
+AI_INVESTIGATE_3,Stay here. I'll check it.,你留在這，我去看。
+AI_NOTHING_1,Nothing here.,這裡沒東西。
+AI_NOTHING_2,Must have been the building.,大概是房子自己的聲音。
+AI_NOTHING_3,I'm hearing things.,是我聽錯了吧。
+AI_NOTHING_4,All clear.,這邊沒事。
+AI_CONTACT_1,There he is!,他在那裡！
+AI_CONTACT_2,Contact! In front of me!,發現目標！就在我前面！
+AI_CONTACT_3,Somebody's in here!,有人闖進來了！
+AI_CONTACT_4,I see him!,我看到他了！
+AI_LOST_1,I lost him.,我跟丟了。
+AI_LOST_2,Where did he go?,他跑去哪了？
+AI_LOST_3,I can't see him anymore.,我看不到他了。
+AI_SEARCH_1,Check every room.,每個房間都要查。
+AI_SEARCH_2,He's still in here. Look.,他還在裡面，找出來。
+AI_SEARCH_3,Go slow. Watch the doors.,慢慢來，注意門口。
+AI_PUSH_1,I'm moving in!,我要上了！
+AI_PUSH_2,Going forward!,我往前推！
+AI_PUSH_3,Cover me!,掩護我！
+AI_FLANK_1,I'm going around.,我從旁邊繞過去。
+AI_FLANK_2,Keep him there. I'll go round.,把他拖在那，我繞過去。
+AI_FLANK_3,Taking the other way.,我走另一邊。
+AI_SUPPRESS_1,Keep his head down!,壓住他，別讓他露頭！
+AI_SUPPRESS_2,He's behind there!,他就躲在那後面！
+AI_RELOAD_1,Reloading!,換彈匣！
+AI_RELOAD_2,I'm out! Changing mags!,沒子彈了！換彈匣！
+AI_HURT_1,I'm hit!,我中彈了！
+AI_HURT_2,He got me!,他打中我了！
+AI_HURT_3,Damn... I'm bleeding.,可惡……我在流血。
+AI_RETREAT_1,Falling back!,我先往後退！
+AI_RETREAT_2,I need to get out of here!,我得離開這裡！
+AI_BODY_1,Man down! Man down!,有人倒下了！有人倒下了！
+AI_BODY_2,He's dead. Somebody's in the building.,他死了。有人闖進來了。
+AI_BODY_3,"Oh no... no, no.",不會吧……不要這樣。
+AI_DOOR_1,That door was closed before.,那扇門剛才是關著的。
+AI_DOOR_2,Who moved this door?,這扇門是誰動的？
+AI_GLASS_1,Broken glass. Careful.,玻璃碎了，小心點。
+AI_GLASS_2,Somebody broke this.,有人把這打破了。
+AI_LIGHT_1,Who turned off the light?,誰把燈關了？
+AI_LIGHT_2,The light's out in here.,這裡的燈滅了。
+AI_GONE_1,It's gone! Somebody took it!,東西不見了！有人拿走了！
+AI_GONE_2,Everybody up. The thing is gone.,全部起來，東西被拿走了。
+AI_BEAM_1,A light. Over there.,那邊有光。
+AI_BEAM_2,Somebody has a flashlight.,有人拿著手電筒。
+AI_FLASH_1,I can't see! I can't see!,我看不到！我看不到！
+AI_FLASH_2,My eyes!,我的眼睛！
+AI_DECOY_1,Nobody. It's a trick.,沒有人，是聲東擊西。
+AI_DECOY_2,Then what made that noise?,那剛才是什麼在響？
+AI_COPY_1,Got it.,收到。
+AI_COPY_2,On my way.,我過去了。
+AI_COPY_3,Coming to you.,我過去找你。
+AI_GIVEUP_1,He's gone. Stay sharp.,人不見了，保持警覺。
+AI_GIVEUP_2,I'm done looking. Back to it.,不找了，回去顧位置。
+AI_GIVEUP_3,Whoever it was got away.,不管是誰，已經跑掉了。
+AI_LOCKED_1,Locked. I'll find another way.,鎖住了，我找別條路。
+AI_IDLE_1,Long night.,今晚真漫長。
+AI_IDLE_2,I hate this place.,我真討厭這地方。
+AI_IDLE_3,What time is it?,現在幾點了？
+AI_IDLE_4,Quiet. Too quiet.,好安靜，太安靜了。
+AI_PAIR_1,With me.,跟我來。
+AI_PAIR_2,Watch my back. Let's go.,你顧後面，我們走。
+AI_PAIR_3,Stay close. We check together.,跟緊，我們一起查。
+AI_WHO_CAUTIOUS,Cautious,謹慎
+AI_WHO_NERVOUS,Nervous,緊張
+AI_WHO_AGGRESSIVE,Aggressive,好鬥
+AI_WHO_DEFENSIVE,Defensive,守勢
+AI_WHO_EXPERIENCED,Experienced,老練
+AI_WHO_UNPREDICTABLE,Unpredictable,難以預測
+AI_STATE_IDLE,At his post,留守崗位
+AI_STATE_ROUTINE,On his round,例行走動
+AI_STATE_SUSPICIOUS,Suspicious,起疑
+AI_STATE_INVESTIGATING,Going to look,前往查看
+AI_STATE_ALERT,Alert and waiting,警戒等待
+AI_STATE_SEARCHING,Searching,搜索中
+AI_STATE_ENGAGING,Engaging,交火
+AI_STATE_REPOSITIONING,Changing position,轉換位置
+AI_STATE_TAKING_COVER,Taking cover,尋找掩護
+AI_STATE_RETREATING,Falling back,後撤
+AI_STATE_RECOVERING,Recovering,喘息恢復
+AI_STATE_RETURNING,Returning to his post,返回崗位
+AI_STATE_STUNNED,Stunned,暈眩
+AI_STATE_DEAD,Down,倒下

@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="DifficultyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/difficulty_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"realism"
+name_key = &"DIFF_REALISM"
+desc_key = &"DIFFDESC_REALISM"
+population = 1.1
+awareness = 1.1
+sight_range = 37
+hearing = 1.25
+reaction_mean = 0.58
+reaction_jitter = 0.16
+decision_quality = 0.9
+aim_error_deg = 4.4
+aim_settle_time = 1.1
+memory_seconds = 45
+communication = 0.9
+investigation = 0.95
+damage_to_player = 0.76
+ammo_factor = 0.75
+utilities = 1
+recovery = 0.0
+show_enemy_direction = false
+allow_crosshair = false
+force_hud = &"immersive"
+score_factor = 2.0

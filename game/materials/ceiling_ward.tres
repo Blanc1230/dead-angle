@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_layered.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/plaster_old_c.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/plaster_old_n.webp" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="6"]
+
+[resource]
+resource_name = "ceiling_ward"
+shader = ExtResource("1")
+shader_parameter/tex_c = ExtResource("2")
+shader_parameter/tex_n = ExtResource("3")
+shader_parameter/mask_macro = ExtResource("4")
+shader_parameter/mask_wear = ExtResource("5")
+shader_parameter/mask_detail = ExtResource("6")
+shader_parameter/tile = Vector2(2.8, 1.4)
+shader_parameter/normal_scale = 0.4
+shader_parameter/macro_tone = 0.1
+shader_parameter/tint = Color(0.8863, 0.8745, 0.8235, 1)
+shader_parameter/macro_tint = Color(0.5255, 0.502, 0.4353, 1)
+shader_parameter/grime = 0.0
+metadata/surface = &"plaster"

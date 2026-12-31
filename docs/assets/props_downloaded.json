@@ -1,0 +1,677 @@
+[
+ {
+  "name": "CoffeeCart_01",
+  "creator": "Joe Seabuhr (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/CoffeeCart_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_coffee_cart/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "Ottoman_01",
+  "creator": "Caspian Fortune (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/Ottoman_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_ottoman_leather/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "SchoolChair_01",
+  "creator": "Ethan Place (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/SchoolChair_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_chair_plastic/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "WetFloorSign_01",
+  "creator": "Fran Calvente (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/WetFloorSign_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_sign_wet_floor/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "binder_notebook",
+  "creator": "DaDrood (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/binder_notebook",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_binder_open/; game/assets/models/ph_binder_closed/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "bleach_bottle",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/bleach_bottle",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_cleaner_bottle/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "bronze_ray_statue",
+  "creator": "Tina (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/bronze_ray_statue",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_bronze_ray/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "bronze_whale_statue",
+  "creator": "Tina (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/bronze_whale_statue",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_bronze_whale/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "calathea_orbifolia_01",
+  "creator": "Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/calathea_orbifolia_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_calathea_a/; game/assets/models/ph_calathea_b/; game/assets/models/ph_calathea_c/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "cardboard_box_01",
+  "creator": "Rahul Chaudhary (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/cardboard_box_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_box_cardboard/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "ceramic_vase_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/ceramic_vase_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_vase_white_round/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "ceramic_vase_03",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/ceramic_vase_03",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_vase_white_square/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "ceramic_vase_04",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/ceramic_vase_04",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_vase_white_handle/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "clipboard",
+  "creator": "ProgrammerOnCoffee (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/clipboard",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_clipboard/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "coffee_table_round_01",
+  "creator": "Ulan Cabanilla (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/coffee_table_round_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_coffee_table_round/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "covered_car",
+  "creator": "MP (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/covered_car",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_covered_car/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "desk_lamp_arm_01",
+  "creator": "Yann Kervran, Kuutti Siitonen (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/desk_lamp_arm_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_desk_lamp/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "dining_chair_02",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/dining_chair_02",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_dining_chair/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "drawer_cabinet",
+  "creator": "Ulan Cabanilla (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/drawer_cabinet",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_shelf_drawers/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "electric_stove",
+  "creator": "Kuutti Siitonen (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/electric_stove",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_stove_old/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "exterior_aircon_unit",
+  "creator": "Monsta3D (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/exterior_aircon_unit",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_aircon_outdoor/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "fern_02",
+  "creator": "Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/fern_02",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_fern_b/; game/assets/models/ph_fern_c/; game/assets/models/ph_fern_a/; game/assets/models/ph_fern_d/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "fire_alarm",
+  "creator": "Slinc (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/fire_alarm",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_fire_alarm/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "food_apple_01",
+  "creator": "Oliver Harries (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/food_apple_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_apple/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "food_lime_01",
+  "creator": "Oliver Harries (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/food_lime_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_lime/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "hand_truck",
+  "creator": "Mutanzom3D (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/hand_truck",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_hand_truck/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "hanging_picture_frame_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/hanging_picture_frame_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_art_frame_a/; game/assets/models/ph_art_frame_b/; game/assets/models/ph_art_frame_c/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "industrial_microscope",
+  "creator": "Lukas Walzer (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/industrial_microscope",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_microscope/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "industrial_wall_lamp",
+  "creator": "Kuutti Siitonen (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/industrial_wall_lamp",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_bulkhead_lamp/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "korean_fire_extinguisher_01",
+  "creator": "UM JOORIN (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_fire_extinguisher/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "ladder_sectioned_01",
+  "creator": "MP (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/ladder_sectioned_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_ladder/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "marble_bust_01",
+  "creator": "Rico Cilliers (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/marble_bust_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_bust_marble/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "medical_box",
+  "creator": "Ulan Cabanilla (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/medical_box",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_medical_case/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "medical_tape",
+  "creator": "Miroslav Turura (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/medical_tape",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_medical_tape/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "metal_office_desk",
+  "creator": "Ulan Cabanilla (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/metal_office_desk",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_desk_metal/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "metal_stool_02",
+  "creator": "Ulan Cabanilla (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/metal_stool_02",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_stool_metal/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "metal_tool_chest",
+  "creator": "Yann Kervran, John Hutcheson (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/metal_tool_chest",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_tool_chest/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "mid_century_lounge_chair",
+  "creator": "Kuutti Siitonen (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/mid_century_lounge_chair",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_lounge_chair/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "modern_arm_chair_01",
+  "creator": "Vibrant Nordic (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/modern_arm_chair_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_armchair_leather/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "modern_ceiling_lamp_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_pendant_opal/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "modern_coffee_table_02",
+  "creator": "Amin (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/modern_coffee_table_02",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_coffee_table_lattice/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "modern_wooden_cabinet",
+  "creator": "Patrik Pangerl (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/modern_wooden_cabinet",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_sideboard_slatted/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "modular_airduct_rectangular_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/modular_airduct_rectangular_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_duct_single_01/; game/assets/models/ph_duct_double_01/; game/assets/models/ph_duct_triple_01/; game/assets/models/ph_duct_bend_01/; game/assets/models/ph_duct_bend_02/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "mounted_fluorescent_lights",
+  "creator": "Ulan Cabanilla (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/mounted_fluorescent_lights",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_tube_light_a/; game/assets/models/ph_tube_light_b/; game/assets/models/ph_tube_light_c/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "multi_cleaner_5_litre",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/multi_cleaner_5_litre",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_cleaner_canister/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "office_notepads",
+  "creator": "Ulan Cabanilla (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/office_notepads",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_notepad_yellow/; game/assets/models/ph_sticky_notes/; game/assets/models/ph_paper_stack/; game/assets/models/ph_paper_sheet_a/; game/assets/models/ph_paper_sheet_b/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "old_bed_frame",
+  "creator": "Luca B (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/old_bed_frame",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_bed_iron/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "old_tyre",
+  "creator": "MP (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/old_tyre",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_tyre/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "pachira_aquatica_01",
+  "creator": "Rob Tuytel, Rico Cilliers (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/pachira_aquatica_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_pachira_small/; game/assets/models/ph_pachira_medium/; game/assets/models/ph_pachira_tall/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "plastic_container",
+  "creator": "PierreB3D (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/plastic_container",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_container_plastic/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "potted_plant_02",
+  "creator": "Rico Cilliers (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/potted_plant_02",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_plant_broadleaf/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "potted_plant_04",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/potted_plant_04",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_plant_succulent/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "power_box_01",
+  "creator": "Rico Cilliers, Yann Kervran (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/power_box_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_breaker_box/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "projector_screen",
+  "creator": "PeterM (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/projector_screen",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_projector_screen/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "security_camera_01",
+  "creator": "Alexander Otterbeck, Yann Kervran (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/security_camera_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_camera_housing/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "security_camera_02",
+  "creator": "Garrison Gager, Yann Kervran (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/security_camera_02",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_camera_small/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "side_table_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/side_table_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_side_table/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "standing_picture_frame_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/standing_picture_frame_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_photo_frame/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "stationery_supplies",
+  "creator": "Mateusz Sadek (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/stationery_supplies",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_pen_cup/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "steel_frame_shelves_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/steel_frame_shelves_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_shelf_steel_low/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "steel_frame_shelves_03",
+  "creator": "Ulan Cabanilla (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/steel_frame_shelves_03",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_shelf_steel_wide/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "tea_set_01",
+  "creator": "James Ray Cock, Rico Cilliers, Jurita Burger (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/tea_set_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_teapot/; game/assets/models/ph_cup_saucer/; game/assets/models/ph_plate_stack/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "throw_pillows_01",
+  "creator": "Serhii Khromov (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/throw_pillows_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_cushion_linen/; game/assets/models/ph_cushion_wool/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "tool_cart",
+  "creator": "Savva Zakharov (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/tool_cart",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_cart_steel/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "trashbag",
+  "creator": "Benny Weimer (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/trashbag",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_trash_bag/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "utility_box_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/utility_box_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_utility_cabinet/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "vintage_crutches_01",
+  "creator": "James Ray Cock (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/vintage_crutches_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_crutches/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "vintage_stapler",
+  "creator": "Mateusz Sadek (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/vintage_stapler",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_stapler/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "wall_clock",
+  "creator": "PierreB3D (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/wall_clock",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_wall_clock/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "wheelchair_01",
+  "creator": "Garreth Dean (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/wheelchair_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_wheelchair/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "wine_bottles_01",
+  "creator": "Rico Cilliers, Jurita Burger (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/wine_bottles_01",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_bottle_wine_a/; game/assets/models/ph_bottle_wine_b/; game/assets/models/ph_bottle_wine_c/; game/assets/models/ph_bottle_champagne/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "wooden_bowl_02",
+  "creator": "Kuutti Siitonen (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/wooden_bowl_02",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_bowl_wood/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "wooden_cutting_board",
+  "creator": "Kuutti Siitonen (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/wooden_cutting_board",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_cutting_board/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "worn_metal_rack",
+  "creator": "Luca B (Poly Haven)",
+  "source_url": "https://polyhaven.com/a/worn_metal_rack",
+  "license": "CC0 1.0",
+  "attribution": "",
+  "modifications": "parts separated or joined, decimated, colours and roughness unified, third-party lettering removed where needed, own collision boxes",
+  "project_path": "game/assets/models/ph_rack_worn/; textures in game/assets/models/_ph/"
+ },
+ {
+  "name": "Red Pleather Rolling Office Chair / Office Chair",
+  "creator": "zhixson; SDF version by Cole Biesemeyer (Open Robotics)",
+  "source_url": "https://fuel.gazebosim.org/1.0/OpenRobotics/models/Office%20Chair",
+  "license": "CC BY 4.0",
+  "attribution": "\"Red Pleather Rolling Office Chair\" by zhixson (https://sketchfab.com/3d-models/red-pleather-rolling-office-chair-d36c84dc98284e93b6719cc67ea01514), distributed by Open Robotics on Gazebo Fuel as \"Office Chair\", licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes: recoloured to charcoal, textures reduced to 1K, converted, collision boxes added.",
+  "modifications": "recoloured, textures reduced to 1K, converted, own collision boxes",
+  "project_path": "game/assets/models/ph_office_chair/; textures in game/assets/models/_ph/"
+ }
+]

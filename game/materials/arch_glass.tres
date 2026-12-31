@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/shaders/arch_rain_glass.gdshader" id="1_vbc5j"]
+[ext_resource type="Texture2D" path="res://fx/tex/crack.png" id="2_atp84"]
+[ext_resource type="Texture2D" path="res://fx/tex/rain_drops.png" id="3_io8ly"]
+[ext_resource type="Texture2D" path="res://fx/tex/puff_noise.png" id="4_yn4up"]
+[ext_resource type="Texture2D" path="res://fx/tex/rain_trails.png" id="5_8ldla"]
+
+[resource]
+resource_name = "arch_glass"
+render_priority = 0
+shader = ExtResource("1_vbc5j")
+shader_parameter/crack_map = ExtResource("2_atp84")
+shader_parameter/hits = null
+shader_parameter/hit_count = null
+shader_parameter/drops = ExtResource("3_io8ly")
+shader_parameter/trails = ExtResource("5_8ldla")
+shader_parameter/grime = ExtResource("4_yn4up")
+shader_parameter/amount = null
+shader_parameter/absorb = null
+shader_parameter/tint = null
+shader_parameter/refraction = null
+shader_parameter/detail_end = null
+shader_parameter/wet = false
+shader_parameter/mirror = null
+shader_parameter/shade = null
+shader_parameter/shade_glow = null

@@ -1,0 +1,10 @@
+[gd_resource type="Environment" format=3]
+
+[ext_resource type="Sky" path="res://materials/sky/sky_night.tres" id="1_hhe53"]
+
+[resource]
+background_mode = 2
+sky = ExtResource("1_hhe53")
+ambient_light_source = 3
+reflected_light_source = 2
+tonemap_mode = 4

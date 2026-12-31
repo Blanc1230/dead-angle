@@ -1,0 +1,6 @@
+[
+ {"name": "Application icon, boot picture and sign", "creator": "DEAD ANGLE", "source_url": "", "license": "Original work", "attribution": "", "modifications": "drawn by source/ui/make_icon.py; the lettering uses IBM Plex Sans (see fonts)", "project_path": "game/assets/ui/icon/icon.icns; game/assets/ui/icon/icon.png; game/assets/ui/icon/splash.png; game/assets/ui/icon/sign.png"},
+ {"name": "Schematic plans of the three buildings and the training hall", "creator": "DEAD ANGLE", "source_url": "", "license": "Original work", "attribution": "", "modifications": "drawn at run time from written coordinates", "project_path": "game/ui/widgets/ui_plan_data.gd"},
+ {"name": "Preview photographs of the buildings", "creator": "DEAD ANGLE", "source_url": "", "license": "Original work", "attribution": "", "modifications": "pictures taken in the running game from the camera marks of each building; what they show is listed with the buildings and props", "project_path": "game/assets/ui/previews/*"},
+ {"name": "Interface texts in English and Traditional Chinese", "creator": "DEAD ANGLE", "source_url": "", "license": "Original work", "attribution": "", "modifications": "", "project_path": "game/locale/*.csv"}
+]

@@ -1,0 +1,8 @@
+#!/bin/zsh
+# tools/snapshot DIR   freezes game/, source/ and tools/ in DIR as an APFS clone: instant, takes no space until something differs.
+# Long test rounds run from there, so that work on the real files cannot disturb them, and with a queue of their own, so that they never keep
+# anybody waiting. Do not measure speed while such a round is running.
+set -e; root="${0:A:h:h}"; to="$1"; [[ -n "$to" && ! -e "$to" ]] || { echo "usage: tools/snapshot NEW_DIR"; exit 2; }
+mkdir -p "$to"; for d in game source; do cp -Rc "$root/$d" "$to/$d"; done
+mkdir "$to/tools"; for f in "$root"/tools/*(N); do case "${f:t}" in godot-4.8|venv) ln -s "$f" "$to/tools/${f:t}";; *) cp -Rc "$f" "$to/tools/";; esac; done
+mkdir "$to/tools/.locks"; git -C "$root" rev-parse --short HEAD > "$to/COMMIT"; echo "snapshot $to of $(cat "$to/COMMIT") and the uncommitted changes"

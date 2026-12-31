@@ -1,0 +1,61 @@
+"""THE RESIDENCE, bathrooms (some pieces also serve the other maps)."""
+import sys, os; sys.path += [os.path.dirname(os.path.abspath(__file__)), os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")]
+from propkit import *
+from kitchen import hung, tap
+T = "residence any"; S = dict(mount="table", gi="dynamic", movable=True)
+def oval(w, d, z, n=48, p=2.35, dy=0.): return [(w / 2 * math.copysign(abs(math.cos(a)) ** (2 / p), math.cos(a)), dy + d / 2 * math.copysign(abs(math.sin(a)) ** (2 / p), math.sin(a)), z) for a in [6.28318 * i / n for i in range(n)]]
+def ovals(l, mat, n=48, p=2.35, caps=True, ang=180.): g = loft([oval(a, b, z, n, p, *r) for a, b, z, *r in l], mat, caps, False, ang); return g
+@prop("bathtub_oval", tags=T, surface="tile", desc="Freestanding oval tub 1.7 x 0.8 m, matt white mineral cast, waste and overflow")
+def tub(p):
+    p.add(ovals([(1.30, .50, 0), (1.34, .54, .006), (1.42, .60, .12), (1.58, .71, .40), (1.688, .788, .55), (1.70, .80, .562), (1.702, .802, .570), (1.69, .79, .577), (1.665, .765, .575), (1.65, .75, .56), (1.55, .66, .38), (1.40, .55, .17), (1.24, .43, .115), (.9, .3, .103), (.1, .06, .10)], "porcelain", 64)); p.add(cyl(.035, .006, .002, 28, "steel_brushed").at(0, .0, .1), cyl(.03, .006, .002, 24, "steel_brushed").rot(x=70).at(0, -.327, .47)); [p.solid(*q) for q in ((1.5, .7, .12), (.12, .74, .56, -.76), (.12, .74, .56, .76), (1.5, .1, .56, 0, -.34), (1.5, .1, .56, 0, .34))]
+@prop("tub_filler", tags=T, surface="metal", desc="Floor-standing black tub mixer with hand shower")
+def tubf(p):
+    p.add(cyl(.06, .012, .003, 28, "metal_black"), tube([(0, 0, .01), (0, 0, .98), (0, .24, .98), (0, .24, .93)], .014, 14, .05, "metal_black"), box(.16, .05, .05, .008, 2, "metal_black").at(0, 0, .74)); [p.add(cyl(.02, .03, .003, 20, "metal_black").rot(y=s * 90).at(s * .08, 0, .765), tube([(s * .1, 0, .765), (s * .1, .05, .775)], .004, 8, 0, "metal_black")) for s in (-1, 1)]
+    p.add(cyl(.012, .2, .002, 16, "metal_black").rot(x=-12).at(.045, .045, .80), tube(spline([(.045, .04, .8), (.05, .09, .62), (.03, .1, .42), (.02, .06, .55), (.02, .03, .73)], 6), .006, 8, 0, "steel_brushed")); p.solid(.08, .1, .98)
+@prop("washbasin_console", tags=T, surface="stone", mount="wall", desc="Wall-hung basin unit 1.4 m: marble top, bowl basin, wall tap, two walnut drawers. Origin on the wall at floor level", gi="static")
+def basin(p):
+    y = .25; p.add(box(1.4, .5, .04, .002, 2, "marble_black", "x").at(0, y, .80), box(1.36, .46, .34, .001, 1, "walnut_dark", "x").at(0, y - .01, .45)); [p.add(box(.678, .02, .335, .0015, 1, "walnut", "x").at(s * .3405, .492, .452)) for s in (-1, 1)]; p.add(box(1.36, .01, .012, 0, 1, "void").at(0, .488, .788))
+    p.add(ovals([(.36, .27, 0), (.40, .30, .01), (.52, .37, .09), (.55, .40, .135), (.548, .398, .140), (.535, .385, .139), (.50, .35, .09), (.34, .23, .022), (.06, .05, .014)], "porcelain", 48).at(0, y + .02, .84), cyl(.022, .004, .001, 20, "steel_brushed").at(0, y + .02, .852)); p.add(cyl(.026, .012, .002, 24, "metal_black").rot(x=-90).at(0, 0, 1.07), tube([(0, 0, 1.07), (0, .2, 1.07), (0, .2, 1.045)], .012, 14, .02, "metal_black"), cyl(.026, .012, .002, 24, "metal_black").rot(x=-90).at(.13, 0, 1.07), cyl(.02, .05, .002, 20, "metal_black").rot(x=-90).at(.13, .01, 1.07), box(.008, .07, .008, .002, 1, "metal_black").at(.13, .07, 1.09))
+    p.solid(1.4, .5, .4, 0, y, .44).solid(.55, .4, .14, 0, y, .84)
+@prop("washbasin_office", tags="level38 ward17 any", surface="tile", mount="wall", desc="Plain wall-hung ceramic basin 0.55 m with chrome mixer and bottle trap. Origin on the wall at floor level")
+def basin2(p):
+    p.add(loft([[(x, y + .22, z) for x, y in rrect(w, d, r, 5)] for w, d, r, z in ((.40, .30, .10, .68), (.50, .40, .11, .73), (.55, .44, .10, .80), (.55, .44, .10, .845), (.545, .435, .098, .85), (.50, .39, .09, .85), (.47, .35, .10, .83), (.36, .24, .10, .745), (.08, .08, .035, .735))], "porcelain", angle=70)); p.add(cyl(.02, .004, .001, 20, "steel_polished").at(0, .22, .737), group(cyl(.024, .1, .004, 24, "steel_polished"), tube([(0, .0, .07), (0, .13, .085), (0, .13, .07)], .011, 12, .015, "steel_polished"), box(.018, .07, .012, .004, 1, "steel_polished").rot(x=12).at(0, .0, .105)).at(0, .055, .85)); p.add(tube([(0, .22, .70), (0, .22, .52)], .016, 14, 0, "steel_polished"), cyl(.032, .12, .008, 20, "steel_polished").at(0, .22, .44), tube([(0, .22, .53), (0, .0, .53)], .015, 14, 0, "steel_polished"), cyl(.032, .006, .001, 20, "steel_polished").rot(x=-90).at(0, 0, .53)); p.solid(.55, .44, .17, 0, .22, .68)
+@prop("toilet_wall_hung", tags="residence level38 any", surface="tile", mount="wall", desc="Wall-hung toilet with soft-close lid and black flush plate. Origin on the wall at floor level")
+def wc(p):
+    def rr(w, l, z, y0=.0, n=40): return [((w / 2) * math.sin(a) * (1 if math.cos(a) > 0 else 1.0), y0 + (l * .56 * (1 + 0) if False else l * .5) + (l * .5) * (math.copysign(abs(math.cos(a)) ** (.62 if math.cos(a) < 0 else 1), math.cos(a))), z) for a in [-6.28318 * i / n for i in range(n)]]
+    p.add(loft([rr(.22, .40, .09), rr(.27, .45, .13), rr(.34, .51, .25), rr(.362, .53, .34), rr(.364, .532, .392), rr(.355, .525, .40), rr(.26, .42, .40, .05), rr(.22, .36, .36, .07), rr(.10, .16, .22, .14)], "porcelain", angle=60)); p.add(loft([rr(.366, .455, .402, .085), rr(.372, .462, .408, .082), rr(.37, .46, .428, .083), rr(.35, .44, .4345, .09)], "plastic_white", angle=60), tube([(-.09, .075, .417), (.09, .075, .417)], .011, 10, 0, "steel_brushed")); p.add(box(.25, .012, .165, .004, 2, "metal_black").at(0, .006, .98), *[box(.112, .004, .145, .002, 1, "metal_black").at(s * .0585, .013, .99) for s in (-1, 1)]); p.solid(.37, .54, .42, 0, .27).solid(.25, .02, .165, 0, .01, .98)
+@prop("shower_glass", tags=T, surface="glass", desc="Walk-in shower: 1.2 m glass screen with black profile, rain head, hand shower, thermostat, drain. Wall at -y", texel=.1)
+def shower(p):
+    y0 = -.6; p.add(box(1.3, 1.2, .012, .003, 1, "stone_tray").at(0, 0, 0), box(.7, .06, .004, .001, 1, "steel_brushed").at(0, y0 + .12, .011)); [p.add(box(.012, .05, .002, 0, 1, "void").at(-.32 + i * .032, y0 + .12, .0142)) for i in range(21)]
+    p.add(box(.02, .02, 2.1, .002, 1, "metal_black").at(.64, y0 + .01, .012), box(.012, .02, .012, 0, 1, "metal_black").at(.64, .56, 2.09), bar([(.64, .5, 2.1), (-.6, .5, 2.1), (-.6, y0, 2.1)], .014, .014, 0, "metal_black") if False else tube([(.64, .45, 2.1), (.64, y0, 2.1)], .006, 6, 0, "metal_black"))
+    x = -.1; p.add(tube([(x, y0 + .06, 1.05), (x, y0 + .06, 2.2), (x, y0 + .45, 2.2), (x, y0 + .45, 2.15)], .011, 12, .05, "metal_black"), cyl(.125, .01, .003, 44, "metal_black").at(x, y0 + .45, 2.14), box(.3, .05, .05, .01, 2, "metal_black").at(x, y0 + .055, 1.02), *[cyl(.024, .035, .003, 22, "metal_black").rot(y=s * 90).at(x + s * .15, y0 + .055, 1.045) for s in (-1, 1)], *[cyl(.022, .05, .002, 18, "metal_black").rot(x=-90).at(x, y0, z) for z in (1.75,)])
+    p.add(cyl(.045, .02, .004, 26, "metal_black").rot(x=-65).at(x + .0, y0 + .12, 1.62), tube([(x, y0 + .12, 1.62), (x, y0 + .07, 1.45)], .010, 12, 0, "metal_black"), tube(spline([(x, y0 + .07, 1.45), (x + .10, y0 + .09, 1.1), (x + .15, y0 + .08, .72), (x + .05, y0 + .07, .7), (x + .02, y0 + .06, 1.02)], 7), .0065, 8, 0, "steel_brushed"))
+    p.add(box(.3, .1, .008, .002, 1, "metal_black").at(.4, y0 + .05, 1.15), *[lathe([(0, 0), (.028, 0), (.028, .13), (.012, .15), (.012, .17), (0, .17)], 18, m, 45).at(.32 + i * .075, y0 + .05, 1.158) for i, m in enumerate(("glass_bottle", "ceramic_white", "ceramic_black"))]); p.node("Glass", "dynamic"); p.add(box(.008, 1.16, 2.08, .001, 1, "glass_clear").at(.64, -.01, .012)); p.solid(.02, 1.18, 2.1, .64, 0, 0, surface="glass").solid(1.3, 1.2, .012)
+@prop("towel_rail", tags="residence any", surface="fabric", mount="wall", desc="Heated black towel ladder with two hung towels", gi="dynamic")
+def trail(p):
+    [p.add(box(.03, .03, 1.2, .004, 1, "metal_black").at(s * .25, .06, -.6), cyl(.012, .06, .001, 12, "metal_black").rot(x=-90).at(s * .25, 0, .45), cyl(.012, .06, .001, 12, "metal_black").rot(x=-90).at(s * .25, 0, -.45)) for s in (-1, 1)]
+    for i in range(9): p.add(tube([(-.25, .075, -.52 + i * .13), (.25, .075, -.52 + i * .13)], .009, 10, 0, "metal_black"))
+    p.add(hung(.42, .52, .40, "towel_white", .075, .015, .011, 4, 1).at(0, 0, .52), hung(.40, .40, .33, "towel_grey", .075, .015, .011, 9, 2).at(.015, 0, -.13)); p.solid(.5, .1, 1.2, 0, .06, -.6)
+@prop("towels_folded", tags="residence any", surface="fabric", mass=1, desc="Stack of three folded towels", **S)
+def tfold(p):
+    for i in range(3): p.add(*[puffbox(.33 - i * .004, .24, .019, .02, .009, "towel_white" if i != 1 else "towel_grey", 3, .003, 5).at(0, rnd(-.003, .003), i * .056 + k * .0185) for k in range(3)])
+@prop("towel_floor", tags="residence any", surface="fabric", desc="Bath towel dropped on the floor, lying in broad folds", gi="dynamic", collide=False)
+def tfl(p):
+    """It falls in waves that are longer than the way they lie on, and so comes to rest in a few broad, flat folds."""
+    def way(u, v):
+        x = (u - .5) * .55 * (1 - .18 * math.sin(v * 3.1 + 14)) + .05 * math.sin(v * 4.3 + 14); y = (v - .5) * .525 + .035 * math.sin(u * 4 + 18.2); t = -.4 * (v - .5)
+        return x * math.cos(t) - y * math.sin(t) * .2, y + x * math.sin(t), .085 * (.55 + .45 * math.sin(u * 2.4 + v * 2 + 23.8)) * math.sin(v * 18.85 + .9 * math.sin(u * 3 + 14))
+    q = drape(.55, 1.05, [box(5, 5, .05, 0).at(0, 0, -.05)], (0, 0, .09), "towel_white", .02, 90, .007, 2., 12., .35, shape=way, crumple=.003, self_col=True, friction=20., dist=.005); q.v[:, 2] -= q.v[:, 2].min(); p.add(q)
+@prop("mirror_round_lit", tags=T, surface="glass", mount="wall", desc="Round mirror 0.8 m with a soft backlight ring, lit", gi="dynamic", collide=False)
+def mr(p): p.add(cyl(.34, .022, .002, 56, "metal_black").rot(x=-90), lathe([(.33, 0), (.365, 0), (.365, .012), (.33, .012)], 64, "light_neutral", close=True).rot(x=-90).at(0, .006, 0), cyl(.4, .006, .0015, 72, "glass_black").rot(x=-90).at(0, .022, 0), lathe([(.397, 0), (0, 0)], 72, "mirror").rot(x=-90).at(0, .0284, 0)); p.light("Light", 0, .06, 0, kind="omni", kelvin=3000, lumens=500, range=4.)
+@prop("mirror_wide", tags="residence level38 ward17 any", surface="glass", mount="wall", desc="Plain wall mirror 1.4 x 0.9 m", gi="dynamic")
+def mw(p): p.add(box(1.4, .008, .9, .001, 1, "glass_black").at(0, .012, -.45), card(1.396, .896, "mirror").at(0, .0163, -.448), box(1.3, .01, .8, 0, 1, "metal_black").at(0, .004, -.4))
+@prop("toilet_roll_holder", tags="residence level38 ward17 any", surface="metal", mount="wall", desc="Toilet roll on a black holder, loose end hanging", gi="dynamic", collide=False)
+def roll(p): p.add(box(.05, .012, .05, .002, 1, "metal_black").at(-.075, .006, -.025), tube([(-.075, .01, 0), (-.075, .075, 0), (.06, .075, 0)], .007, 10, .012, "metal_black"), lathe([(.02, 0), (.055, 0), (.055, .1), (.02, .1)], 36, "tissue", close=True).rot(y=90).at(-.05, .075, -.013), surf(lambda u, v: (-.05 + u * .1, .1305 + .004 * v * math.sin(u * 5 + 1), -.013 - v * .10), 4, 5, "tissue", thick=.0004))
+@prop("bath_mat", tags="residence any", surface="fabric", desc="Tufted bath mat, wet footprints", gi="dynamic", collide=False)
+def mat_(p): p.add(puffbox(.8, .5, .02, .04, .008, "towel_grey", 2, .003, 8))
+@prop("toiletries", tags="residence any", surface="plastic", mass=1, desc="Tray with toothbrush glass, bottles and cream jar", **S)
+def toi(p):
+    p.add(slab(.28, .15, .012, .012, .003, 1, 3, "marble_white"), cup(.036, .1, .002, 26, "glass_frost", .034).at(-.09, .01, .012)); [p.add(group(tube([(0, 0, 0), (0, 0, .17)], .0035, 8, 0, "tint_plastic").tint(*c), box(.011, .008, .028, .002, 1, "plastic_white").at(0, .006, .145)).rot(x=a, y=b).at(-.09 - b * .0006, .01, .016)) for a, b, c in ((8, 14, (.05, .06, .07)), (-10, -9, (.35, .12, .08)))]
+    p.add(lathe([(0, 0), (.026, 0), (.028, .003), (.028, .11), (.01, .125), (.01, .15), (0, .15)], 24, "glass_bottle", 45).at(.0, .025, .012), lathe([(0, 0), (.022, 0), (.023, .003), (.023, .075), (0, .077)], 24, "ceramic_white", 45).at(.055, .02, .012), cyl(.032, .03, .002, 28, "glass_frost").at(.095, -.02, .012), cyl(.033, .014, .002, 28, "metal_black").at(.095, -.02, .042))
+if __name__ == "__main__": build()

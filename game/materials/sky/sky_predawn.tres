@@ -1,0 +1,25 @@
+[gd_resource type="Sky" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_sky.gdshader" id="1_0ggle"]
+[ext_resource type="Texture2D" path="res://assets/hdri/kloppenheim_07_puresky.hdr" id="2_igvd3"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fg857"]
+shader = ExtResource("1_0ggle")
+shader_parameter/pano = ExtResource("2_igvd3")
+shader_parameter/turn = 0.0
+shader_parameter/energy = 0.2
+shader_parameter/flatten = 0.62
+shader_parameter/saturation = 0.45
+shader_parameter/tint = Color(0.9, 1, 0.98, 1)
+shader_parameter/mean_color = Vector3(0.27, 0.31, 0.38)
+shader_parameter/haze_color = Vector3(0.06, 0.069, 0.073)
+shader_parameter/haze_sun = Vector3(0.06, 0.069, 0.073)
+shader_parameter/sun_dir = Vector3(0, 0, -1)
+shader_parameter/sun_focus = 1.0
+shader_parameter/haze_height = 0.16
+shader_parameter/haze_amount = 0.95
+shader_parameter/ground_color = Vector3(0.015, 0.017, 0.018)
+
+[resource]
+sky_material = SubResource("ShaderMaterial_fg857")
+process_mode = 1

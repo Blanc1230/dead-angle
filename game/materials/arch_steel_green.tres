@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "arch_steel_green"
+albedo_color = Color(0.17, 0.225, 0.185, 1)
+roughness = 0.52

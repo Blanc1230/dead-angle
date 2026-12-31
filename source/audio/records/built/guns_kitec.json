@@ -1,0 +1,214 @@
+{
+"weapons/kitec/own": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -12.8,
+"lufs": -18.9,
+"dur": 0.439,
+"ch": 2,
+"peak": -0.6,
+"centroid": 1064,
+"bands": [
+-5.3,
+-4.1,
+-5.8,
+-15.5
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_32P",
+"D_8",
+"G_31P",
+"T_27P"
+],
+"frames": 0
+},
+"weapons/kitec/near": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -12.5,
+"lufs": -18.5,
+"dur": 0.439,
+"ch": 1,
+"peak": -0.6,
+"centroid": 1028,
+"bands": [
+-5.4,
+-4.0,
+-5.8,
+-16.1
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_32P",
+"D_8",
+"G_31P",
+"T_27P"
+],
+"frames": 0
+},
+"weapons/kitec/tail_small": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.3,
+"lufs": -18.0,
+"dur": 0.995,
+"ch": 2,
+"peak": -1.0,
+"centroid": 897,
+"bands": [
+-8.0,
+-2.6,
+-5.8,
+-20.2
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_32P",
+"D_8",
+"G_31P",
+"T_27P"
+],
+"frames": 0
+},
+"weapons/kitec/tail_medium": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.7,
+"lufs": -19.1,
+"dur": 1.395,
+"ch": 2,
+"peak": -1.0,
+"centroid": 831,
+"bands": [
+-6.9,
+-2.8,
+-6.4,
+-21.4
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_32P",
+"D_8",
+"G_31P",
+"T_27P"
+],
+"frames": 0
+},
+"weapons/kitec/tail_large": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -7.3,
+"lufs": -15.6,
+"dur": 2.545,
+"ch": 2,
+"peak": -1.0,
+"centroid": 761,
+"bands": [
+-6.4,
+-2.9,
+-6.6,
+-22.8
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_32P",
+"D_8",
+"G_31P",
+"T_27P"
+],
+"frames": 0
+},
+"weapons/kitec/tail_corridor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -11.1,
+"lufs": -20.2,
+"dur": 1.845,
+"ch": 2,
+"peak": -1.0,
+"centroid": 784,
+"bands": [
+-5.9,
+-3.0,
+-6.8,
+-21.4
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_32P",
+"D_8",
+"G_31P",
+"T_27P"
+],
+"frames": 0
+},
+"weapons/kitec/tail_outdoor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.0,
+"lufs": -15.1,
+"dur": 3.033,
+"ch": 2,
+"peak": -1.0,
+"centroid": 660,
+"bands": [
+-8.4,
+-2.0,
+-7.4,
+-35.1
+],
+"src": [
+"D_11",
+"D_13",
+"D_14",
+"D_32P",
+"D_8",
+"G_31P",
+"T_27P"
+],
+"frames": 0
+},
+"weapons/kitec/far": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -9.9,
+"lufs": -19.0,
+"dur": 1.903,
+"ch": 1,
+"peak": -1.0,
+"centroid": 524,
+"bands": [
+-6.4,
+-1.7,
+-11.3,
+-43.0
+],
+"src": [
+"D_25",
+"G_20P",
+"T_17P"
+],
+"frames": 0
+}
+}

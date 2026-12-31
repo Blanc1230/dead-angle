@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>DEAD ANGLE 死角　玩家手冊</title><style>
+@font-face { font-family: Plex; font-weight: 200; src: url(../../game/assets/fonts/IBMPlexSansTC-ExtraLight.ttf); }
+@font-face { font-family: Plex; font-weight: 300; src: url(../../game/assets/fonts/IBMPlexSansTC-Light.ttf); }
+@font-face { font-family: Plex; font-weight: 400; src: url(../../game/assets/fonts/IBMPlexSansTC-Regular.ttf); }
+@font-face { font-family: Plex; font-weight: 500; src: url(../../game/assets/fonts/IBMPlexSansTC-Medium.ttf); }
+@font-face { font-family: PlexMono; font-weight: 400; src: url(../../game/assets/fonts/IBMPlexMono-Regular.ttf); }
+:root { --ink: #1c1d1a; --mute: #6f7069; --line: #cfcabd; --paper: #f5f2ea; --green: #4d5a40; --amber: #a86f1c; }
+@page { size: A4; margin: 21mm 20mm 20mm 20mm; background: #f5f2ea;
+  @bottom-left { content: "DEAD ANGLE 死角"; font: 300 7.5pt Plex; color: #6f7069; letter-spacing: .08em; }
+  @bottom-right { content: counter(page); font: 300 7.5pt Plex; color: #6f7069; } }
+@page cover { margin: 0; background: #0b0c0b; @bottom-left { content: none; } @bottom-right { content: none; } }
+* { box-sizing: border-box; }
+html { background: var(--paper); }
+body { margin: 0; color: var(--ink); font: 300 10.6pt/1.78 Plex, "PingFang TC", sans-serif; text-align: start; line-break: strict; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.cover { page: cover; break-after: page; position: relative; width: 210mm; height: 297mm; background: #0b0c0b; color: #e8e3d8; overflow: hidden; }
+.cover img { position: absolute; left: 0; top: 0; width: 100%; height: 178mm; object-fit: cover; object-position: 42% 50%; }
+.cover .veil { position: absolute; left: 0; top: 118mm; width: 100%; height: 61mm; background: linear-gradient(rgba(11,12,11,0), #0b0c0b); }
+.cover .title { position: absolute; left: 20mm; top: 196mm; font: 200 41pt/1 Plex; letter-spacing: .14em; }
+.cover .zh { position: absolute; left: 20mm; top: 217mm; font: 300 15pt/1 Plex; letter-spacing: .5em; color: #c9c4b8; }
+.cover .rule { position: absolute; left: 20mm; right: 20mm; top: 236mm; height: .3mm; background: #3a3c36; }
+.cover .line { position: absolute; left: 20mm; top: 243mm; font: 300 10.5pt/1.7 Plex; color: #e8e3d8; }
+.cover .foot { position: absolute; left: 20mm; right: 20mm; bottom: 16mm; font: 300 8pt/1 Plex; color: #8c8d86; display: flex; justify-content: space-between; }
+h1 { display: none; }
+h2 { font: 300 21pt/1.3 Plex; margin: 0 0 6mm; padding: 0 0 3.4mm; border-bottom: .3mm solid var(--ink); break-before: page; break-after: avoid; }
+h3 { font: 500 11.5pt/1.5 Plex; margin: 6mm 0 2mm; break-after: avoid; }
+h2.near { break-before: auto; margin-top: 12mm; }
+p { margin: 0 0 3mm; orphans: 3; widows: 3; }
+p:has(> strong:only-child) { margin-top: 5mm; break-after: avoid; }
+.quote { display: none; }
+strong { font-weight: 500; }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .22em; }
+ul, ol { margin: 0 0 4mm; padding-left: 5.2mm; }
+li { margin: 0 0 1.3mm; padding-left: 1mm; break-inside: avoid; }
+li::marker { color: var(--mute); font-weight: 300; }
+code { font: 400 8.6pt PlexMono, monospace; background: #e9e4d7; padding: .3mm 1.2mm; }
+figure { margin: 5mm 0 6mm; break-inside: avoid; }
+figure img { display: block; width: 100%; }
+figcaption { font: 300 8.4pt/1.5 Plex; color: var(--mute); margin-top: 1.6mm; }
+table { width: 100%; border-collapse: collapse; margin: 3mm 0 6mm; font-size: 9.8pt; line-height: 1.6; }
+thead { display: table-header-group; }
+th { text-align: left; font-weight: 400; font-size: 8.4pt; color: var(--mute); border-bottom: .3mm solid var(--ink); padding: 0 3mm 1.4mm 0; vertical-align: bottom; }
+td { border-bottom: .15mm solid var(--line); padding: 1.8mm 3mm 1.8mm 0; vertical-align: top; }
+td:first-child { white-space: nowrap; padding-right: 6mm; }
+.cross td:first-child { color: var(--mute); }
+tr { break-inside: avoid; }
+.contents { break-after: page; }
+.contents ol { list-style: none; padding: 0; margin: 8mm 0 0; columns: 1; }
+.contents li { display: flex; border-bottom: .15mm solid var(--line); padding: 2.1mm 0; margin: 0; font-size: 10.5pt; }
+.contents li span { width: 12mm; color: var(--mute); font: 300 10.5pt/1.78 Plex; }
+.contents a { text-decoration: none; }
+#appendix ~ h2 { font-size: 14pt; break-before: auto; border-bottom: 0; margin: 8mm 0 0; padding: 0; }
+.appendix table { font-size: 8.8pt; } .appendix td { padding: 1.05mm 3mm 1.15mm 0; } .appendix td:first-child { width: 44mm; }
+@media screen { body { max-width: 860px; margin: 0 auto; padding: 0 32px 80px; font-size: 16px; } .cover { width: auto; height: 78vh; margin: 0 -32px 48px; } .cover img { height: 62%; } .cover .veil { display: none; }
+  .cover .title { top: 66%; left: 32px; } .cover .zh { top: 78%; left: 32px; } .cover .rule { top: 85%; left: 32px; right: 32px; } .cover .line { top: 87%; left: 32px; } .cover .foot { display: none; }
+  h2 { margin-top: 64px; } table { font-size: 15px; } th, figcaption { font-size: 13px; } }
+</style></head><body>
+<section class="cover"><img src="img/residence.jpg" alt=""><div class="veil"></div><div class="title">DEAD ANGLE</div><div class="zh">死角　玩家手冊</div><div class="rule"></div>
+<div class="line">你永遠無法看見房間的全貌。<br>You never see the entire room.</div><div class="foot"><span>版本 0.9.0</span><span>適用 Apple 晶片的 Mac</span></div></section>
+<section class="contents"><p>DEAD ANGLE 是單人的室內戰術射擊遊戲。你一個人走進一棟陌生的建築，對手是由電腦控制、會看、會聽、會猶豫也會犯錯的人。節奏很慢，中彈的代價很高。先聽，再看，最後才開槍。</p><ol><li><span>1</span><a href="#1-安裝與啟動">安裝與啟動</a></li><li><span>2</span><a href="#2-第一次遊玩">第一次遊玩</a></li><li><span>3</span><a href="#3-操作方式">操作方式</a></li><li><span>4</span><a href="#4-三種任務">三種任務</a></li><li><span>5</span><a href="#5-三棟建築">三棟建築</a></li><li><span>6</span><a href="#6-難度">難度</a></li><li><span>7</span><a href="#7-武器與戰術裝備">武器與戰術裝備</a></li><li><span>8</span><a href="#8-聲音與光線">聲音與光線</a></li><li><span>9</span><a href="#9-遊戲中的介面">遊戲中的介面</a></li><li><span>10</span><a href="#10-評分與紀錄">評分與紀錄</a></li><li><span>11</span><a href="#11-實戰建議">實戰建議</a></li><li><span>12</span><a href="#12-設定">設定</a></li><li><span>13</span><a href="#13-效能建議">效能建議</a></li><li><span>14</span><a href="#14-輔助功能">輔助功能</a></li><li><span>15</span><a href="#15-疑難排解">疑難排解</a></li><li><span>16</span><a href="#16-存檔位置與移除">存檔位置與移除</a></li><li><span>附</span><a href="#appendix">操作對照表 Control reference</a></li></ol></section>
+<main><h2 id="1-安裝與啟動">1　安裝與啟動</h2>
+<table class="c2"><thead><tr><th>項目</th><th>需求</th></tr></thead><tbody><tr><td>電腦</td><td>搭載 Apple 晶片（M 系列）的 Mac</td></tr><tr><td>系統</td><td>macOS 14 或更新版本</td></tr><tr><td>儲存空間</td><td>約 2 GB</td></tr><tr><td>輸入裝置</td><td>鍵盤與滑鼠。觸控式軌跡板可以操作選單，但不適合戰鬥</td></tr><tr><td>建議</td><td>耳機。遊戲裡大部分的情報來自聲音</td></tr></tbody></table>
+<ol><li>將「DEAD ANGLE」拖到「應用程式」檔案夾，或留在原處。</li><li>按兩下圖示啟動。不需要安裝其他軟體，也不需要網路連線。</li><li>如果把遊戲複製到另一台 Mac，macOS 第一次可能會擋下它。請到「系統設定」→「隱私權與安全性」，在頁面下方按「強制打開」。</li></ol>
+<p><strong>安裝後第一次啟動時，遊戲會先為這台 Mac 準備圖形資料，需要一到兩分鐘，請讓它跑完；之後啟動只要幾秒。</strong>第一次進入每棟建築時也會多等一會兒。</p>
+<p>遊戲會在滑鼠游標所在的螢幕上以全螢幕開啟。</p>
+<h2 id="2-第一次遊玩">2　第一次遊玩</h2>
+<ol><li><strong>測試畫質。</strong> 第一次啟動時，遊戲會詢問是否要測試這台 Mac。第一次測試約需兩分鐘，之後約 20 秒，會用實際關卡依序測量四種畫質，再建議最適合的一種。選「套用建議」即可。在 M5 的 14 吋 MacBook Pro 上會建議「中」，在一般的 1920 x 1080 螢幕上則是「高」。之後隨時能在「設定」→「畫面」→「測試這台 Mac」重新執行。</li><li><strong>調整亮度。</strong> 在「設定」→「畫面」把亮度調到最暗的角落勉強看得清楚就好。太亮會失去氣氛，太暗會看不見人。</li><li><strong>進訓練館。</strong> 主選單選「訓練」。沿著地上的黃色膠帶走，每一站教一個動作，畫面左上角會寫出該按哪個鍵，不想做的按 Enter 跳過。最後是一棟擺了鋼靶的小屋，踏進去才開始計時。這裡不會受傷，也不會失敗。</li><li><strong>第一次任務。</strong> 選「作戰」，建議從「私邸」、「肅清」、「一般」開始。覺得太難就改成「新手」。</li></ol>
+<figure><img src="img/training.jpg" alt=""><figcaption>訓練館</figcaption></figure>
+<p>主選單的「出動」會直接以上次的地圖、任務、難度與裝備出發。</p>
+<h2 id="3-操作方式">3　操作方式</h2>
+<p>任務中的所有按鍵與滑鼠鍵都可以在「設定」→「操作」重新指定，選單的按鍵則是固定的。以下是預設值，完整對照表請見 <a href="#appendix">附錄</a>。</p>
+<table class="c3"><thead><tr><th>按鍵</th><th>動作</th><th>補充</th></tr></thead><tbody><tr><td>W A S D</td><td>移動</td><td></td></tr><tr><td>滑鼠</td><td>轉動視角</td><td></td></tr><tr><td>滑鼠左鍵</td><td>射擊</td><td></td></tr><tr><td>滑鼠右鍵</td><td>舉槍瞄準</td><td>可改為切換式</td></tr><tr><td>Shift</td><td>快速移動</td><td>只能往前跑，腳步聲很大</td></tr><tr><td>左 Ctrl</td><td>蹲下</td><td>預設為切換式，腳步更輕、槍口更穩</td></tr><tr><td>空白鍵</td><td>翻越</td><td>前方有可翻越的物體時會出現提示</td></tr><tr><td>Q／E</td><td>向左／向右探頭</td><td></td></tr><tr><td>R</td><td>換彈</td><td></td></tr><tr><td>F</td><td>互動</td><td>門、電燈開關、布簾、補給與任務物品</td></tr><tr><td>G</td><td>使用戰術裝備</td><td></td></tr><tr><td>1／2</td><td>主武器／副武器</td><td></td></tr><tr><td>滑鼠滾輪</td><td>切換武器</td><td>對著門時改為移動門扇。在觸控式軌跡板或 Magic Mouse 上用兩指或單指滑動也可以</td></tr><tr><td>V</td><td>切換射擊模式</td><td></td></tr><tr><td>T</td><td>手電筒</td><td></td></tr><tr><td>Tab（按住）</td><td>任務資訊</td><td>遊戲不會暫停</td></tr><tr><td>Esc</td><td>暫停</td><td></td></tr></tbody></table>
+<p><strong>開門有三種方式</strong></p>
+<ul><li><strong>按一下 F</strong>：正常開門，附近的人聽得見。</li><li><strong>按住 F</strong>：慢慢推開，放開就停。聲音很小，適合從門縫觀察。</li><li><strong>滑鼠滾輪</strong>：對著門轉動滾輪，用手一點一點移動門扇。</li></ul>
+<figure><img src="img/door.jpg" alt=""><figcaption>在門前：按一下、按住，或轉動滾輪</figcaption></figure>
+<p><strong>操作感</strong></p>
+<ul><li>靠近牆壁時槍口會自動抬起或放低，槍越長，在門口就越難使用。</li><li>奔跑時無法射擊，停下來到舉槍需要一點時間。</li><li>探頭時只露出頭和一側肩膀，露出的部分會真的被打中。</li></ul>
+<h2 id="4-三種任務">4　三種任務</h2>
+<table class="c3"><thead><tr><th>任務</th><th>目標</th><th>結束條件</th></tr></thead><tbody><tr><td><strong>肅清</strong></td><td>搜索整棟建築，制伏所有敵人</td><td>最後一名敵人倒下</td></tr><tr><td><strong>尋回</strong></td><td>找出指定的物品，帶到任一出口</td><td>帶著物品在出口停留片刻</td></tr><tr><td><strong>死守</strong></td><td>撐過五波攻勢，再從任一出口離開</td><td>擊退第五波後在出口停留片刻</td></tr></tbody></table>
+<p><strong>任務簡報</strong>　出發前會說明事情經過、預估的敵方人數、一項來自現場的觀察，以及沒有人知道的事。每次的內容不一定相同，而且都是真的。</p>
+<figure><img src="img/briefing.jpg" alt=""><figcaption>任務簡報</figcaption></figure>
+<p><strong>肅清</strong>　敵人的位置每次都不同。有些任務會有第二批人在中途抵達，無線電會提醒你。只剩一兩個人、而你又很久沒有找到他們時，他們會開始不安、走動並發出聲音。目標文字會變成「停下來，仔細聽」。</p>
+<p><strong>尋回</strong>　要找的東西依簡報而定：文件箱、資料硬碟、帳冊、冷藏箱或簽章模組。位置每次都不同，通常離你較遠。取走它的聲音會驚動附近的人；就算沒有人聽見，過不久也會有人來查看，一發現東西不見就會通知其他人，所以回程比去程危險。不需要制伏任何人也能完成。在較寬容的難度下，找了很久仍沒找到時，會標示它所在的房間。</p>
+<p><strong>死守</strong>　開場有 16 秒可以找位置。每一波結束後有 22 到 28 秒的空檔，補給會放在不遠處，並標示在畫面上。敵人從你看不見的方向進來，每一波的人數與路線都不同，其中一波會有人把燈關掉。他們不知道你在哪裡，只會先去你最後被聽見或看見的地方，再逐間搜索。保持安靜可以爭取時間，但躲不了一整晚。擊退最後一波後，要自己走到出口。大約 28 秒後會有人追來，別在原地等。</p>
+<p>任務中隨時可以暫停、重新開始或離開，載入時也能按 Esc 取消。中途離開或重新開始的任務，在統計中會記為中止。</p>
+<h2 id="5-三棟建築">5　三棟建築</h2>
+<table class="c4 cross"><thead><tr><th></th><th>私邸</th><th>第十七病區</th><th>三十八樓</th></tr></thead><tbody><tr><td>建築</td><td>清水模豪宅</td><td>逐步停用的醫院</td><td>金融公司辦公樓層</td></tr><tr><td>時間</td><td>23:40，大雨</td><td>04:17，陰天</td><td>17:35，日落</td></tr><tr><td>空間</td><td>挑高、玻璃、中庭</td><td>長走廊、病房、布簾</td><td>玻璃隔間、開放辦公區</td></tr><tr><td>敵人數量</td><td>5–12</td><td>8–18</td><td>10–22</td></tr><tr><td>該注意什麼</td><td>從二樓廊道能同時看見好幾個房間，別人也一樣</td><td>走廊沒有掩護；布簾擋得住視線，擋不住子彈</td><td>到處都是玻璃，你看得見他們時，他們也看得見你</td></tr></tbody></table>
+<figure><img src="img/residence.jpg" alt=""><figcaption>私邸</figcaption></figure>
+<figure><img src="img/ward17.jpg" alt=""><figcaption>第十七病區</figcaption></figure>
+<figure><img src="img/level38.jpg" alt=""><figcaption>三十八樓</figcaption></figure>
+<h2 id="6-難度">6　難度</h2>
+<table class="c3"><thead><tr><th>難度</th><th>特性</th><th>介面</th></tr></thead><tbody><tr><td><strong>新手</strong></td><td>敵人少，察覺慢，反應慢。大部分的傷會自行恢復，彈藥充足</td><td>完整</td></tr><tr><td><strong>一般</strong></td><td>敵人會犯錯，也會跟丟你。建議的起點</td><td>完整</td></tr><tr><td><strong>專業</strong></td><td>敵人會搜索、互相通報，發出聲響就要付出代價</td><td>完整</td></tr><tr><td><strong>老練</strong></td><td>判斷更好，合作更密切。沒有準星，不提示受擊方向，不顯示目標標記</td><td>最多為精簡</td></tr><tr><td><strong>擬真</strong></td><td>人更多，反應更快，傷勢不會恢復，彈藥更少</td><td>僅剩互動按鍵、字幕與剛更新的目標</td></tr></tbody></table>
+<p>較高的難度不會讓敵人變得更耐打，也不會讓他們隔牆知道你的位置。改變的是察覺速度、反應時間、判斷力、記憶、通報，以及你能攜帶的資源。</p>
+<figure><img src="img/operations.jpg" alt=""><figcaption>作戰：建築、任務、難度與最佳紀錄</figcaption></figure>
+<p><strong>自訂難度</strong>　在「作戰」頁按 D，可以逐項調整上述所有數值。自訂難度會顯示成績，但不列入紀錄。</p>
+<h2 id="7-武器與戰術裝備">7　武器與戰術裝備</h2>
+<p>在「裝備」頁選擇一把主武器、一把副武器和一種戰術裝備。頁面上的每一個數字都是遊戲實際使用的數值。</p>
+<figure><img src="img/loadout.jpg" alt=""><figcaption>裝備</figcaption></figure>
+<table class="c5"><thead><tr><th>武器</th><th>類型</th><th>彈匣</th><th>可聽見距離</th><th>適合</th></tr></thead><tbody><tr><td><strong>TERN 9</strong></td><td>衝鋒槍，內建消音器</td><td>30</td><td>24 m</td><td>不想驚動整棟樓的時候</td></tr><tr><td><strong>KITE C</strong></td><td>短管步槍</td><td>25</td><td>68 m</td><td>門多、轉角多的建築</td></tr><tr><td><strong>HALDEN 6</strong></td><td>突擊步槍</td><td>30</td><td>75 m</td><td>長走廊與遠距離，能打穿較厚的掩體</td></tr><tr><td><strong>ORSK 12</strong></td><td>泵動霰彈槍</td><td>7</td><td>80 m</td><td>同一個房間之內。逐發裝填，可以隨時中斷</td></tr><tr><td><strong>LODE P9</strong></td><td>制式手槍（副武器）</td><td>15</td><td>58 m</td><td>主武器打空時，拔槍比換彈匣快</td></tr></tbody></table>
+<table class="c2"><thead><tr><th>戰術裝備</th><th>效果</th></tr></thead><tbody><tr><td><strong>閃光裝置</strong></td><td>使面向它的人暫時失明、失聰。你也一樣，記得轉頭</td></tr><tr><td><strong>誘餌發聲器</strong></td><td>丟出去之後持續發出聲響，把人引到別處</td></tr><tr><td><strong>止血繃帶</strong></td><td>約需三秒，期間雙手都騰不出來，最多能處理將近一半的傷勢</td></tr></tbody></table>
+<p><strong>提早換彈不會浪費子彈。</strong> 換下的彈匣裡還剩幾發，就會回到備彈裡。趁槍膛裡還有子彈時換，動作也比打空之後快。右下角的直條代表備彈還夠裝幾個彈匣。</p>
+<h2 id="8-聲音與光線">8　聲音與光線</h2>
+<p><strong>聲音</strong></p>
+<ul><li>你聽到的每一個聲音都來自真實的位置。聲音會穿過關上的門，只是比較小、比較悶。</li><li>敵人在幾公尺之內時，你有機會先聽見他的呼吸，才看見他。</li><li>房間會改變聲音：浴室的瓷磚、挑高的客廳、停車場，聽起來都不同。</li><li>敵人用同樣的方式聽見你。大略的傳播距離如下，隔著門或轉角會短得多：</li></ul>
+<table class="c2"><thead><tr><th>動作</th><th>空曠處大約可聽見的距離</th></tr></thead><tbody><tr><td>蹲下移動</td><td>2 公尺</td></tr><tr><td>走路</td><td>7 公尺</td></tr><tr><td>快速移動</td><td>16 公尺</td></tr><tr><td>按一下開門</td><td>9 公尺</td></tr><tr><td>慢慢推門</td><td>2 公尺</td></tr><tr><td>打破玻璃</td><td>30 公尺</td></tr></tbody></table>
+<ul><li>地面材質有差別。地毯最安靜，金屬、瓷磚與碎玻璃最吵。</li></ul>
+<p><strong>光線</strong></p>
+<ul><li>敵人在亮處看得見你，在暗處要花更久才能確認。蹲下和靜止都有幫助。</li><li>手電筒讓你看清楚房間，也讓整個房間知道你在哪裡。</li><li>電燈開關真的有用。關燈會改變雙方的視線，但燈突然熄滅也會引起注意。</li><li>你打開之後沒有關上的門，會被記得門原本關著的人發現。</li></ul>
+<h2 id="9-遊戲中的介面">9　遊戲中的介面</h2>
+<figure><img src="img/hud.jpg" alt=""><figcaption>任務中的畫面</figcaption></figure>
+<table class="c2"><thead><tr><th>位置</th><th>內容</th></tr></thead><tbody><tr><td>左上</td><td>目前目標、進度、所在房間與距離</td></tr><tr><td>左下</td><td>身體狀態，共十格。低於三格時變成紅色</td></tr><tr><td>右下</td><td>直條代表彈匣：最右邊較長的是槍上的，其餘是備用的。下方是武器、射擊模式與戰術裝備</td></tr><tr><td>中央</td><td>準星。移動與射擊時會張開，瞄準時消失</td></tr><tr><td>下方中央</td><td>互動提示與翻越提示、字幕</td></tr></tbody></table>
+<ul><li><strong>彈匣讀數會慢一拍。</strong> 它模擬你低頭確認彈匣的時間，想早點知道就自己數。</li><li>中彈時，中央周圍的弧線指出子彈來的方向（老練與擬真難度不顯示）。</li><li>目標旁的小方框標示位置與距離，箭頭代表在樓上或樓下。</li></ul>
+<p>「設定」→「介面」提供三種模式：<strong>完整</strong>（常駐顯示）、<strong>精簡</strong>（有變化時才出現）、<strong>沉浸</strong>（只留互動按鍵、字幕，以及目標更新時的短暫文字）。每一項也能單獨關閉。</p>
+<h2 id="10-評分與紀錄">10　評分與紀錄</h2>
+<figure><img src="img/results.jpg" alt=""><figcaption>任務結果</figcaption></figure>
+<p>各項相加滿分 1000 分，再乘上難度係數。每種任務看重的事不同：</p>
+<table class="c5"><thead><tr><th>項目</th><th>肅清</th><th>尋回</th><th>死守</th><th>說明</th></tr></thead><tbody><tr><td>任務目標</td><td>300</td><td>350</td><td>400</td><td>依完成比例</td></tr><tr><td>時間</td><td>150</td><td>150</td><td>—</td><td>在標準時間內完成即得滿分，更快不會加分。敵人越多，標準時間越長</td></tr><tr><td>命中率</td><td>200</td><td>100</td><td>250</td><td>每一發都算，打在已經倒下的人身上不算命中。達到 90 % 即得滿分，低於 15 % 沒有分數。一槍未開也是滿分</td></tr><tr><td>避免受傷</td><td>200</td><td>200</td><td>350</td><td>依承受的傷害扣分，累計 100 點即歸零。之後恢復的傷勢仍然計入</td></tr><tr><td>暴露聲響</td><td>150</td><td>200</td><td>—</td><td>讓整棟建築知道你在哪裡的次數，例如沒有消音的槍聲、打破玻璃</td></tr></tbody></table>
+<p>評等看的是乘上係數之前的總分：S 920、A 780、B 640、C 480，其餘為 D，所以 S 在每個難度都代表同樣的水準。難度係數為新手 0.7、一般 1.0、專業 1.3、老練 1.65、擬真 2.0。任務失敗一律為 D。最佳成績會依「地圖／任務／難度」分別保存，可在「統計」頁查看。訓練與自訂難度不列入紀錄。</p>
+<h2 id="11-實戰建議">11　實戰建議</h2>
+<ol><li><strong>在門口停下來。</strong> 先聽三秒，再決定要不要開。</li><li><strong>不要一次走進房間。</strong> 沿著門框慢慢移動，一次只看一小片，這就是所謂的切角。</li><li><strong>能退的時候就退。</strong> 身後的房間你已經看過，前面的沒有。</li><li><strong>開槍之後換位置。</strong> 他們會朝最後看見或聽見你的地方過去。</li><li><strong>一次只對付一個人。</strong> 如果同時面對兩個人，代表位置選錯了。</li><li><strong>彈匣在安全的地方換</strong>，而不是在需要的時候。</li><li><strong>受傷後找掩護並等待。</strong> 脫離戰鬥約六秒後，部分傷勢會恢復（擬真難度除外）。</li><li><strong>看不見的那個角落，就是你該擔心的地方。</strong></li></ol>
+<h2 id="12-設定">12　設定</h2>
+<p>設定分為六頁，改變會立即生效並自動儲存。每一頁最下方都能單獨還原該頁的預設值。右側會即時顯示目前選項的效果與說明。</p>
+<figure><img src="img/settings.jpg" alt=""><figcaption>設定</figcaption></figure>
+<table class="c2"><thead><tr><th>頁面</th><th>內容</th></tr></thead><tbody><tr><td><strong>畫面</strong></td><td>視窗模式、解析度、垂直同步、幀率上限、亮度、伽瑪值、視野，以及整體畫質與十項細部畫質</td></tr><tr><td><strong>鏡頭</strong></td><td>三種鏡頭風格：<strong>戰術</strong>（清楚、穩定，預設）、<strong>電影</strong>（顆粒、景深、較柔和）、<strong>密錄器</strong>（廣角、變形，槍口與視線會分離）。也可以逐項調整</td></tr><tr><td><strong>操作</strong></td><td>靈敏度、瞄準時靈敏度、平滑、反轉、按住或切換、所有按鍵</td></tr><tr><td><strong>音訊</strong></td><td>八種音量、動態範圍、耳機模式</td></tr><tr><td><strong>介面</strong></td><td>語言、介面模式、各項顯示</td></tr><tr><td><strong>輔助功能</strong></td><td>請見第 14 節</td></tr></tbody></table>
+<ul><li><strong>音量</strong>：調整時會立刻播放該類聲音的範例，任務暫停時也一樣，音量與遊戲中相同。</li><li><strong>動態範圍</strong>：「完整」最接近現實，槍聲非常大。深夜或在公寓裡遊玩請選「夜間」，槍聲會壓低，腳步聲仍然清楚。</li><li><strong>滑鼠</strong>：macOS 的指標加速也會影響遊戲。想要固定的手感，請到「系統設定」→「滑鼠」→「進階」關閉「指標加速」。</li></ul>
+<h2 id="13-效能建議">13　效能建議</h2>
+<p>以下數值是用這個版本在「中」畫質下實測的結果，關閉幀率上限與垂直同步。四種畫質的完整比較與調整順序請見畫質指南。</p>
+<table class="c2"><thead><tr><th>項目</th><th>數值</th></tr></thead><tbody><tr><td>測試機型</td><td>14 吋 MacBook Pro，Apple M5，24 GB 記憶體，全螢幕 3024 x 1898</td></tr><tr><td>建議畫質</td><td>中</td></tr><tr><td>私邸 平均／最低 1 %</td><td>步行 96／67 fps，交火 98／71 fps</td></tr><tr><td>第十七病區 平均／最低 1 %</td><td>步行 106／67 fps，交火 92／46 fps</td></tr><tr><td>三十八樓 平均／最低 1 %</td><td>步行 97／74 fps，交火 84／65 fps</td></tr><tr><td>記憶體用量</td><td>顯示晶片約 2.5 GB，遊戲本身約 0.5 GB</td></tr><tr><td>第一次啟動</td><td>約 75 秒到主選單，第一次進入每棟建築約 60 秒，第一次畫質測試約兩分鐘</td></tr><tr><td>之後啟動</td><td>約 3 秒到主選單，載入建築約 1 到 2 秒</td></tr></tbody></table>
+<ul><li>「整體畫質」決定 3D 畫面實際運算的行數，再放大到螢幕解析度，因此同一種畫質在不同螢幕上的速度相近。</li><li>幀率上限預設為 60。穩定的 60 幀比在 60 到 90 之間跳動更順，機身也更安靜。高更新率螢幕搭配較低畫質時，可以改成 120。</li><li>速度不夠時，先關閉其他使用顯示晶片的程式（算圖軟體、播放影片的瀏覽器），再依序調整：<strong>升頻方式</strong>（改為 MetalFX 空間升頻）、<strong>後製處理</strong>、<strong>算繪比例</strong>、<strong>材質</strong>與<strong>陰影</strong>。其他選項對速度的影響很小。</li><li>請接上電源。macOS 的「低耗電模式」會讓顯示晶片變慢。</li></ul>
+<h2 id="14-輔助功能">14　輔助功能</h2>
+<table class="c2"><thead><tr><th>選項</th><th>用途</th></tr></thead><tbody><tr><td>介面縮放</td><td>80 % 到 140 %，影響所有文字與控制項</td></tr><tr><td>高對比</td><td>純黑底、白字，任務中的互動提示與數據加上不透明底色</td></tr><tr><td>色覺輔助</td><td>三種配色，適用於綠色弱、紅色弱與藍黃色弱</td></tr><tr><td>字幕、字幕大小、字幕底色</td><td>人聲與重要聲響以文字顯示，邊緣的短線指出聲音來自左或右</td></tr><tr><td>減少動態效果</td><td>停用轉場、視角晃動與模糊</td></tr><tr><td>減少閃光</td><td>閃光裝置改為緩慢淡入，燈光閃爍與閃電減弱</td></tr><tr><td>鏡頭震動、頭部晃動</td><td>可分別調整，設為 0 即完全停用</td></tr><tr><td>瞄準、蹲下、探頭</td><td>每一項都能改成按住或切換</td></tr></tbody></table>
+<p>選單可以只用鍵盤操作：方向鍵移動，Enter 選擇，Esc 返回，在設定頁按 Q 與 E 換頁。</p>
+<h2 id="15-疑難排解">15　疑難排解</h2>
+<table class="c2"><thead><tr><th>狀況</th><th>處理方式</th></tr></thead><tbody><tr><td>macOS 顯示無法打開</td><td>到「系統設定」→「隱私權與安全性」按「強制打開」</td></tr><tr><td>第一次啟動或載入較久</td><td>正常。系統正在為你的顯示晶片準備圖形資料，畫面上會顯示進度，之後會快很多</td></tr><tr><td>畫面不順</td><td>執行「測試這台 Mac」並套用建議，確認已接上電源、關閉其他耗用顯示晶片的程式</td></tr><tr><td>畫面太暗</td><td>先調「亮度」，再調「伽瑪值」。也請關閉 macOS 的「原彩」與「夜覽」</td></tr><tr><td>滑鼠感覺飄移</td><td>確認「滑鼠平滑」為 0，並關閉系統的指標加速</td></tr><tr><td>聽不出方向</td><td>使用耳機並開啟「耳機模式」；確認「系統設定」→「輔助使用」→「音訊」沒有開啟單聲道</td></tr><tr><td>聲音忽大忽小</td><td>將「動態範圍」改為「中」或「夜間」</td></tr><tr><td>切換到其他程式後遊戲暫停</td><td>這是刻意的設計。回到遊戲後按「繼續」</td></tr><tr><td>按住 Ctrl 時，空白鍵沒有反應</td><td>裝有多種輸入法時，macOS 會用 Ctrl + 空白鍵切換輸入法。請在「系統設定」→「鍵盤」更改這個快速鍵，或把蹲下改成別的鍵</td></tr><tr><td>按鍵設定混亂</td><td>「設定」→「操作」→「重設所有按鍵」</td></tr><tr><td>想從頭開始</td><td>依照第 16 節刪除存檔資料夾</td></tr></tbody></table>
+<h2 id="16-存檔位置與移除" class=near>16　存檔位置與移除</h2>
+<p>設定、紀錄與暫存都存放在同一個資料夾：</p>
+<p><code>~/Library/Application Support/DEAD ANGLE</code></p>
+<table class="c2"><thead><tr><th>檔案</th><th>內容</th></tr></thead><tbody><tr><td><code>settings.cfg</code></td><td>所有設定與按鍵</td></tr><tr><td><code>profile.json</code></td><td>紀錄、統計、上次的裝備</td></tr></tbody></table>
+<p>要移除遊戲，請刪除應用程式與這個資料夾。遊戲不會連線，也不會傳送任何資料。</p>
+<p>第三方素材的來源與授權列在主選單的「製作與授權」（按 C）。</p></main>
+<section class="appendix"><h2 id="appendix">附錄　操作對照表 Control reference</h2><p>任務中的所有按鍵都可以在「設定 → 操作」重新指定；選單的按鍵與訓練館的 Enter 是固定的。 / Every key used during a mission can be changed under Settings → Controls. The keys of the menus and Enter in the training hall are fixed.</p>
+<h2 id="c-任務中--during-a-mission">任務中 / During a mission</h2>
+<table class="c3"><thead><tr><th>按鍵 Key</th><th>動作</th><th>Action</th></tr></thead><tbody><tr><td>W / S</td><td>前進／後退</td><td>Forward / back</td></tr><tr><td>A / D</td><td>向左／向右</td><td>Left / right</td></tr><tr><td>滑鼠 Mouse</td><td>轉動視角</td><td>Look</td></tr><tr><td>滑鼠左鍵 Left mouse</td><td>射擊</td><td>Fire</td></tr><tr><td>滑鼠右鍵 Right mouse</td><td>瞄準（按住，可改為切換）</td><td>Aim (hold, or toggle)</td></tr><tr><td>Shift</td><td>快速移動</td><td>Move fast</td></tr><tr><td>Ctrl</td><td>蹲下（切換，可改為按住）</td><td>Crouch (toggle, or hold)</td></tr><tr><td>空白鍵 Space</td><td>翻越</td><td>Climb over</td></tr><tr><td>Q / E</td><td>向左／向右探頭（按住，可改為切換）</td><td>Lean left / right (hold, or toggle)</td></tr><tr><td>R</td><td>換彈</td><td>Reload</td></tr><tr><td>F</td><td>互動：按一下或按住</td><td>Use: tap or hold</td></tr><tr><td>G</td><td>使用戰術裝備</td><td>Utility</td></tr><tr><td>1 / 2</td><td>主武器／副武器</td><td>Primary weapon / sidearm</td></tr><tr><td>滑鼠滾輪 Mouse wheel</td><td>切換武器；對著門時移動門扇（軌跡板與 Magic Mouse：滑動）</td><td>Change weapon; at a door, move the leaf by hand (trackpad and Magic Mouse: swipe)</td></tr><tr><td>V</td><td>切換射擊模式</td><td>Fire mode</td></tr><tr><td>T</td><td>手電筒</td><td>Flashlight</td></tr><tr><td>Tab</td><td>任務資訊（按住）</td><td>Mission information (hold)</td></tr><tr><td>Esc</td><td>暫停</td><td>Pause</td></tr><tr><td>Enter</td><td>跳過這項練習（只在訓練館）</td><td>Skip an exercise (training hall only)</td></tr></tbody></table>
+<h2 id="c-門--doors">門 / Doors</h2>
+<table class="c3"><thead><tr><th>操作 Input</th><th>結果</th><th>Result</th></tr></thead><tbody><tr><td>F 按一下 tap</td><td>開門或關門，附近聽得見</td><td>Opens or closes the door. It can be heard nearby</td></tr><tr><td>F 按住 hold</td><td>慢慢推開，放開就停</td><td>Eases the door open and stops when released</td></tr><tr><td>滾輪 wheel</td><td>一點一點移動門扇</td><td>Moves the leaf by a few centimetres</td></tr></tbody></table>
+<h2 id="c-選單--menus">選單 / Menus</h2>
+<table class="c3"><thead><tr><th>按鍵 Key</th><th>動作</th><th>Action</th></tr></thead><tbody><tr><td>↑ ↓</td><td>移動；在作戰頁的清單內，移到哪一項就選定哪一項</td><td>Move; inside the lists of Operations the entry you reach is chosen at once</td></tr><tr><td>← →</td><td>調整數值</td><td>Change a value</td></tr><tr><td>Enter</td><td>選擇；在裝備頁按下才會選用</td><td>Select; in the Loadout it equips</td></tr><tr><td>Esc</td><td>返回；載入時取消</td><td>Back; while loading: cancel</td></tr><tr><td>Q / E</td><td>上一頁／下一頁（設定）</td><td>Previous / next page (Settings)</td></tr><tr><td>L</td><td>前往裝備（作戰頁）</td><td>Loadout (Operations)</td></tr><tr><td>D</td><td>自訂難度（作戰頁）</td><td>Custom difficulty (Operations)</td></tr><tr><td>U</td><td>套用自訂難度</td><td>Use the custom difficulty</td></tr><tr><td>C</td><td>製作與授權（主選單）</td><td>Credits (main menu)</td></tr><tr><td>Delete</td><td>清除紀錄（統計頁，會先詢問）</td><td>Erase records (Statistics, asks first)</td></tr><tr><td>Page Up / Page Down</td><td>捲動放不下的頁面</td><td>Scroll a page that does not fit</td></tr></tbody></table>
+<p>滑鼠可以操作所有選單。數值軸可以拖曳，選項按左鍵往後、按右鍵往前。 The mouse reaches everything in the menus. Drag a scale; click an option for the next value, right-click for the previous one.</p>
+<h2 id="c-系統--system">系統 / System</h2>
+<table class="c3"><thead><tr><th>按鍵 Key</th><th>動作</th><th>Action</th></tr></thead><tbody><tr><td>Cmd + Tab</td><td>切換程式，任務自動暫停</td><td>Switch application, the mission pauses by itself</td></tr><tr><td>Cmd + Q</td><td>儲存並結束；任務進行中會先暫停並詢問，再按一次就結束</td><td>Save and quit; during a mission it pauses and asks first, pressed again it quits</td></tr></tbody></table></section>
+</body></html>

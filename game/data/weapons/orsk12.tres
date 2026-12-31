@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"orsk12"
+display_name = "ORSK 12"
+class_key = &"WCLASS_SHOTGUN"
+desc_key = &"WDESC_ORSK12"
+slot = 1
+damage = 17
+pellets = 9
+pellet_spread_deg = 2.3
+damage_falloff_start = 8
+damage_falloff_end = 24
+min_damage_factor = 0.3
+penetration = 0.1
+rounds_per_minute = 72
+modes = Array[int]([3])
+magazine = 7
+spare_magazines = 3
+loudness_m = 80
+mass_kg = 3.6
+length_m = 0.92
+ads_time = 0.28
+ads_fov_factor = 0.86
+draw_time = 0.66
+holster_time = 0.42
+reload_time = 0.5
+reload_empty_time = 0.95
+per_shell_reload = true
+shell_time = 0.6
+move_speed_factor = 0.95
+hip_spread_deg = 1.2
+kick_back = 0.066
+kick_up_deg = 6.1
+kick_side_deg = 1.0
+kick_roll_deg = 3.0
+camera_climb_deg = 1.7
+camera_side_deg = 0.35
+recovery = 0.68
+spring_stiffness = 80
+spring_damping = 11.5
+hip_position = Vector3(0.135, -0.165, -0.34)
+sight_eye_distance = 0.22

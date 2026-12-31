@@ -1,0 +1,630 @@
+keys,en,zh_TW
+# title and menu,,
+TITLE_1,DEAD,DEAD
+TITLE_2,ANGLE,ANGLE
+TITLE_FULL,DEAD ANGLE,DEAD ANGLE　死角
+TAGLINE,You never see the entire room.,你永遠無法看見房間的全貌。
+MENU_DEPLOY,Deploy,出動
+MENU_OPERATIONS,Operations,作戰
+MENU_LOADOUT,Loadout,裝備
+MENU_TRAINING,Training,訓練
+MENU_STATISTICS,Statistics,統計
+MENU_SETTINGS,Settings,設定
+MENU_EXIT,Exit,離開
+MENU_CREDITS,Credits,製作與授權
+MENU_DEPLOY_DESC,{map}  /  {mode}  /  {difficulty}  /  {weapon},{map}　／　{mode}　／　{difficulty}　／　{weapon}
+MENU_OPERATIONS_DESC,"Three buildings, three kinds of work, six levels of resistance.",三棟建築、三種任務、六級難度。
+MENU_LOADOUT_DESC,What you carry decides which rooms you can afford to enter.,帶什麼進去，決定了哪些房間你進得起。
+MENU_TRAINING_DESC,"A line of yellow tape, a few exercises and nothing to lose.",沿著一條黃色膠帶，做幾個練習，沒有任何代價。
+MENU_STATISTICS_DESC,"What you have done so far, without comment.",到目前為止的紀錄，不加評論。
+MENU_SETTINGS_DESC,"Graphics, camera, controls, audio, interface, accessibility.",畫面、鏡頭、操作、音訊、介面、輔助功能。
+MENU_EXIT_DESC,Leave the building.,離開這棟建築。
+QUIT_TITLE,Exit DEAD ANGLE?,要離開 DEAD ANGLE 嗎？
+QUIT_BODY,Records and settings are already saved.,紀錄與設定都已經儲存。
+QUIT_BODY_MISSION,You are in the middle of a mission.,任務還在進行中。
+QUIT_CONFIRM,Exit,離開遊戲
+# shared interface,,
+UI_BACK,Back,返回
+UI_CANCEL,Cancel,取消
+UI_MOVE,Move,移動
+UI_SELECT,Select,選擇
+UI_CHANGE,Change,調整
+UI_EQUIP,Equip,選用
+UI_SCROLL,Scroll,捲動
+UI_RESET,Reset,重設
+UI_ABORT,Abort,中止任務
+UI_STAY,Stay,留下
+UI_ON,On,開
+UI_OFF,Off,關
+UI_PAGES,Pages,頁面
+UI_MODE,Mission,任務類型
+UI_DIFFICULTY,Difficulty,難度
+UI_BEST,Best record,最佳紀錄
+UI_GRADE,Grade,評等
+UI_TIME,Time,時間
+UI_DATE,Date,日期
+UI_CONDITIONS,Conditions,環境
+UI_OPPOSITION,Opposition,敵方人數
+UI_RANGE,{a} to {b},{a} 至 {b} 人
+UI_ABOUT,about {n},約 {n} 人
+UI_OBJECTIVE,Objective,目標
+UI_PRIMARY,Primary,主武器
+UI_SECONDARY,Sidearm,副武器
+UI_UTILITY,Utility,戰術裝備
+UI_ELAPSED,Elapsed,經過時間
+UI_PROGRESS,Progress,進度
+UI_LOCATION,Location,目標位置
+UI_YOU_ARE,You are in,目前位置
+UI_DEFAULT,Default: {v},預設：{v}
+UI_VERSION,V {v},V {v}
+UI_PREV_TAB,Previous,上一頁
+UI_NEXT_TAB,Next,下一頁
+UI_RESET_TAB,Reset this page,重設本頁
+UI_RESET_TAB_DESC,Returns every option on this page to its default.,將本頁所有選項還原為預設值。
+UI_RESET_TAB_BODY,All options under “{tab}” return to their defaults. Other pages stay as they are.,「{tab}」頁面的所有選項都會還原為預設值，其他頁面不受影響。
+UI_MAP_MISSING,The files of this level are missing. Reinstall the game to restore them.,找不到這張地圖的檔案，請重新安裝遊戲。
+UI_MAP_MISSING_SHORT,Files missing,檔案遺失
+PLAN_CAPTION,"Schematic plan, not to scale.  Unseen {n} %",示意平面，非實際比例　未見 {n} %
+# maps,,
+MAP_RESIDENCE,The Residence,私邸
+MAP_WARD17,Ward 17,第十七病區
+MAP_LEVEL38,Level 38,三十八樓
+MAP_TRAINING,Training hall,訓練館
+MAPDESC_RESIDENCE,A private house outside the city. The owners left on Thursday. Tonight the lights came back on.,城外的一棟私人住宅。屋主週四就離開了，今晚燈卻又亮了起來。
+MAPDESC_WARD17,A hospital closed in stages. The seventeenth ward was meant to be the last.,一間分期停用的醫院。第十七病區原本應該最後關閉。
+MAPDESC_LEVEL38,The offices of a fund that stopped answering its phones. The market has closed; the floor has not emptied.,一家不再接電話的基金公司。股市早已收盤，這層樓的人卻還沒走完。
+MAPDESC_TRAINING,"The press shop of a closed works. Short exercises along the tape, then a house with steel targets.",一座已停工的沖壓廠房。沿著膠帶完成幾個簡短的練習，最後是一棟擺了鋼靶的小屋。
+MAPARCH_RESIDENCE,"Board-marked concrete and double-height glass, folded around a courtyard nobody uses. Every view inward is also a view in. Its openness is its fault: from the gallery you read several rooms at once; so does anyone else. Privacy was solved in elevation, never in section.",清水模與挑高玻璃，繞著一座沒人使用的中庭摺疊。每一道望向中庭的視線，反過來也能望進屋裡。寬敞正是它的缺陷：站在廊道上，一眼就能讀到好幾個房間，別人也一樣。建築師在立面上解決了隱私，在剖面上卻從來沒有。
+MAPARCH_WARD17,"A modernist ward block, extended four times and never finished. The central corridor runs its full length without a bend: efficient for beds, merciless for anyone standing in it. Half the lamps still work. Curtains do the work of walls, so only habit separates the rooms.",一棟擴建過四次、始終沒有完工的現代主義病房大樓。中央走廊從頭到尾沒有一個轉折，對病床很有效率，對站在裡面的人毫不留情。燈還亮著一半。布簾代替了牆，房間與房間之間，隔開它們的只剩習慣。
+MAPARCH_LEVEL38,"A core, a ring, a curtain wall. The plan was optimised until nothing in it could hide, then filled with glass partitions in the name of openness. At this hour the low sun does what the architect refused to do and divides the floor. The remaining walls are reflections.",服務核、環狀走道、玻璃帷幕。平面被最佳化到藏不住任何東西，再以開放為名，填滿玻璃隔間。這個時刻，低斜的陽光做了建築師不肯做的事：把樓層切開。剩下的牆，全是倒影。
+MAPARCH_TRAINING,"The steel frame and the crane belong to the works; everything you touch was built into it from boards, sandbags and tape. The small house copies no building and therefore explains all of them: the corner, the threshold, the half second before a room shows itself.",鋼骨與天車屬於原本的工廠；你碰得到的一切，都是後來用木板、沙包和膠帶搭進去的。那棟小屋不模仿任何建築，因此能說明每一棟建築：轉角、門檻，以及房間露出樣貌前的半秒。
+MAPCOND_RESIDENCE,"Night, heavy rain",深夜，大雨
+MAPCOND_WARD17,"Before dawn, overcast",凌晨，陰天
+MAPCOND_LEVEL38,"Sunset, clear",日落，晴朗
+MAPCOND_TRAINING,Artificial light,室內照明
+# modes,,
+MODE_CLEARANCE,Clearance,肅清
+MODE_RECOVERY,Recovery,尋回
+MODE_SURVIVAL,Survival,死守
+MODE_TRAINING,Training,訓練
+MODEDESC_CLEARANCE,Search the building and neutralise everyone in it.,搜索整棟建築，制伏所有敵人。
+MODEDESC_RECOVERY,Find one thing that must not stay here and carry it out.,找到那件不能留下的東西，把它帶出去。
+MODEDESC_SURVIVAL,"Hold out against five assaults, then leave.",撐過五波攻勢，再離開這棟建築。
+# difficulty,,
+DIFF_RECRUIT,Recruit,新手
+DIFF_REGULAR,Regular,一般
+DIFF_PROFESSIONAL,Professional,專業
+DIFF_VETERAN,Veteran,老練
+DIFF_REALISM,Realism,擬真
+DIFF_CUSTOM,Custom,自訂
+DIFF_CUSTOM_EDIT,Custom difficulty,自訂難度
+DIFFDESC_RECRUIT,"Few opponents, slow to notice and slow to act. Most of a wound recovers.",敵人少，察覺慢，反應也慢。大部分的傷會自行恢復。
+DIFFDESC_REGULAR,Opponents make mistakes and lose track of you. The intended first visit.,敵人會犯錯，也會跟丟你。建議第一次遊玩選擇。
+DIFFDESC_PROFESSIONAL,"Opponents search, confer and punish noise.",敵人會搜索、互相通報，發出聲響就要付出代價。
+DIFFDESC_VETERAN,"They use the doors against you. No crosshair, no direction of fire, reduced display.",他們會利用門來對付你。沒有準星，不提示受擊方向，介面精簡。
+DIFFDESC_REALISM,"More of them, quick to act, and nothing recovers. The display is all but gone.",人更多，反應更快，傷勢不會恢復。介面幾乎完全關閉。
+DIFFDESC_CUSTOM,Your own numbers. Results are shown but not entered in the records.,由你設定的數值。會顯示成績，但不列入紀錄。
+DIFF_START_FROM,Start from,以此為基礎
+DIFF_USE,Use for the next mission,套用於下次任務
+DIFF_REPLACE_TITLE,Replace your own numbers?,要取代你設定的數值嗎？
+DIFF_REPLACE_BODY,Every value is set as in “{level}”. Your own changes are lost.,所有數值都會改為「{level}」的設定，你調整過的部分不會保留。
+DIFF_REPLACE,Replace,取代
+DIFFG_OPPONENTS,Opponents,敵人
+DIFFG_PLAYER,You,玩家
+DP_POPULATION,Number,人數
+DPD_POPULATION,Share of the usual garrison of the building.,相對於該地圖標準守備人數的比例。
+DP_AWARENESS,Awareness,警覺性
+DPD_AWARENESS,How quickly a glimpse becomes certainty.,從瞥見到確認你的速度。
+DP_SIGHT_RANGE,Sight range,視距
+DPD_SIGHT_RANGE,Farthest distance at which a lit person is recognised.,能辨認出明亮處人影的最遠距離。
+DP_HEARING,Hearing,聽力
+DPD_HEARING,"How far steps, doors and shots carry to them.",腳步、開門聲與槍聲傳到他們耳中的距離。
+DP_REACTION_MEAN,Reaction time,反應時間
+DPD_REACTION_MEAN,Average delay between recognising you and acting.,認出你之後到採取行動的平均延遲。
+DP_REACTION_JITTER,Reaction spread,反應差異
+DPD_REACTION_JITTER,Difference between their good and their bad moments.,狀態好壞之間的反應時間落差。
+DP_DECISION_QUALITY,Judgement,判斷力
+DPD_DECISION_QUALITY,How often they choose the best move instead of an adequate one.,選出最佳行動、而不只是堪用行動的機率。
+DP_AIM_ERROR_DEG,Aim error,瞄準誤差
+DPD_AIM_ERROR_DEG,Deviation of the first shots.,最初幾發子彈的偏差角度。
+DP_AIM_SETTLE_TIME,Aim settling,瞄準穩定時間
+DPD_AIM_SETTLE_TIME,Time they need to correct that error while they can see you.,持續看見你時，修正誤差所需的時間。
+DP_MEMORY_SECONDS,Memory,記憶時間
+DPD_MEMORY_SECONDS,How long they keep looking where they last saw you.,會在最後看見你的地方繼續搜索多久。
+DP_COMMUNICATION,Communication,通報
+DPD_COMMUNICATION,How readily they pass on what they know.,把所知情報告訴同伴的積極程度。
+DP_INVESTIGATION,Curiosity,追查意願
+DPD_INVESTIGATION,How often a noise is worth leaving a post for.,為了聲響而離開崗位查看的頻率。
+DP_DAMAGE_TO_PLAYER,Damage to you,受到傷害
+DPD_DAMAGE_TO_PLAYER,Factor on every wound you take.,你每次受傷的倍率。
+DP_AMMO_FACTOR,Ammunition,彈藥量
+DPD_AMMO_FACTOR,Factor on the spare rounds you carry.,攜帶備彈數量的倍率。
+DP_UTILITIES,Utility items,戰術裝備數量
+DPD_UTILITIES,How many devices you bring.,可攜帶的戰術裝備件數。
+DP_RECOVERY,Recovery,恢復比例
+DPD_RECOVERY,Share of a wound that heals after a quiet moment.,脫離戰鬥後，傷勢能自行恢復的比例。
+DP_SHOW_ENEMY_DIRECTION,Direction of fire,受擊方向
+DPD_SHOW_ENEMY_DIRECTION,"Shows where a hit came from, the marker of the objective and the side of voices and sounds.",顯示子彈從哪個方向命中你、目標的標記，以及聲音來自哪一側。
+DP_ALLOW_CROSSHAIR,Crosshair,準星
+DPD_ALLOW_CROSSHAIR,Allows the crosshair when firing from the hip.,允許在腰射時顯示準星。
+DP_FORCE_HUD,Display limit,介面限制
+DPD_FORCE_HUD,"The most the display may show, whatever the settings say.",無論設定為何，介面最多能顯示到的程度。
+DP_HUD_FREE,None,不限制
+# weapons and utility,,
+WCLASS_SMG,Submachine gun,衝鋒槍
+WCLASS_RIFLE,Assault rifle,突擊步槍
+WCLASS_COMPACT,Compact rifle,短管步槍
+WCLASS_SHOTGUN,Pump shotgun,泵動霰彈槍
+WCLASS_PISTOL,Service pistol,制式手槍
+WDESC_TERN9,"Integral suppressor, light rounds, quick to the shoulder. It keeps a fight in one room and loses authority beyond it.",一體式消音器，彈頭輕，舉槍快。能把交火留在同一個房間，出了房間就力不從心。
+WDESC_HALDEN6,"The full argument: range, penetration and noise. In a corridor it settles matters. In a doorway it is long.",射程、貫穿、噪音，一樣不缺。走廊裡它說了算，過門時卻嫌太長。
+WDESC_KITEC,Rifle rounds from a short barrel. Fits through every door and lets the whole building know.,短槍管發射步槍彈。每扇門都過得去，整棟樓也都聽得見。
+WDESC_ORSK12,"Nine pellets, seven shells, loaded one at a time. Decisive across a room, polite across a hall.",每發九顆彈丸，彈倉七發，逐發裝填。房間裡一槍定勝負，隔著大廳就客氣多了。
+WDESC_LODE9,Always there when the first weapon is not. Faster to draw than any magazine is to change.,主武器派不上用場時，它總在。拔槍比換任何彈匣都快。
+UTIL_FLASH,Flash device,閃光裝置
+UTIL_DECOY,Decoy,誘餌發聲器
+UTIL_DRESSING,Field dressing,止血繃帶
+UTILDESC_FLASH,"Blinds and deafens everyone who faces it, you included.",使面向它的人暫時失明、失聰，包括你自己。
+UTILDESC_DECOY,Makes noise somewhere you are not.,在你不在的地方製造聲響。
+UTILDESC_DRESSING,"Three seconds with both hands busy, then part of a wound is closed.",需要三秒、雙手都騰不出來，之後能處理部分傷勢。
+STAT_DAMAGE,Damage,傷害
+STAT_RATE,Rate of fire,射速
+STAT_RANGE,Full damage up to,完整傷害距離
+STAT_PENETRATION,Penetration,貫穿力
+STAT_MAGAZINE,Magazine and spare,彈匣與備彈
+STAT_AIM,Time to aim,舉槍時間
+STAT_RECOIL,Climb per shot,單發上揚
+STAT_NOISE,Audible up to,可聽見距離
+STAT_LENGTH,Length,全長
+STAT_MASS,Weight,重量
+STAT_CARRIED,"Carried, {level}",攜帶數量（{level}）
+STAT_USE,Time to use,使用時間
+STAT_FUSE,Goes off after,引爆延遲
+STAT_BLINDS,Blinds within,致盲範圍
+STAT_CALLS,Calls for,發聲時間
+STAT_CLOSES,Closes up to,最多恢復
+UNIT_RPM,{n} rpm,{n} 發／分
+FIRE_SEMI,Semi,單發
+FIRE_AUTO,Auto,全自動
+FIRE_BURST,Burst,點放
+FIRE_PUMP,Pump,泵動
+# training,,
+TRAINING_START,Enter the hall,進入訓練館
+TRAINING_OPPOSITION,Opposition,標靶
+TRAINING_TARGETS,Steel targets,鋼靶
+# loading,,
+LOAD_CLEAR,Closing the last building,正在離開上一棟建築
+LOAD_MAP,Loading the building,正在載入建築
+LOAD_WORLD,Hanging the doors,正在架設門窗
+LOAD_AI,Placing the opponents,正在配置敵人
+LOAD_READY,Ready,準備完成
+NOTE_01,Sound passes through a closed door. It only arrives quieter.,聲音會穿過關上的門，只是變小而已。
+NOTE_02,Your flashlight shows you the room. It also shows the room to you.,手電筒讓你看見房間，也讓房間裡的人看見你。
+NOTE_03,Tap {interact} to swing a door. Hold it to move the leaf by hand.,按一下 {interact} 推開門；按住不放，可以用手慢慢移動門扇。
+NOTE_04,Lean with {lean_left} and {lean_right}. Give the corner less of yourself.,用 {lean_left} 和 {lean_right} 探頭，讓轉角另一側少看見你一點。
+NOTE_05,Turning a light off changes what both sides can see.,關掉一盞燈，改變的是雙方的視線。
+NOTE_06,"Glass hides nothing. A curtain stops the eye, not the bullet.",玻璃什麼也藏不住。布簾擋得住視線，擋不住子彈。
+NOTE_07,Reloading with rounds left is a decision. Reloading on empty is not.,彈匣還有子彈時換彈，是選擇；打空了才換，就不是了。
+NOTE_08,Crouching quiets your steps and steadies the weapon.,蹲下能放輕腳步，也能穩住槍口。
+NOTE_09,"The magazine reading lags behind the last shot. Count, if you need to know sooner.",彈匣顯示會比最後一發慢一拍。想早點知道，就自己數。
+NOTE_10,Suppressed does not mean silent.,裝了消音器，不代表沒有聲音。
+NOTE_11,"What one of them has seen, the others may soon know.",只要一個人看見你，其他人很快就會知道。
+NOTE_12,"Hold {mission_info} for the objective, the place and the time.",按住 {mission_info} 查看目標、位置與時間。
+NOTE_13,Retreat is a direction. You already know the room behind you.,後退也是一種方向。身後的房間，你已經看過了。
+NOTE_14,A door you left open is a line of sight you left behind.,沒關上的門，就是你留在身後的一道視線。
+"# briefing, pause, results",,
+BRIEF_TITLE,Briefing,任務簡報
+BRIEF_BEGIN,Begin,開始任務
+BRIEF_LIMITS,This difficulty limits what the display shows.,此難度會限制介面顯示的資訊。
+MISSION_INFO,Mission information,任務資訊
+PAUSE_TITLE,Paused,暫停
+PAUSE_CONTINUE,Continue,繼續
+PAUSE_SETTINGS,Settings,設定
+PAUSE_RESTART,Restart,重新開始
+PAUSE_LEAVE,Leave the mission,離開任務
+RESTART_TITLE,Restart the mission?,要重新開始任務嗎？
+RESTART_BODY,This attempt counts as aborted. Opponents take new positions.,這次行動會記為中止，敵人的位置也會重新安排。
+ABORT_TITLE,Leave the mission?,要離開任務嗎？
+ABORT_BODY,The attempt counts as aborted.,這次行動會記為中止。
+ABORT_BODY_BRIEF,Nothing has started yet. Nothing is recorded.,任務還沒開始，不會留下紀錄。
+RESULT_TITLE,Result,任務結果
+RESULT_COMPLETE,Mission complete,任務完成
+RESULT_DIED,Killed,陣亡
+RESULT_ABORTED,Aborted,任務中止
+RESULT_SCORE,Score,總分
+RESULT_PARTS,Evaluation,評分項目
+RESULT_FACTS,Record of the mission,任務數據
+RESULT_SUM,Sum,小計
+RESULT_SHOTS,Hits / shots,命中／射擊
+RESULT_HEALTH,Condition at the end,結束時狀態
+RESULT_AMMO,Rounds left,剩餘彈藥
+RESULT_WAVES,Assaults survived,撐過波數
+RESULT_NEW_BEST,New personal best.,刷新個人最佳紀錄。
+RESULT_BEST,"Personal best: {score}, {grade}, {time}.",個人最佳：{score} 分，{grade}，{time}。
+RESULT_NO_BEST,No record for these terms yet.,此條件下尚無紀錄。
+RESULT_NO_RECORD,Custom difficulty is not entered in the records.,自訂難度不列入紀錄。
+RESULT_TRAINING,Training is not entered in the records.,訓練成績不列入紀錄。
+RESULT_RETRY,Try again,再試一次
+RESULT_NEXT,Next building,下一棟建築
+RESULT_MENU,Main menu,回主選單
+# statistics,,
+STATS_MISSIONS,Missions,任務
+STATS_SUCCESS,{n} % successful,成功率 {n} %
+STATS_NEUTRALISED,Neutralised,制伏
+STATS_DEATHS,Killed {n} times,陣亡 {n} 次
+STATS_ACCURACY,Accuracy,命中率
+STATS_SHOTS,{n} shots fired,共射擊 {n} 發
+STATS_HEADSHOTS,Head hits,頭部命中
+STATS_SHARE,{n} % of all hits,占命中的 {n} %
+STATS_TIME,Time inside,行動時間
+STATS_WAVES,{n} assaults survived,撐過 {n} 波攻勢
+STATS_DAMAGE,Damage taken,承受傷害
+STATS_DAMAGE_NOTE,100 is one life,100 等於一條命
+STATS_RECORDS,Best results,最佳成績
+STATS_EMPTY,Nothing recorded yet. A completed mission fills the first field.,目前沒有任何紀錄。完成一次任務，就會填上第一格。
+STATS_RESET,Erase records,清除紀錄
+STATS_RESET_TITLE,Erase all records?,要清除所有紀錄嗎？
+STATS_RESET_BODY,Best results and lifetime figures are deleted. This cannot be undone.,最佳成績與累計數據都會刪除，而且無法復原。
+# HUD,,
+HUD_CONDITION,Condition,身體狀態
+HUD_OBJECTIVE,Objective,目標
+HUD_WAVE,Assault {n} of {t},第 {n} 波，共 {t} 波
+HUD_WAVE_ENDLESS,Assault {n},第 {n} 波
+HUD_WAVE_REST,Assault {n} in {s} s,第 {n} 波將於 {s} 秒後開始
+HUD_HOSTILE,Hostile,敵人
+HUD_VAULT,Climb over,翻越
+HUD_SAMPLE_OBJECTIVE,Neutralise every hostile,制伏所有敵人
+HUD_SAMPLE_PROMPT,Open the door,開門
+HUD_SAMPLE_LINE,Someone is in the corridor.,走廊上有人。
+SUB_SHOT,[gunshots],［槍聲］
+SUB_GLASS,[glass shatters],［玻璃碎裂聲］
+SUB_DOOR,[a door moves],［開關門聲］
+SUB_DECOY,[the decoy calls],［誘餌發出聲響］
+SUB_STEPS,[footsteps],［腳步聲］
+SUB_CALL,[radio voices],［無線電通話聲］
+# keys and bindings,,
+KEY_LMB,LEFT MOUSE,滑鼠左鍵
+KEY_RMB,RIGHT MOUSE,滑鼠右鍵
+KEY_MMB,MIDDLE MOUSE,滑鼠中鍵
+KEY_WHEEL,MOUSE WHEEL,滑鼠滾輪
+KEY_MOUSE_N,MOUSE {n},滑鼠鍵 {n}
+KEY_SPACE,SPACE,空白鍵
+KEY_UNBOUND,Not set,未設定
+ACT_MOVE_FORWARD,Forward,前進
+ACT_MOVE_BACK,Back,後退
+ACT_MOVE_LEFT,Left,向左
+ACT_MOVE_RIGHT,Right,向右
+ACT_FIRE,Fire,射擊
+ACT_AIM,Aim,瞄準
+ACT_SPRINT,Move fast,快速移動
+ACT_CROUCH,Crouch,蹲下
+ACT_VAULT,Climb over,翻越
+ACT_LEAN_LEFT,Lean left,向左探頭
+ACT_LEAN_RIGHT,Lean right,向右探頭
+ACT_RELOAD,Reload,換彈
+ACT_INTERACT,"Use, open",互動／開門
+ACT_UTILITY,Utility,使用戰術裝備
+ACT_WEAPON_PRIMARY,Primary weapon,主武器
+ACT_WEAPON_SECONDARY,Sidearm,副武器
+ACT_WEAPON_SWAP,Change weapon,切換武器
+ACT_FIRE_MODE,Fire mode,切換射擊模式
+ACT_FLASHLIGHT,Flashlight,手電筒
+ACT_MISSION_INFO,Mission information,任務資訊
+ACT_PAUSE,Pause,暫停
+BIND_WAIT,Press a key,請按下按鍵
+BIND_NOTE,"Select, then press the new key or mouse button. ESC cancels.",選取後按下新的按鍵或滑鼠鍵。按 ESC 取消。
+BIND_NO_WHEEL,The wheel cannot be held down. It only serves to change the weapon and to move a door by hand.,滾輪無法按住不放，只能用來切換武器，以及用手慢慢推動門扇。
+BIND_CONFLICT,This key is taken,這個按鍵已經有用途
+BIND_CONFLICT_BODY,"{key} already belongs to “{other}”. Exchange the two keys, or give it to “{action}” and leave “{other}” without one?",{key} 目前用於「{other}」。要將兩者對調，還是直接指定給「{action}」、讓「{other}」沒有按鍵？
+BIND_SWAP,Exchange,對調
+BIND_REPLACE,Take it,直接指定
+BIND_RESET,Reset all keys,重設所有按鍵
+BIND_RESET_DESC,Returns every key to its default. Other options stay.,所有按鍵還原為預設值，其他選項不變。
+# settings: pages and groups,,
+TAB_GRAPHICS,Graphics,畫面
+TAB_CAMERA,Camera,鏡頭
+TAB_CONTROLS,Controls,操作
+TAB_AUDIO,Audio,音訊
+TAB_GAME,Interface,介面
+TAB_ACCESS,Accessibility,輔助功能
+TABD_GRAPHICS,Changes apply at once. The picture beside this page is live.,調整會立即生效，旁邊顯示的是即時畫面。
+TABD_CAMERA,How the camera behaves as a body and as a lens.,鏡頭的晃動與光學效果。
+TABD_CONTROLS,"Mouse, hold or toggle, and every key.",滑鼠、按住或切換，以及所有按鍵。
+TABD_AUDIO,Levels of each group of sounds.,各類聲音的音量。
+TABD_GAME,Language and what the display shows during a mission.,語言，以及任務中顯示哪些資訊。
+TABD_ACCESS,"Size, contrast, subtitles and motion.",文字大小、對比、字幕與動態效果。
+SEC_DISPLAY,Display,顯示
+SEC_QUALITY,Quality,畫質
+SEC_VIEW,View,視野
+SEC_LENS,Lens,鏡頭效果
+SEC_MOUSE,Mouse,滑鼠
+SEC_HOLD,Hold or toggle,按住或切換
+SEC_KEYS,Keys,按鍵
+SEC_LEVELS,Levels,音量
+SEC_OUTPUT,Output,輸出
+SEC_LANGUAGE,Language,語言
+SEC_HUD,Display during a mission,任務中顯示
+SEC_READING,Reading,文字與顯示
+SEC_COMFORT,Comfort,舒適度
+SEC_OTHER,Other,其他
+PREVIEW_TURN,Move the mouse to turn,移動滑鼠即可轉向
+PREVIEW_FOV,{n}° across. {u} % of the floor in view,水平 {n}°，可見 {u} % 的樓面
+# settings: graphics,,
+SET_GRAPHICS_PRESET,Preset,整體畫質
+SETD_GRAPHICS_PRESET,Sets every quality option below at once. The render scale follows the display in use.,一次套用下方所有畫質選項，算繪比例會依使用中的螢幕自動調整。
+SET_GRAPHICS_WINDOW_MODE,Window,視窗模式
+SETD_GRAPHICS_WINDOW_MODE,Exclusive full screen has the lowest delay.,獨佔全螢幕的延遲最低。
+SET_GRAPHICS_RESOLUTION,Resolution,解析度
+SETD_GRAPHICS_RESOLUTION,"Window size. In full screen a lower one computes fewer lines of the building: faster, but softer. The interface always stays sharp.",視窗大小。全螢幕時，選得越低，3D 畫面實際運算的行數越少：速度較快，但畫面較柔。介面文字一律保持清晰。
+SET_GRAPHICS_RENDER_SCALE,Render scale,算繪比例
+SETD_GRAPHICS_RENDER_SCALE,Share of the resolution that is really computed. The strongest lever for speed.,實際運算的解析度比例，對效能影響最大。
+SET_GRAPHICS_UPSCALER,Upscaling,升頻方式
+SETD_GRAPHICS_UPSCALER,"Reconstructs the full picture from the smaller one. MetalFX Temporal looks best on Apple chips. It enlarges three times at most, beyond that MetalFX Spatial takes over.",由較小的畫面重建完整影像。在 Apple 晶片上，MetalFX 時序升頻效果最好；它最多放大三倍，超過時改用空間升頻。
+SET_GRAPHICS_VSYNC,Vertical sync,垂直同步
+SETD_GRAPHICS_VSYNC,Prevents tearing. Switching it off lowers the delay.,避免畫面撕裂；關閉可降低延遲。
+SET_GRAPHICS_FPS_LIMIT,Frame limit,幀率上限
+SETD_GRAPHICS_FPS_LIMIT,A steady limit runs quieter and cooler than an unsteady maximum.,穩定的上限比忽高忽低的最大值更安靜、更不燙。
+SET_GRAPHICS_TEXTURES,Textures,材質
+SETD_GRAPHICS_TEXTURES,"Sharpness of surfaces at an angle, and the shape of distant objects.",斜角表面的清晰度，以及遠處物體的細緻程度。
+SET_GRAPHICS_SHADOWS,Shadows,陰影
+SETD_GRAPHICS_SHADOWS,Resolution and softness of moving shadows.,動態陰影的解析度與柔和程度。
+SET_GRAPHICS_LIGHTING,Lighting,光照
+SETD_GRAPHICS_LIGHTING,"Smoothness of indirect light, and haze in the sun and in some lamps except on Low. Ultra adds the light that people, doors and the flashlight throw back.",間接光的平滑程度；除了「低」之外，陽光與部分燈光中會有薄霧。「極高」再加上人物、門與手電筒的反射光。
+SET_GRAPHICS_REFLECTIONS,Reflections,反射
+SETD_GRAPHICS_REFLECTIONS,"Reflections on glass, wet stone and polished floors.",玻璃、濕石材與拋光地板上的反射。
+SET_GRAPHICS_EFFECTS,Effects,特效
+SETD_GRAPHICS_EFFECTS,"Amount of dust, smoke, splinters and marks.",灰塵、煙霧、碎片與彈痕的數量。
+SET_GRAPHICS_AA,Anti-aliasing,反鋸齒
+SETD_GRAPHICS_AA,Smooths edges. MSAA is the cleanest and the most expensive.,讓邊緣平滑。MSAA 最乾淨，也最耗效能。
+SETD_GRAPHICS_AA_INCLUDED,"The current upscaling already includes temporal anti-aliasing. FXAA, SMAA and MSAA are added on top.",目前的升頻方式已內含時序反鋸齒，FXAA、SMAA 與 MSAA 會額外疊加。
+SET_GRAPHICS_AO,Contact shading,環境光遮蔽
+SETD_GRAPHICS_AO,Darkens corners and the line where things meet the floor.,加深角落，以及物體與地面接觸處的陰影。
+SET_GRAPHICS_POST,Image processing,後製處理
+SETD_GRAPHICS_POST,"Lens effects, bloom and focus. Off also disables the lens options of the camera page.",鏡頭效果、泛光與景深。關閉後，「鏡頭」頁的「鏡頭效果」也會失效。
+SET_GRAPHICS_BRIGHTNESS,Brightness,亮度
+SETD_GRAPHICS_BRIGHTNESS,"Set it so that the darkest corner is just readable, not bright.",調到最暗的角落勉強看得清楚即可，不必更亮。
+SET_GRAPHICS_GAMMA,Gamma,伽瑪值
+SETD_GRAPHICS_GAMMA,Lifts or deepens the middle tones without touching black and white.,提高或壓低中間調，不影響純黑與純白。
+# settings: camera,,
+SET_CAMERA_PROFILE,Camera profile,鏡頭風格
+SETD_CAMERA_PROFILE,"Tactical is clear, Cinematic is a film lens with restrained film colours, Body camera is a chest-mounted device.",戰術：畫面清楚；電影：電影鏡頭質感與內斂的電影色調；密錄器：胸前攝影機的視角。
+SET_CAMERA_FOV,Field of view,視野
+SETD_CAMERA_FOV,Horizontal angle of view. Wider shows more of the room and makes everything smaller.,水平視角。越寬能看到越多房間，但所有東西也會變小。
+SET_CAMERA_MOTION_BLUR,Motion blur,動態模糊
+SETD_CAMERA_MOTION_BLUR,"Blur from fast turns, as from a real shutter.",快速轉動時，如同真實快門產生的模糊。
+SET_CAMERA_HEAD_BOB,Head movement,頭部晃動
+SETD_CAMERA_HEAD_BOB,Movement of the view while walking.,走路時視角的起伏。
+SET_CAMERA_SHAKE,Camera shake,鏡頭震動
+SETD_CAMERA_SHAKE,"Jolts from shots, hits and explosions. Never moves the point of aim.",射擊、中彈與爆炸造成的震動，不影響準星位置。
+SET_CAMERA_GRAIN,Film grain,底片顆粒
+SETD_CAMERA_GRAIN,"Fine noise, mostly in the dark parts.",細微雜訊，主要出現在暗部。
+SET_CAMERA_CHROMATIC,Colour fringing,色差
+SETD_CAMERA_CHROMATIC,Separates colours towards the edge of the picture.,畫面邊緣的色彩分離。
+SET_CAMERA_DISTORTION,Lens distortion,鏡頭變形
+SETD_CAMERA_DISTORTION,Bends straight lines like a wide lens.,像廣角鏡頭一樣讓直線彎曲。
+SET_CAMERA_VIGNETTE,Vignette,暗角
+SETD_CAMERA_VIGNETTE,Darkens the corners of the picture.,畫面四角變暗。
+SET_CAMERA_DOF,Depth of field,景深
+SETD_CAMERA_DOF,"Softens what is far behind the point of focus and, while you aim, the rear of the weapon. Up to 10% only the weapon, at 0% nothing.",讓對焦點後方的遠處，以及瞄準時靠近眼睛的槍身變得柔和。10% 以下只影響武器，0% 則全部清晰。
+SET_CAMERA_EXPOSURE_ADAPT,Exposure adaptation,曝光適應
+SETD_CAMERA_EXPOSURE_ADAPT,How strongly the camera adjusts between dark and bright rooms.,在明暗不同的房間之間，鏡頭調整曝光的程度。
+# settings: controls,,
+SET_CONTROLS_SENSITIVITY,Mouse sensitivity,滑鼠靈敏度
+SETD_CONTROLS_SENSITIVITY,Turning speed. The plan turns with your mouse exactly as the game does.,轉向速度。旁邊的平面圖會以遊戲中的實際速度轉動。
+SET_CONTROLS_ADS_SENSITIVITY,Sensitivity while aiming,瞄準時靈敏度
+SETD_CONTROLS_ADS_SENSITIVITY,Factor on the turning speed while you look through the sight.,透過瞄具觀看時，轉向速度的倍率。
+SET_CONTROLS_INVERT_Y,Invert vertical,垂直反轉
+SETD_CONTROLS_INVERT_Y,Pushing the mouse forward looks down.,滑鼠往前推時，視角向下。
+SET_CONTROLS_AIM_TOGGLE,Toggle aim,切換式瞄準
+SETD_CONTROLS_AIM_TOGGLE,"Press once to aim, again to stop.",按一次開始瞄準，再按一次停止。
+SET_CONTROLS_CROUCH_TOGGLE,Toggle crouch,切換式蹲下
+SETD_CONTROLS_CROUCH_TOGGLE,"Press once to crouch, again to stand.",按一次蹲下，再按一次站起。
+SET_CONTROLS_LEAN_TOGGLE,Toggle lean,切換式探頭
+SETD_CONTROLS_LEAN_TOGGLE,Stay leaned until the key is pressed again.,維持探頭姿勢，直到再按一次。
+SET_CONTROLS_SMOOTHING,Mouse smoothing,滑鼠平滑
+SETD_CONTROLS_SMOOTHING,Averages movement over a few frames. Zero is the most direct.,將移動平均到數幀之間。設為 0 反應最直接。
+# settings: audio,,
+SET_AUDIO_MASTER,Master,主音量
+SETD_AUDIO_MASTER,Everything together.,所有聲音的總音量。
+SET_AUDIO_AMBIENCE,Ambience,環境音
+SETD_AUDIO_AMBIENCE,"Rain, air, machines and the building itself.",雨聲、空調、機器，以及建築本身的聲音。
+SET_AUDIO_WEAPONS,Weapons,武器
+SETD_AUDIO_WEAPONS,"Shots, their echo, impacts and casings.",槍聲與回音、彈著聲、彈殼落地聲。
+SET_AUDIO_FOOTSTEPS,Footsteps,腳步聲
+SETD_AUDIO_FOOTSTEPS,Your steps and theirs. The most useful sound in the game.,你的腳步，還有他們的。這是遊戲裡最有用的聲音。
+SET_AUDIO_FOLEY,Doors and handling,門與操作聲
+SETD_AUDIO_FOLEY,"Doors, things that move or fall, magazines, cloth.",門、被碰動或掉落的物品、彈匣，以及衣物摩擦聲。
+SET_AUDIO_CHARACTERS,Voices,人聲
+SETD_AUDIO_CHARACTERS,"What opponents say, your radio, and your own breathing.",敵人的對話、你的無線電，以及你自己的呼吸聲。
+SET_AUDIO_UI,Interface,介面音效
+SETD_AUDIO_UI,Clicks and confirmations in menus.,選單中的點擊與確認聲。
+SET_AUDIO_MUSIC,Music,音樂
+SETD_AUDIO_MUSIC,Used rarely. Zero loses no information.,很少出現。關閉也不會漏掉任何資訊。
+SET_AUDIO_DYNAMIC_RANGE,Dynamic range,動態範圍
+SETD_AUDIO_DYNAMIC_RANGE,Distance between the quietest and the loudest sound. Night keeps shots down and steps audible.,最小聲與最大聲之間的差距。夜間模式會壓低槍聲，並讓腳步聲保持清楚。
+SET_AUDIO_HEADPHONES,Headphones,耳機模式
+SETD_AUDIO_HEADPHONES,Adjusts the stereo image for sound close to the ears.,針對貼近耳朵的發聲位置調整立體聲像。
+# settings: interface,,
+SET_GAME_LANGUAGE,Language,語言
+SETD_GAME_LANGUAGE,Text of the whole game. Applies at once.,整個遊戲的文字，立即生效。
+SET_GAME_HUD,Display,介面模式
+SETD_GAME_HUD,"Full keeps condition, ammunition and equipment in view and shows the objective when it changes. Minimal shows a part when it changes. Immersive leaves the use key, subtitles and a new objective for a moment.",完整：身體狀態、彈藥與裝備常駐，目標更新時出現。精簡：有變化時才出現。沉浸：只留互動按鍵、字幕，以及剛更新的目標。
+SET_GAME_SHOW_HEALTH,Condition,身體狀態
+SETD_GAME_SHOW_HEALTH,The segmented rule at the lower left.,左下角的分段橫線。
+SET_GAME_SHOW_AMMO,Ammunition,彈藥
+SETD_GAME_SHOW_AMMO,Magazines at the lower right. The reading lags one moment behind the last shot.,右下角的彈匣狀態，會比最後一發慢一拍。
+SET_GAME_SHOW_EQUIPMENT,Equipment,裝備
+SETD_GAME_SHOW_EQUIPMENT,"Weapon, fire mode and utility.",武器、射擊模式與戰術裝備。
+SET_GAME_SHOW_OBJECTIVE,Objective,目標
+SETD_GAME_SHOW_OBJECTIVE,Appears when it changes and leaves after a few seconds.,更新時出現，數秒後消失。
+SET_GAME_SHOW_MARKERS,Place marker,目標標記
+SETD_GAME_SHOW_MARKERS,A small square over the place of the objective. The two hardest levels never show it.,在目標位置上顯示小方框。最高的兩個難度不會顯示。
+SET_GAME_SHOW_PROMPTS,Prompts,互動提示
+SETD_GAME_SHOW_PROMPTS,Names what the use key would do.,說明按下互動鍵會做什麼。
+SET_GAME_SHOW_CROSSHAIR,Crosshair,準星
+SETD_GAME_SHOW_CROSSHAIR,"Opens with movement and recoil, disappears when you aim.",隨移動與後座力擴張，瞄準時消失。
+SET_GAME_SHOW_TIMER,Mission time,任務時間
+SETD_GAME_SHOW_TIMER,Elapsed time at the upper right.,在右上角顯示經過時間。
+SET_GAME_SHOW_FPS,Frame rate,幀率
+SETD_GAME_SHOW_FPS,Frames per second and frame time at the upper right.,在右上角顯示每秒幀數與每幀時間。
+# settings: accessibility,,
+SET_ACCESS_SUBTITLES,Subtitles,字幕
+SETD_ACCESS_SUBTITLES,"Speech and radio as text. In brackets, as far as they can be heard: shots, breaking glass, doors, the decoy, close steps, the calls before an assault and your own hard breathing. A mark at the edge gives the side, except in the immersive display and where the difficulty hides it.",以文字顯示對話與無線電，並以括號標示聽得見的槍聲、玻璃碎裂、開關門、誘餌、附近的腳步、攻勢前的通話，以及你自己沉重的呼吸。邊緣的短線指出聲音來自哪一側，沉浸模式與隱藏方向的難度除外。
+SET_ACCESS_SUBTITLE_SIZE,Subtitle size,字幕大小
+SETD_ACCESS_SUBTITLE_SIZE,Size of the subtitles only.,只影響字幕的大小。
+SET_ACCESS_SUBTITLE_BACKING,Subtitle background,字幕底色
+SETD_ACCESS_SUBTITLE_BACKING,"How dark the field behind subtitles is. At zero, the letters get an outline.",字幕後方底色的深淺。設為 0 時，文字改以描邊呈現。
+SET_ACCESS_UI_SCALE,Interface scale,介面縮放
+SETD_ACCESS_UI_SCALE,Size of all text and controls. Applies when you let go.,所有文字與控制項的大小，放開後套用。
+SET_ACCESS_COLORBLIND,Signal colours,色覺輔助
+SETD_ACCESS_COLORBLIND,Chooses signal colours that stay apart for your colour vision.,改用在你的色覺下仍容易分辨的提示色。
+SET_ACCESS_REDUCED_MOTION,Reduce motion,減少動態效果
+SETD_ACCESS_REDUCED_MOTION,"Stops transitions, sway and blur that are not needed to play.",停用與遊玩無關的轉場、晃動與模糊。
+SET_ACCESS_REDUCED_FLASH,Reduce flashes,減少閃光
+SETD_ACCESS_REDUCED_FLASH,Replaces bright flashes with a slow fade.,以緩慢的淡入淡出取代強烈閃光。
+SET_ACCESS_HIGH_CONTRAST,High contrast,高對比
+SETD_ACCESS_HIGH_CONTRAST,"Black pages, white text and solid backing behind the display.",純黑底、白色文字，遊戲中的介面加上不透明底色。
+# option values,,
+OPT_LOW,Low,低
+OPT_MEDIUM,Medium,中
+OPT_HIGH,High,高
+OPT_ULTRA,Ultra,極高
+OPT_CUSTOM,Custom,自訂
+OPT_OFF,Off,關
+OPT_ON,On,開
+OPT_NATIVE,Native,原生
+OPT_UNLIMITED,Unlimited,無上限
+OPT_WINDOWED,Windowed,視窗
+OPT_BORDERLESS,Borderless,無邊框
+OPT_FULLSCREEN,Full screen,全螢幕
+OPT_BILINEAR,Bilinear,雙線性
+OPT_FSR1,FSR 1,FSR 1
+OPT_FSR2,FSR 2,FSR 2
+OPT_METALFX_SPATIAL,MetalFX Spatial,MetalFX 空間升頻
+OPT_METALFX_TEMPORAL,MetalFX Temporal,MetalFX 時序升頻
+OPT_FXAA,FXAA,FXAA
+OPT_SMAA,SMAA,SMAA
+OPT_TAA,Temporal,時序反鋸齒
+OPT_MSAA2,MSAA 2x,MSAA 2x
+OPT_MSAA4,MSAA 4x,MSAA 4x
+OPT_TACTICAL,Tactical,戰術
+OPT_CINEMATIC,Cinematic,電影
+OPT_BODYCAM,Body camera,密錄器
+OPT_FULL,Full,完整
+OPT_NIGHT,Night,夜間
+OPT_MINIMAL,Minimal,精簡
+OPT_IMMERSIVE,Immersive,沉浸
+OPT_DEUTAN,Deuteranopia,綠色弱
+OPT_PROTAN,Protanopia,紅色弱
+OPT_TRITAN,Tritanopia,藍黃色弱
+# benchmark,,
+BENCH_OPEN,Measure this Mac,測試這台 Mac
+BENCH_OPEN_DESC,"Runs all four presets in a real level and proposes one. Takes about 20 seconds, the first time about two minutes.",在實際關卡中測試四種畫質並提出建議，約需 20 秒；第一次約需兩分鐘。
+BENCH_OFFER_TITLE,Find the right picture quality?,要找出合適的畫質嗎？
+BENCH_OFFER_BODY,"A measurement in a real level proposes a preset for this Mac. The first one takes about two minutes, later ones 20 seconds. It can be repeated at any time under Settings, Graphics.",在實際關卡中測試，為這台 Mac 建議合適的畫質。第一次約需兩分鐘，之後約 20 秒，可隨時在「設定」的「畫面」頁重測。
+BENCH_RUN,Measure now,立即測試
+BENCH_SKIP,Not now,暫時不要
+BENCH_TITLE,Quality measurement,畫質測試
+BENCH_BODY,The camera walks through a level once for every preset. The proposal keeps 60 frames per second with room to spare for a fight.,鏡頭會以每種畫質各走一次關卡。建議的設定能維持每秒 60 幀，並替交火場面保留餘裕。
+BENCH_LOADING,Loading a level,正在載入關卡
+BENCH_PREPARING,"First start: preparing the materials, {n} %",第一次啟動：正在準備材質，{n} %
+BENCH_MEASURING,Measuring: {preset},測試中：{preset}
+BENCH_ROW,{fps} fps   1 % low {low}   {ms} ms,{fps} fps   最低 1 % {low}   {ms} ms
+BENCH_RESULT,"Recommended: {preset}, held at {cap} frames per second. Measured without a limit: {fps}.",建議使用：{preset}，並固定在每秒 {cap} 幀。不設上限時的實測平均為 {fps} 幀。
+BENCH_APPLY,Use this preset,套用建議
+BENCH_AGAIN,Measure again,重新測試
+BENCH_KEEP,Keep the current setting,維持目前設定
+BENCH_IN_MISSION,The measurement needs an empty stage. Leave the mission first.,測試時不能有進行中的任務，請先離開任務。
+# credits,,
+CREDITS_INTRO,Third-party material in this game and the licence of each piece.,本遊戲使用的第三方素材，以及各自的授權條款。
+CREDITS_FONTS,Typefaces,字型
+CREDITS_ENGINE,Engine,引擎
+CREDITS_AUDIO,Sound,聲音
+CREDITS_TEXTURES,Surfaces,材質
+CREDITS_MODELS,Models,模型
+CREDITS_CHARACTERS,Characters,角色
+CREDITS_COUNT,{n} pieces,{n} 件
+CREDITS_PARTS,Parts of the engine,引擎元件
+CREDITS_TEXTS,Licence texts,授權全文
+# rooms,,
+ROOM_TRAINING,Training hall,訓練館
+ROOM_UNKNOWN,Unmarked room,未標示的空間
+# rooms: residence,,
+ROOM_RESIDENCE_ENTRANCE_COURTYARD,Entrance courtyard,入口庭院
+ROOM_RESIDENCE_MAIN_ENTRANCE,Main entrance,玄關
+ROOM_RESIDENCE_LIVING_ROOM,Living room,客廳
+ROOM_RESIDENCE_DINING_ROOM,Dining room,餐廳
+ROOM_RESIDENCE_KITCHEN,Kitchen,廚房
+ROOM_RESIDENCE_STUDY,Study,書房
+ROOM_RESIDENCE_MASTER_BEDROOM,Master bedroom,主臥室
+ROOM_RESIDENCE_GUEST_BEDROOM,Guest bedroom,客房
+ROOM_RESIDENCE_GUEST_BEDROOM_2,Second guest bedroom,第二客房
+ROOM_RESIDENCE_MASTER_BATHROOM,Master bathroom,主臥浴室
+ROOM_RESIDENCE_BATHROOM,Bathroom,浴室
+ROOM_RESIDENCE_GUEST_BATHROOM,Guest bathroom,客用浴室
+ROOM_RESIDENCE_WARDROBE,Wardrobe,更衣室
+ROOM_RESIDENCE_GARAGE,Underground garage,地下車庫
+ROOM_RESIDENCE_STORAGE,Storage,儲藏室
+ROOM_RESIDENCE_UTILITY_ROOM,Utility room,機房
+ROOM_RESIDENCE_STAIRCASE,Staircase,樓梯
+ROOM_RESIDENCE_STAIRCASE_SERVICE,Service stairs,服務樓梯
+ROOM_RESIDENCE_TERRACE,Terrace,露臺
+ROOM_RESIDENCE_INTERIOR_GARDEN,Interior garden,室內庭園
+ROOM_RESIDENCE_CORRIDOR,Corridor,走廊
+ROOM_RESIDENCE_CORRIDOR_UPPER,Upper corridor,二樓走廊
+ROOM_RESIDENCE_GALLERY,Gallery,挑空廊道
+ROOM_RESIDENCE_GARDEN,Garden,庭園
+# rooms: ward17,,
+ROOM_WARD17_EMERGENCY_ENTRANCE,Emergency entrance,急診入口
+ROOM_WARD17_RECEPTION,Reception,掛號櫃檯
+ROOM_WARD17_WAITING_AREA,Waiting area,候診區
+ROOM_WARD17_EXAMINATION_1,Examination room 1,第一診察室
+ROOM_WARD17_EXAMINATION_2,Examination room 2,第二診察室
+ROOM_WARD17_EXAMINATION_3,Examination room 3,第三診察室
+ROOM_WARD17_WARD_A,Ward A,A 病房
+ROOM_WARD17_WARD_B,Ward B,B 病房
+ROOM_WARD17_WARD_C,Ward C,C 病房
+ROOM_WARD17_WARD_D,Ward D,D 病房
+ROOM_WARD17_NURSING_STATION,Nursing station,護理站
+ROOM_WARD17_OPERATING_THEATRE,Operating theatre,手術室
+ROOM_WARD17_SCRUB_ROOM,Scrub room,刷手間
+ROOM_WARD17_PHARMACY,Pharmacy,藥局
+ROOM_WARD17_MEDICAL_STORAGE,Medical storage,醫材庫房
+ROOM_WARD17_ADMINISTRATION,Administration,行政辦公室
+ROOM_WARD17_STAFF_ROOM,Staff room,醫護休息室
+ROOM_WARD17_SERVICE_CORRIDOR,Service corridor,後勤通道
+ROOM_WARD17_MAIN_CORRIDOR,Main corridor,中央走廊
+ROOM_WARD17_CORRIDOR_UPPER,Ward corridor,病房走廊
+ROOM_WARD17_STAIRWELL_A,Stairwell A,A 樓梯間
+ROOM_WARD17_STAIRWELL_B,Stairwell B,B 樓梯間
+ROOM_WARD17_ELEVATOR_LOBBY,Elevator lobby,電梯廳
+ROOM_WARD17_BASEMENT_MAINTENANCE,Basement maintenance,地下機房
+ROOM_WARD17_BATHROOM,Washroom,盥洗室
+# rooms: level38,,
+ROOM_LEVEL38_RECEPTION,Reception,接待櫃檯
+ROOM_LEVEL38_OPEN_OFFICE,Open-plan office,開放辦公區
+ROOM_LEVEL38_OPEN_OFFICE_WEST,"Open-plan office, west",西側開放辦公區
+ROOM_LEVEL38_OPEN_OFFICE_EAST,"Open-plan office, east",東側開放辦公區
+ROOM_LEVEL38_OFFICE_1,Office 1,第一辦公室
+ROOM_LEVEL38_OFFICE_2,Office 2,第二辦公室
+ROOM_LEVEL38_OFFICE_3,Office 3,第三辦公室
+ROOM_LEVEL38_EXECUTIVE_OFFICE,Executive office,主管辦公室
+ROOM_LEVEL38_CONFERENCE_ROOM_A,Conference room A,A 會議廳
+ROOM_LEVEL38_CONFERENCE_ROOM_B,Conference room B,B 會議廳
+ROOM_LEVEL38_MEETING_ROOM_1,Meeting room 1,第一會議室
+ROOM_LEVEL38_MEETING_ROOM_2,Meeting room 2,第二會議室
+ROOM_LEVEL38_MEETING_ROOM_3,Meeting room 3,第三會議室
+ROOM_LEVEL38_SERVER_ROOM,Server room,伺服器機房
+ROOM_LEVEL38_PANTRY,Pantry,茶水間
+ROOM_LEVEL38_LOUNGE,Lounge,休息區
+ROOM_LEVEL38_PRINTING_ROOM,Printing room,影印室
+ROOM_LEVEL38_ARCHIVE,Archive,檔案室
+ROOM_LEVEL38_SECURITY_ROOM,Security room,保全室
+ROOM_LEVEL38_MAINTENANCE_CORRIDOR,Maintenance corridor,維修通道
+ROOM_LEVEL38_ELEVATOR_LOBBY,Elevator lobby,電梯廳
+ROOM_LEVEL38_STAIRWELL_A,Emergency stairwell A,A 逃生梯
+ROOM_LEVEL38_STAIRWELL_B,Emergency stairwell B,B 逃生梯
+ROOM_LEVEL38_MEZZANINE,Mezzanine,夾層
+ROOM_LEVEL38_MECHANICAL_AREA,Mechanical area,設備區
+ROOM_LEVEL38_CORRIDOR,Corridor,走廊
+ROOM_LEVEL38_BATHROOM,Washroom,洗手間

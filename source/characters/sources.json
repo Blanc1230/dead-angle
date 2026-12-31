@@ -1,0 +1,1004 @@
+{
+ "avatars": {
+  "Male_Adult_07": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_07/Export/Male_Adult_07.fbx",
+    "size": 516064,
+    "blob": "58490c5a1483e873c00ad9114ebef5b5eff3eab6"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_body_color.tga",
+    "size": 12582956,
+    "blob": "cc86e5dd5fd1247fc15b6965c7e95876ae4074ac"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_body_normal.tga",
+    "size": 12582956,
+    "blob": "24ad96a084439b9ef03170727d2fbf845a0a1c5c"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_body_specular.tga",
+    "size": 12582956,
+    "blob": "2ae13de2342cb50dc84e495cde9a2ba75499ad58"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_head_color.tga",
+    "size": 12582956,
+    "blob": "3a4039e40d02b39fe4de0321d597b3cea42d7556"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_head_normal.tga",
+    "size": 12582956,
+    "blob": "1448c90183f81d45beb1e973f0690f5d19a7a459"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_head_specular.tga",
+    "size": 12582956,
+    "blob": "1679def9ca25cad1c2196701fee08111ed5bdfc3"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_07/Textures/m013_opacity_color.tga",
+    "size": 16777260,
+    "blob": "5885f9f683f682ab666290503b3503010fbab8aa"
+   }
+  ],
+  "Wood_Male_01": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Wood_Male_01/Export/Wood_Male_01.fbx",
+    "size": 501552,
+    "blob": "6e0e9bd71adf2498d8c1779b9ce666b075b6154d"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Wood_Male_01/Textures/m110_body_color.tga",
+    "size": 12582956,
+    "blob": "0af41e390f173cdf145acb21a84d49e78449f389"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Wood_Male_01/Textures/m110_body_normal.tga",
+    "size": 12582956,
+    "blob": "73cce53e173f705fd09b76c2d09627d3d8359e6e"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Wood_Male_01/Textures/m110_body_specular.tga",
+    "size": 12582956,
+    "blob": "cb4b6927439276a991bcda6cac932636f2ad09c5"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Wood_Male_01/Textures/m110_head_color.tga",
+    "size": 12582956,
+    "blob": "6e878ffd5c130f72692e7173de09c1f60cfffb98"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Wood_Male_01/Textures/m110_head_normal.tga",
+    "size": 12582956,
+    "blob": "9592499b18ab92e46cc7f35841d662dcb324bc08"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Wood_Male_01/Textures/m110_head_specular.tga",
+    "size": 12582956,
+    "blob": "057df0fab6e4f07432b95a109ed140be2b82d128"
+   }
+  ],
+  "Delivery_Male_01": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Delivery_Male_01/Export/Delivery_Male_01.fbx",
+    "size": 511312,
+    "blob": "b1d9677ab745d09b6807f12422db8dece3532dba"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Delivery_Male_01/Textures/m112_body_color.tga",
+    "size": 12582956,
+    "blob": "a2453085d7c7050948e3b5a80a080f1c3ae329b2"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Delivery_Male_01/Textures/m112_body_normal.tga",
+    "size": 12582956,
+    "blob": "d3fad9f6d29474e4173bd2e2215d838f891b084f"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Delivery_Male_01/Textures/m112_body_specular.tga",
+    "size": 12582956,
+    "blob": "cf076816d3cb4e3f3ba59d49a70b778430c766e2"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Delivery_Male_01/Textures/m112_head_color.tga",
+    "size": 12582956,
+    "blob": "5e6ef334c1a4af3f8670201d35c0edf7d34725e2"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Delivery_Male_01/Textures/m112_head_normal.tga",
+    "size": 12582956,
+    "blob": "058e2dddab9027559cc0f025c669b8a0ea263d88"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Delivery_Male_01/Textures/m112_head_specular.tga",
+    "size": 12582956,
+    "blob": "be520f8c0709dc34f25978c4077448cdc5631440"
+   }
+  ],
+  "Police_Male_06": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_06/Export/Police_Male_06.fbx",
+    "size": 512080,
+    "blob": "5482b43a27cdec4eb7f70bb7f0ae154c937edce1"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_06/Textures/m175_body_color.tga",
+    "size": 12582956,
+    "blob": "fd98bccd5f4108c115edb99bac6a326a220f7a6b"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_06/Textures/m175_body_normal.tga",
+    "size": 12582956,
+    "blob": "7a82ac640486f6d33e298652d73e52eb6af742f3"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_06/Textures/m175_body_specular.tga",
+    "size": 12582956,
+    "blob": "0f49a3f2912926d7190fdda68a2a4c8bf955b188"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_06/Textures/m175_head_color.tga",
+    "size": 12582956,
+    "blob": "c3fbe4583740095e031c9e148749cb74703b655c"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_06/Textures/m175_head_normal.tga",
+    "size": 12582956,
+    "blob": "04fde1d342fac6f59de3c3ed1ab2927ff0a20a55"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_06/Textures/m175_head_specular.tga",
+    "size": 12582956,
+    "blob": "8e67c1dff1b598be5b1de3ec758c72496b097689"
+   }
+  ],
+  "Male_Adult_05": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Export/Male_Adult_05.fbx",
+    "size": 536496,
+    "blob": "41ae8205dfc179e1243c487ffd50c02461e02d01"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_color.tga",
+    "size": 12582956,
+    "blob": "6ec8e41be51f762e55143b706bdde9636c74316e"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_normal.tga",
+    "size": 12582956,
+    "blob": "9f69c6957943d60027d99c63aa0f2578af86b437"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_body_specular.tga",
+    "size": 12582956,
+    "blob": "061e2e14f69c032bfec3df38121c648115c83394"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_color.tga",
+    "size": 12582956,
+    "blob": "beb0be85c3783d4fbb15e24aba253b67ed10fadc"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_normal.tga",
+    "size": 12582956,
+    "blob": "351bf548aaaea5926467fbbfbae38f57541fa815"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_head_specular.tga",
+    "size": 12582956,
+    "blob": "5a242341c002010323214d2764f866b13503bcbc"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_05/Textures/m009_opacity_color.tga",
+    "size": 16777260,
+    "blob": "1eda6be82167a0956c40000eaaabe96094c70dbd"
+   }
+  ],
+  "Male_Adult_18": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_18/Export/Male_Adult_18.fbx",
+    "size": 475888,
+    "blob": "a5add3c14299549fa9670e9499daf23e19f56032"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_18/Textures/m023_body_color.tga",
+    "size": 12582956,
+    "blob": "5bd02815a216aa092c6cd30454aa057ac05242eb"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_18/Textures/m023_body_normal.tga",
+    "size": 12582956,
+    "blob": "b6cf4f8fb80039d5f708a8c3ce076fcde1ed4eae"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_18/Textures/m023_body_specular.tga",
+    "size": 12582956,
+    "blob": "94da41adefb49b19aaf76888eb3c00b83fb82c0b"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_18/Textures/m023_head_color.tga",
+    "size": 12582956,
+    "blob": "1053c0d4b0710a3c0b6c1b8941a93269e6276767"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_18/Textures/m023_head_normal.tga",
+    "size": 12582956,
+    "blob": "52dd610cce0fa87d8f1dd90202b364af2feb51a3"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_18/Textures/m023_head_specular.tga",
+    "size": 12582956,
+    "blob": "93f673b75891dfe66d1ca87fac8d483e3c79c522"
+   }
+  ],
+  "Police_Male_02": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Export/Police_Male_02.fbx",
+    "size": 695888,
+    "blob": "871f6f0262d024f027af12961d9cc4d8c420681d"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_body_color.tga",
+    "size": 12582956,
+    "blob": "1bbfd822c10d9591ea37afec4cb4989a29e9b03b"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_body_normal.tga",
+    "size": 12582956,
+    "blob": "1f088c87249bf48c22623a419a8d0f241df12b63"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_body_specular.tga",
+    "size": 12582956,
+    "blob": "e4178416646f9c7d54b370871d386a629ccfb6d0"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_equipment_color.tga",
+    "size": 3145772,
+    "blob": "829f671c7d6053d4e6d9acb6d7362835c527ec19"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_equipment_normal.tga",
+    "size": 3145772,
+    "blob": "22eec93f391a79470904110590b25f24ab2dd122"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_equipment_specular.tga",
+    "size": 3145772,
+    "blob": "0db346c84349f1621e14062155b0a9ef4b660655"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_head_color.tga",
+    "size": 12582956,
+    "blob": "9d5059984bc9dc3519e10aea4597a83e80dfd87b"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_head_normal.tga",
+    "size": 12582956,
+    "blob": "20218d57c7c237bd7325ec7630efbb7876a9b9d5"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_head_specular.tga",
+    "size": 12582956,
+    "blob": "41655f545da6bef6dd77140d7504f225334c7ac8"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_helmet_color.tga",
+    "size": 12582956,
+    "blob": "b953eb28ac3f781b14a9ef44d837435dd019c23f"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_helmet_normal.tga",
+    "size": 12582956,
+    "blob": "3cd7b2690b2ed04d0e3d4ba2a99eb8e9021606b6"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_helmet_specular.tga",
+    "size": 12582956,
+    "blob": "86d74ba48642dc8c27fa64de65403e7203059b68"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_opacity_color.tga",
+    "size": 1048620,
+    "blob": "86c28b5e0c89eec78d86b44fc3bbbfd719cbb48f"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_opacity_normal.tga",
+    "size": 786476,
+    "blob": "985fa7398d7847469c6c2b2aaded24d75bc6ac1f"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_opacity_specular.tga",
+    "size": 786476,
+    "blob": "70687b81d5aa7887ff1c9639a6e04be6ecfb461c"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_pistol_color.tga",
+    "size": 3145772,
+    "blob": "18ba972ac37c4c06e0d0ae8c2315555075a80cda"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_pistol_normal.tga",
+    "size": 3145772,
+    "blob": "0f816674a215e0a94464b4b2ab3a61f2eed36114"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Police_Male_02/Textures/m158_pistol_specular.tga",
+    "size": 3145772,
+    "blob": "04d703d689d75714fcab2514e00f2b41e5f5ac38"
+   }
+  ],
+  "Security_Female_01": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Export/Security_Female_01.fbx",
+    "size": 626544,
+    "blob": "280c06f131efeefde8da3bf91a1264e72e6cbd58"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_body_color.tga",
+    "size": 12582956,
+    "blob": "8971067dc0b6b33ccc2c9e70e7c93d6ee8d9775f"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_body_normal.tga",
+    "size": 12582956,
+    "blob": "e83475fc86de61238c084d2cbf2f85415b55ca3e"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_body_specular.tga",
+    "size": 12582956,
+    "blob": "fa6c10e638548323e451a81a5419d465b9da738c"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_hat_color.tga",
+    "size": 6291500,
+    "blob": "efd7c886f7f0bc14fcb23fe74069de470ebb0e73"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_hat_normal.tga",
+    "size": 6291500,
+    "blob": "1b091d2ab48f55a45055deaa39d4137b58d26312"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_hat_specular.tga",
+    "size": 6291500,
+    "blob": "759886694a4c30b733c652a64aaf947eb3253df4"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_head_color.tga",
+    "size": 12582956,
+    "blob": "6ce3ce689f5960fe0f657d5b1755e6c1795b09d0"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_head_normal.tga",
+    "size": 12582956,
+    "blob": "64cc55fdb5d6ff8b6bae14d8cf16b363e2db75fa"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_head_specular.tga",
+    "size": 12582956,
+    "blob": "738e04629efcb54669e711bbcdcfa44906baec29"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_pistol_color.tga",
+    "size": 3145772,
+    "blob": "18ba972ac37c4c06e0d0ae8c2315555075a80cda"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_pistol_normal.tga",
+    "size": 3145772,
+    "blob": "0f816674a215e0a94464b4b2ab3a61f2eed36114"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Security_Female_01/Textures/f170_pistol_specular.tga",
+    "size": 3145772,
+    "blob": "04d703d689d75714fcab2514e00f2b41e5f5ac38"
+   }
+  ],
+  "Male_Adult_12": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_12/Export/Male_Adult_12.fbx",
+    "size": 487776,
+    "blob": "15d4f8501d5703600cb3d8a94765a3de1029aaf6"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_body_color.tga",
+    "size": 12582956,
+    "blob": "1757150789a5fdcf733394ff21a60512530b4f1a"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_body_normal.tga",
+    "size": 12582956,
+    "blob": "5bc8f98e588d55964e2b6a2d0029778f4a9db9e6"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_body_specular.tga",
+    "size": 12582956,
+    "blob": "611bbd149179a52c6fbded07375904d462e49c19"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_head_color.tga",
+    "size": 12582956,
+    "blob": "e5b23c4f55e499893c2a92ec7e52d0252bee2ae3"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_head_normal.tga",
+    "size": 12582956,
+    "blob": "0a99ce9aa6014e94c3385555f66a14da7599b757"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_12/Textures/m007_head_specular.tga",
+    "size": 12582956,
+    "blob": "81fe377939cf8eaedd5d14dfb5261650de86bf1e"
+   }
+  ],
+  "Male_Adult_20": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_20/Export/Male_Adult_20.fbx",
+    "size": 519408,
+    "blob": "fdd6a591e946e12e4e7c4d6fbf2acd1e743c38fd"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_body_color.tga",
+    "size": 12582956,
+    "blob": "7258cf12c5bd20635df1fd443dc21eef27037dad"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_body_normal.tga",
+    "size": 12582956,
+    "blob": "c1160d4c29b556b7407aa9a2794c296dfe393c88"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_body_specular.tga",
+    "size": 12582956,
+    "blob": "b6021dc762e2c32bb85bd12dd6b54583b6dd2068"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_color.tga",
+    "size": 12582956,
+    "blob": "9efe471b09ab2b10bb79c75bfb98d2467e6dcb78"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_normal.tga",
+    "size": 12582956,
+    "blob": "cc18e65f638589c02dda8d4f129e0b305af5d94f"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_specular.tga",
+    "size": 12582956,
+    "blob": "5fe67d01e0e8d3ea83c40138ed04f6116e663c9e"
+   }
+  ],
+  "Business_Male_04": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Export/Business_Male_04.fbx",
+    "size": 505728,
+    "blob": "c853fc5a70ade21d0abb45674ed4ce11af99c0fe"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_body_color.tga",
+    "size": 12582956,
+    "blob": "8b5bce3ea6ced893565cac1d9668654eaee0f06b"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_body_normal.tga",
+    "size": 12582956,
+    "blob": "7094b2ea9280444ef1626fb6049e2bac6306ee5c"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_body_specular.tga",
+    "size": 12582956,
+    "blob": "fb7d270d55cb7b09525f1a55ed68b69e6f648857"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_head_color.tga",
+    "size": 12582956,
+    "blob": "4b4b314a1ce905f9d47d4eb83b2c97d3494f2d1e"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_head_normal.tga",
+    "size": 12582956,
+    "blob": "df24085f383c6e95621a682401d8e575f00a21a2"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Professions/Business_Male_04/Textures/m015_head_specular.tga",
+    "size": 12582956,
+    "blob": "ebcd1363675204009e106b3830d0769ea2b9eb7f"
+   }
+  ],
+  "Female_Adult_07": [
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_07/Export/Female_Adult_07.fbx",
+    "size": 591744,
+    "blob": "0b8373661b0ba139a9e5bb0058c701b8760a4388"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_body_color.tga",
+    "size": 12582956,
+    "blob": "680a60b978fc8cdb769c1b934df002849c9a117f"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_body_normal.tga",
+    "size": 12582956,
+    "blob": "7cd6fb54b9e395667bc8887eb1c2b7b9c089bb9f"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_body_specular.tga",
+    "size": 12582956,
+    "blob": "fdb2d29273a8b76fe341408b4b2ddf39bc572576"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_head_color.tga",
+    "size": 12582956,
+    "blob": "002178145d7acf33268183ceb639c72e60ebb81a"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_head_normal.tga",
+    "size": 12582956,
+    "blob": "6dcc7b40e0efc268990ec384a81ee02289381886"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_head_specular.tga",
+    "size": 12582956,
+    "blob": "6c3bc5518a3d28b3b4bf583829b59e6eedcfa33c"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Avatars/Adults/Female_Adult_07/Textures/f007_opacity_color.tga",
+    "size": 16777260,
+    "blob": "cb855dcfacb50fe670642822d9323513720d70eb"
+   }
+  ]
+ },
+ "rocketbox_motion": [
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_breathe_01.max.fbx",
+   "size": 1397280,
+   "blob": "735b406c2f19cf233f042bfe0424c2a15c053c95",
+   "name": "m_idle_breathe_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_breathe_02.max.fbx",
+   "size": 2158176,
+   "blob": "c533945e47b13a6a42af60f9071075713bfa70cc",
+   "name": "m_idle_breathe_02"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_01.max.fbx",
+   "size": 2418544,
+   "blob": "a2d92c3326a9c503af677c9fa6082387f060d6c4",
+   "name": "m_idle_neutral_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_02.max.fbx",
+   "size": 2938656,
+   "blob": "2695d73f52c4d83540fdc7a49551fbe4a8d5c3b7",
+   "name": "m_idle_neutral_02"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_03.max.fbx",
+   "size": 5466800,
+   "blob": "29ffa05f05f4d5453d7be0e93a4b63a61086dcfb",
+   "name": "m_idle_neutral_03"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_05.max.fbx",
+   "size": 5716640,
+   "blob": "e4e5190fc1ddf207cc3d2a4d65a24dc2aa6893cb",
+   "name": "m_idle_neutral_05"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_look_around_01.max.fbx",
+   "size": 1651456,
+   "blob": "c3c15a1c8b682a13533ea515aa77c44b6476c4b1",
+   "name": "m_idle_look_around_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_look_around_02.max.fbx",
+   "size": 1624144,
+   "blob": "b7888224d9a01076206d6ecb8d97fe69f2a51ade",
+   "name": "m_idle_look_around_02"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_look_around_03.max.fbx",
+   "size": 2446880,
+   "blob": "a2989b58d93a7b4a343f7e2efd53183e26200fbe",
+   "name": "m_idle_look_around_03"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_nervous_01.max.fbx",
+   "size": 5227600,
+   "blob": "13c98fa7cfc752cb94e25f88919f1307f3337bc3",
+   "name": "m_idle_nervous_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_waiting_01.max.fbx",
+   "size": 7450000,
+   "blob": "d12c10ccf80f0bc821dda6f829fa8939452324ce",
+   "name": "m_idle_waiting_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_crouch_idle.max.fbx",
+   "size": 2106496,
+   "blob": "cded1a52cd9e0683a3fdcda768ac70617a78d88f",
+   "name": "m_crouch_idle"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_sit_chair_breathe_01.max.fbx",
+   "size": 2537504,
+   "blob": "791c2dd6b07d1d9b871d454d9868cff6d233624d",
+   "name": "m_sit_chair_breathe_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_neutral_01.max.fbx",
+   "size": 5868640,
+   "blob": "49c0a4e4d666e8d6582486b570a90cc18fd65167",
+   "name": "m_sit_chair_idle_neutral_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_look_around.max.fbx",
+   "size": 1997872,
+   "blob": "6150958de781ee7dc33597fdb0727eefaa730bc7",
+   "name": "m_sit_chair_idle_look_around"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_sit_chair_idle_relaxed_01.max.fbx",
+   "size": 5949808,
+   "blob": "dd07adaac6e8151be4d3deb8f1f837e52d0122bf",
+   "name": "m_sit_chair_idle_relaxed_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_listen_door.max.fbx",
+   "size": 2400672,
+   "blob": "b27d2f0747b462c2b9e8a60e9c165c9e8bc29042",
+   "name": "m_listen_door"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_try_door_inwards.max.fbx",
+   "size": 1972400,
+   "blob": "3304cf3a8c725dde2eb044e4bed3f6ad70a9f45c",
+   "name": "m_try_door_inwards"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_neutral_01.max.fbx",
+   "size": 994336,
+   "blob": "33955a38a7db608935477e7a0fd605dee5230c0c",
+   "name": "m_walk_neutral_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_slow_01.max.fbx",
+   "size": 1066224,
+   "blob": "45e516056396f2be70a533689c45ce8b144209a4",
+   "name": "m_walk_slow_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_stroll_01.max.fbx",
+   "size": 1093264,
+   "blob": "3a32fdcb3b027923c0f76dd4e82a419072e2a33a",
+   "name": "m_walk_stroll_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_run_neutral_01.max.fbx",
+   "size": 868752,
+   "blob": "409f02a546e6746f385e70a353b30c639fa3a99b",
+   "name": "m_run_neutral_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_run_slow_01.max.fbx",
+   "size": 877200,
+   "blob": "9ed8f785c6263bac000ea34caec497a1d6c36128",
+   "name": "m_run_slow_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_fast_01.max.fbx",
+   "size": 957776,
+   "blob": "c1c691e1b654565282bd15cf49df81af0b18626f",
+   "name": "m_walk_fast_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_walk_fast_02.max.fbx",
+   "size": 913536,
+   "blob": "b2e0a69a5132839a55522c8cecdc2656a3e8ac4e",
+   "name": "m_walk_fast_02"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_run_fast_01.max.fbx",
+   "size": 833040,
+   "blob": "3c07e032de09173b6d9e0ffd6218943bc6ebcefd",
+   "name": "m_run_fast_01"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xy/m_run_neutral_02.max.fbx",
+   "size": 877776,
+   "blob": "2f83bc911a179d29b5316becea56fc084e7b42f4",
+   "name": "m_run_neutral_02"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_06.max.fbx",
+   "size": 5411552,
+   "blob": "31a92917050618d56158d2c0d527b95305d74da9",
+   "name": "m_idle_neutral_06"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_static/m_idle_neutral_08.max.fbx",
+   "size": 8102912,
+   "blob": "66d6f4dd30dee395efa620bf4c9ba9854c7bd573",
+   "name": "m_idle_neutral_08"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xyz/m_turn_left_90.max.fbx",
+   "size": 1299184,
+   "blob": "20cc2e386451461657cef25cb385e5267b096316",
+   "name": "m_turn_left_90"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/master/Assets/Animations/all_animations_max_motextr_xyz/m_turn_right_90.max.fbx",
+   "size": 1254448,
+   "blob": "948d02d7f32111cd5a363992fcf357e4e87a9e8c",
+   "name": "m_turn_right_90"
+  }
+ ],
+ "mesh2motion": [
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-death-A.blend",
+   "size": 163064,
+   "blob": "203d5349eb5799dfd4baf413635f3967baa6f3d4",
+   "name": "death-A"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-death-B.blend",
+   "size": 160633,
+   "blob": "f2428c3bb290dc6eed62a9394c894b3047954be5",
+   "name": "death-B"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-death-C.blend",
+   "size": 163924,
+   "blob": "39fd8e1f4660e6e42ddc86593a358d9c99cf7756",
+   "name": "death-C"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-death-d.blend",
+   "size": 230524,
+   "blob": "28dd3c05e45d5af445e98a33f6c436c9d75ac20e",
+   "name": "death-d"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-death-spin_RM.blend",
+   "size": 163716,
+   "blob": "b76ebaabc74ba5758f0979e0464ef5fabe99ba6b",
+   "name": "death-spin_RM"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-hit-chest.blend",
+   "size": 162949,
+   "blob": "2087c751fd4ea9f9adf0611985e8bf221e434432",
+   "name": "hit-chest"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-hit-head.blend",
+   "size": 163205,
+   "blob": "2bceda5ee43afe448919845b00a19203179c254b",
+   "name": "hit-head"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-hit-knockback.blend",
+   "size": 191015,
+   "blob": "629188b0ab989ec53796f5e27ad13ae3f8710bac",
+   "name": "hit-knockback"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/reactions/animation-human-dizzy.blend",
+   "size": 163831,
+   "blob": "7fdae1471e6ef93222d1bb22e43cdc4c894a308e",
+   "name": "dizzy"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/ranged/animation-human-rifle-idle.blend",
+   "size": 155710,
+   "blob": "940a5f418c981c0605dfdb9bb613db5a9b1e9c15",
+   "name": "rifle-idle"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/ranged/animation-human-rifle-walk.blend",
+   "size": 161349,
+   "blob": "8f74a994ce90b5158bdc7b3477161c09e0937310",
+   "name": "rifle-walk"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/ranged/animation-human-rifle-run.blend",
+   "size": 162335,
+   "blob": "d45debd40e26b935344ddf51a46e39d604514d6c",
+   "name": "rifle-run"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/ranged/animation-human-rifle-reload.blend",
+   "size": 162446,
+   "blob": "cf090e364198e35a0f952095db02eeb0915cea80",
+   "name": "rifle-reload"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/ranged/animation-human-pistol-idle.blend",
+   "size": 160487,
+   "blob": "64453f87dc1f4fa0f1bedd00c530fea8d4d0354f",
+   "name": "pistol-idle"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/ranged/animation-human-pistol-idle-aim.blend",
+   "size": 154232,
+   "blob": "88adb60ccb1fbccc3d8d08c8afddc830f0cc9c2b",
+   "name": "pistol-idle-aim"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/combat/ranged/animation-human-pistol-reload.blend",
+   "size": 159608,
+   "blob": "96bc6e1871883c06f387cfcf8b1080e1b034e1f4",
+   "name": "pistol-reload"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/idles/animation-human-kneel.blend",
+   "size": 155969,
+   "blob": "6592e21c035414c188959efdf599ed451326a5c1",
+   "name": "kneel"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/idles/animation-human-crouch-idle.blend",
+   "size": 173696,
+   "blob": "bec98987ec3979a285895de3b4310fe41fba5ba8",
+   "name": "crouch-idle"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/Mesh2Motion/mesh2motion-assets/main/rigs/human/locomotion/animation-human-crouch-walk.blend",
+   "size": 172520,
+   "blob": "96f133537efb49ecd52c79e5fbe22226780bbd94",
+   "name": "crouch-walk"
+  }
+ ],
+ "style100": [
+  {
+   "name": "BentKnees_FW",
+   "packed": 2607880,
+   "size": 5992725,
+   "offset": 139139219
+  },
+  {
+   "name": "BentKnees_SW",
+   "packed": 1769426,
+   "size": 4149071,
+   "offset": 141747471
+  },
+  {
+   "name": "BentKnees_FR",
+   "packed": 1604780,
+   "size": 3636048,
+   "offset": 143517269
+  },
+  {
+   "name": "BentKnees_SR",
+   "packed": 919583,
+   "size": 2091273,
+   "offset": 145122421
+  },
+  {
+   "name": "BentKnees_BW",
+   "packed": 2509690,
+   "size": 5780501,
+   "offset": 148489951
+  },
+  {
+   "name": "BentKnees_BR",
+   "packed": 1720643,
+   "size": 3913798,
+   "offset": 151000013
+  },
+  {
+   "name": "BentKnees_ID",
+   "packed": 550694,
+   "size": 1331868,
+   "offset": 152721028
+  },
+  {
+   "name": "Rushed_FW",
+   "packed": 1128398,
+   "size": 2551633,
+   "offset": 633218956
+  },
+  {
+   "name": "Rushed_FR",
+   "packed": 934862,
+   "size": 2109170,
+   "offset": 634957881
+  },
+  {
+   "name": "Neutral_BR",
+   "packed": 1863802,
+   "size": 4182134,
+   "offset": 725481442
+  },
+  {
+   "name": "Neutral_BW",
+   "packed": 2632771,
+   "size": 6072424,
+   "offset": 727345608
+  },
+  {
+   "name": "Neutral_ID",
+   "packed": 599028,
+   "size": 1465227,
+   "offset": 729978743
+  },
+  {
+   "name": "Neutral_SR",
+   "packed": 1107065,
+   "size": 2504110,
+   "offset": 732783375
+  },
+  {
+   "name": "Neutral_FR",
+   "packed": 1447344,
+   "size": 3262894,
+   "offset": 733890804
+  },
+  {
+   "name": "Neutral_SW",
+   "packed": 1879248,
+   "size": 4373576,
+   "offset": 735338512
+  },
+  {
+   "name": "Neutral_FW",
+   "packed": 2388115,
+   "size": 5504825,
+   "offset": 737218124
+  },
+  {
+   "name": "Followed_FW",
+   "packed": 1692990,
+   "size": 3825053,
+   "offset": 1244760690
+  },
+  {
+   "name": "Crouched_SR",
+   "packed": 893065,
+   "size": 2031409,
+   "offset": 1327395968
+  },
+  {
+   "name": "Crouched_FR",
+   "packed": 1538580,
+   "size": 3487025,
+   "offset": 1328289401
+  },
+  {
+   "name": "Crouched_SW",
+   "packed": 1765142,
+   "size": 4107926,
+   "offset": 1329828349
+  },
+  {
+   "name": "Crouched_FW",
+   "packed": 2240104,
+   "size": 5142442,
+   "offset": 1331593859
+  },
+  {
+   "name": "Crouched_ID",
+   "packed": 483751,
+   "size": 1155703,
+   "offset": 1336227158
+  },
+  {
+   "name": "Crouched_BR",
+   "packed": 1643402,
+   "size": 3707279,
+   "offset": 1336711277
+  },
+  {
+   "name": "Crouched_BW",
+   "packed": 2457858,
+   "size": 5660246,
+   "offset": 1338355047
+  }
+ ],
+ "style100_url": "https://zenodo.org/api/records/8127870/files/100STYLE.zip/content"
+}

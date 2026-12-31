@@ -1,0 +1,104 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="DEAD ANGLE"
+config/description="Single-player tactical exploration of three buildings. You never see the entire room."
+config/version="0.9.0"
+run/main_scene="res://main.tscn"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="DEAD ANGLE"
+config/project_settings_override="user://window.cfg"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/bg_color=Color(0.0431, 0.0471, 0.0431, 1)
+boot_splash/image="res://assets/ui/icon/splash.png"
+config/icon="res://assets/ui/icon/icon.png"
+config/macos_native_icon="res://assets/ui/icon/icon.icns"
+
+[audio]
+
+buses/default_bus_layout="res://audio/bus_layout.tres"
+general/3d_panning_strength=0.8
+driver/output_latency=8
+
+[autoload]
+
+Events="*res://autoload/events.gd"
+QA="*res://qa/qa.gd"
+Settings="*res://autoload/settings.gd"
+Profile="*res://autoload/profile.gd"
+Fx="*res://autoload/fx.gd"
+AudioDirector="*res://autoload/audio_director.gd"
+Perf="*res://autoload/perf.gd"
+Game="*res://autoload/game.gd"
+
+[debug]
+
+gdscript/warnings/unused_parameter=0
+gdscript/warnings/shadowed_variable_base_class=0
+gdscript/warnings/integer_division=0
+gdscript/warnings/narrowing_conversion=0
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/initial_position_type=3
+window/size/enable_toggle_fullscreen_shortcut=false
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/size/mode.template=3
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/da_tools/plugin.cfg")
+
+[internationalization]
+
+locale/include_text_server_data=true
+
+[layer_names]
+
+3d_render/layer_1="world"
+3d_render/layer_2="viewmodel"
+3d_physics/layer_1="world"
+3d_physics/layer_2="glass"
+3d_physics/layer_3="prop"
+3d_physics/layer_4="player"
+3d_physics/layer_5="enemy"
+3d_physics/layer_6="hitbox"
+3d_physics/layer_7="interact"
+3d_physics/layer_8="trigger"
+3d_physics/layer_9="door"
+3d_physics/layer_10="soft"
+
+[navigation]
+
+3d/default_cell_size=0.1
+3d/default_cell_height=0.05
+
+[physics]
+
+common/physics_ticks_per_second=120
+3d/physics_engine="Jolt Physics"
+common/physics_interpolation=true
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+lights_and_shadows/contact_shadow/enabled=true
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+lights_and_shadows/multi_bounce_occlusion/enabled=true
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=3
+textures/default_filters/anisotropic_filtering_level=3
+anti_aliasing/quality/use_debanding=true
+environment/defaults/default_clear_color=Color(0, 0, 0, 1)
+occlusion_culling/use_occlusion_culling=true

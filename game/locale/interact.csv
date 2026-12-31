@@ -1,0 +1,15 @@
+keys,en,zh_TW
+PROMPT_USE,Use,使用
+PROMPT_DOOR_OPEN,Open  ·  hold to ease it open,開門 · 長按可緩慢推開
+PROMPT_DOOR_AJAR,Open  ·  hold to close quietly,推開 · 長按可輕輕關上
+PROMPT_DOOR_CLOSE,Close,關門
+PROMPT_DOOR_LOCKED,Locked,已上鎖
+PROMPT_LIGHT_ON,Turn on the lights,開燈
+PROMPT_LIGHT_OFF,Turn off the lights,關燈
+PROMPT_CURTAIN_OPEN,Draw the curtain back,拉開布簾
+PROMPT_CURTAIN_CLOSE,Close the curtain,拉上布簾
+PROMPT_TAKE_CASE,Hold to take the document case,長按取走文件箱
+PROMPT_TAKE_DRIVE,Hold to take the data drive,長按取走資料硬碟
+PROMPT_TAKE_AMMO,Hold to take ammunition,長按拾取彈藥
+PROMPT_USE_DRESSING,Hold to apply the field dressing,長按使用止血繃帶
+PROMPT_TAKE_UTILITY,Hold to take one device,長按拾取一件裝備

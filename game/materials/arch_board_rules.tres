@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/training/tex/board_rules.webp" id="1_cfo1v"]
+
+[resource]
+resource_name = "arch_board_rules"
+albedo_texture = ExtResource("1_cfo1v")
+roughness = 0.42
+texture_filter = 5

@@ -1,0 +1,199 @@
+{
+"weapons/tern9/own": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -12.3,
+"lufs": -18.3,
+"dur": 0.457,
+"ch": 2,
+"peak": -0.6,
+"centroid": 2313,
+"bands": [
+-3.6,
+-10.8,
+-5.4,
+-7.4
+],
+"src": [
+"Q_0",
+"X_29",
+"X_43",
+"X_45",
+"X_47"
+],
+"frames": 0
+},
+"weapons/tern9/near": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -11.8,
+"lufs": -17.7,
+"dur": 0.457,
+"ch": 1,
+"peak": -0.6,
+"centroid": 2127,
+"bands": [
+-3.5,
+-10.6,
+-5.3,
+-8.0
+],
+"src": [
+"Q_0",
+"X_29",
+"X_43",
+"X_45",
+"X_47"
+],
+"frames": 0
+},
+"weapons/tern9/tail_small": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -8.4,
+"lufs": -16.9,
+"dur": 1.006,
+"ch": 2,
+"peak": -1.0,
+"centroid": 1552,
+"bands": [
+-4.0,
+-8.4,
+-4.1,
+-12.1
+],
+"src": [
+"Q_0",
+"X_29",
+"X_43",
+"X_45",
+"X_47"
+],
+"frames": 0
+},
+"weapons/tern9/tail_medium": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -7.0,
+"lufs": -14.7,
+"dur": 1.406,
+"ch": 2,
+"peak": -1.0,
+"centroid": 1068,
+"bands": [
+-2.2,
+-10.1,
+-6.0,
+-14.1
+],
+"src": [
+"Q_0",
+"X_29",
+"X_43",
+"X_45",
+"X_47"
+],
+"frames": 0
+},
+"weapons/tern9/tail_large": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -7.4,
+"lufs": -15.9,
+"dur": 2.556,
+"ch": 2,
+"peak": -1.0,
+"centroid": 1023,
+"bands": [
+-2.3,
+-9.5,
+-5.9,
+-15.0
+],
+"src": [
+"Q_0",
+"X_29",
+"X_43",
+"X_45",
+"X_47"
+],
+"frames": 0
+},
+"weapons/tern9/tail_corridor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.2,
+"lufs": -18.3,
+"dur": 1.856,
+"ch": 2,
+"peak": -1.0,
+"centroid": 1176,
+"bands": [
+-2.6,
+-8.7,
+-5.7,
+-13.5
+],
+"src": [
+"Q_0",
+"X_29",
+"X_43",
+"X_45",
+"X_47"
+],
+"frames": 0
+},
+"weapons/tern9/tail_outdoor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -10.7,
+"lufs": -17.2,
+"dur": 3.057,
+"ch": 2,
+"peak": -1.0,
+"centroid": 594,
+"bands": [
+-2.5,
+-6.3,
+-7.1,
+-25.6
+],
+"src": [
+"Q_0",
+"X_29",
+"X_43",
+"X_45",
+"X_47"
+],
+"frames": 0
+},
+"weapons/tern9/far": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -8.7,
+"lufs": -17.6,
+"dur": 1.903,
+"ch": 1,
+"peak": -1.0,
+"centroid": 517,
+"bands": [
+-3.9,
+-3.5,
+-8.9,
+-33.4
+],
+"src": [
+"T_20",
+"X_42"
+],
+"frames": 0
+}
+}

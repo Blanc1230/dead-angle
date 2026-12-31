@@ -1,0 +1,21 @@
+[
+ {
+  "name": "MakeHuman base mesh hm08 (left hand only) and MPFB default bone weights",
+  "creator": "MakeHuman community: Data Collection AB, Joel Palmius, Jonas Hauquier",
+  "source_url": "https://extensions.blender.org/add-ons/mpfb/",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "",
+  "modifications": "hand isolated, rescaled to an adult male hand, thickened, subdivided and rebuilt as a tactical glove with modelled guard, pads, cuff and strap; mirrored for the right hand; weights remapped to the game skeleton. Scripts: source/weapons/arms_base.py, glove.py, arms.py",
+  "project_path": "game/assets/weapons/arms/*"
+ },
+ {
+  "name": "TERN 9, HALDEN 6, KITE C, LODE P9, ORSK 12 (view models and light world versions), sights SKARV, GLIMT, micro reflex and iron sights, light LYKT, jacket sleeves, utility models (flash, decoy, dressing), lettering on the weapons, all weapon and glove textures, weapon shaders, catalogue pictures of weapons and utilities",
+  "creator": "made for DEAD ANGLE",
+  "source_url": "source/weapons/",
+  "license": "own work",
+  "attribution": "",
+  "modifications": "modelled, simulated, baked and composed by script in Blender 5.1 and numpy; lettering drawn as strokes in source/weapons/strokes.py, no font used; fictional manufacturer NORDKANT, no real product, brand or marking",
+  "project_path": "game/assets/weapons/*, game/assets/ui/weapons/*, game/weapons/utility_models.gd, game/weapons/shaders/*"
+ }
+]

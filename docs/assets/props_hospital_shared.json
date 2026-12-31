@@ -1,0 +1,30 @@
+[
+ {
+  "name": "Inter (variable)",
+  "creator": "Rasmus Andersson and the Inter Project Authors",
+  "source_url": "https://github.com/rsms/inter",
+  "license": "SIL OFL 1.1",
+  "attribution": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)",
+  "modifications": "not shipped as a font; used only to rasterise printed text (signs, labels, forms) into the three atlases",
+  "project_path": "game/assets/models/ward_common/atlas_pharma.png, atlas_ward.png, atlas_signs.png",
+  "note": "Read from the font folder of the installed Blender 5.1, which ships it with its licence list; not downloaded."
+ },
+ {
+  "name": "Noto Sans TC (variable)",
+  "creator": "Adobe, Ryoko Nishizuka, Paul D. Hunt and others",
+  "source_url": "https://github.com/google/fonts/tree/main/ofl/notosanstc",
+  "license": "SIL OFL 1.1",
+  "attribution": "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
+  "modifications": "Chinese text of the same atlases rasterised from game/assets/fonts/NotoSansTC-VF.ttf",
+  "project_path": "game/assets/models/ward_common/atlas_pharma.png, atlas_ward.png, atlas_signs.png"
+ },
+ {
+  "name": "JetBrains Mono (variable)",
+  "creator": "JetBrains, Philipp Nurullin, Konstantin Bulenkov",
+  "source_url": "https://github.com/JetBrains/JetBrainsMono",
+  "license": "SIL OFL 1.1",
+  "attribution": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)",
+  "modifications": "monospaced text of atlas_ward.png rasterised from game/assets/fonts/JetBrainsMono-VF.ttf",
+  "project_path": "game/assets/models/ward_common/atlas_ward.png"
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Rocketbox avatar Male_Adult_07",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_07",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed",
+  "project_path": "game/assets/characters/jacket*.res, game/assets/characters/tex/jacket_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Wood_Male_01",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Wood_Male_01",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed; his cap also cut out, scaled and set on two other heads",
+  "project_path": "game/assets/characters/denim*.res, game/assets/characters/tex/denim_*.webp, game/assets/characters/cap_outdoor.res, game/assets/characters/cap_sweat.res",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Delivery_Male_01",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Delivery_Male_01",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed",
+  "project_path": "game/assets/characters/flannel*.res, game/assets/characters/tex/flannel_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Police_Male_06",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Police_Male_06",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed; every police, S.W.A.T. and security marking and the badge painted out; pistol removed",
+  "project_path": "game/assets/characters/vest*.res, game/assets/characters/tex/vest_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Male_Adult_05",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_05",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed",
+  "project_path": "game/assets/characters/outdoor*.res, game/assets/characters/tex/outdoor_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Male_Adult_18",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_18",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed",
+  "project_path": "game/assets/characters/hoodie*.res, game/assets/characters/tex/hoodie_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Police_Male_02",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Police_Male_02",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed; every police, S.W.A.T. and security marking and the badge painted out; pistol removed; his head also used on its own with a balaclava painted on",
+  "project_path": "game/assets/characters/heavy*.res, game/assets/characters/tex/heavy_*.webp, game/assets/characters/bala.res",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Security_Female_01",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Security_Female_01",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed; every police, S.W.A.T. and security marking and the badge painted out; pistol removed",
+  "project_path": "game/assets/characters/guard*.res, game/assets/characters/tex/guard_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Male_Adult_12",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_12",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed",
+  "project_path": "game/assets/characters/trucker*.res, game/assets/characters/tex/trucker_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Male_Adult_20",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Male_Adult_20",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed",
+  "project_path": "game/assets/characters/sweat*.res, game/assets/characters/tex/sweat_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Business_Male_04",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Professions/Business_Male_04",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed",
+  "project_path": "game/assets/characters/suit*.res, game/assets/characters/tex/suit_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox avatar Female_Adult_07",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Avatars/Adults/Female_Adult_07",
+  "modifications": "Curved subdivision of the silhouette, new skeleton with twist bones, weights remapped, roughness and tint masks derived from the specular and colour maps, textures recompressed",
+  "project_path": "game/assets/characters/biker*.res, game/assets/characters/tex/biker_*.webp",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Rocketbox animations: m_idle_breathe_02, m_idle_neutral_01, m_idle_neutral_02, m_idle_neutral_06, m_run_neutral_01, m_sit_chair_breathe_01, m_sit_chair_idle_neutral_01, m_walk_neutral_01",
+  "source_url": "https://github.com/microsoft/Microsoft-Rocketbox/tree/master/Assets/Animations",
+  "modifications": "Transferred to our skeleton, cut into loops, feet cleaned",
+  "project_path": "game/assets/characters/clips.res",
+  "creator": "Microsoft (Rocketbox Studios)",
+  "license": "MIT",
+  "license_file": "docs/licenses/Microsoft-Rocketbox_MIT.txt",
+  "attribution": "Microsoft Rocketbox Avatar Library, Copyright (c) 2020 Microsoft, MIT License"
+ },
+ {
+  "name": "Mesh2Motion human animations: kneel, rifle-idle",
+  "creator": "Mesh2Motion contributors, Quaternius",
+  "source_url": "https://github.com/Mesh2Motion/mesh2motion-assets",
+  "license": "CC0-1.0",
+  "license_file": "docs/licenses/Mesh2Motion_CC0-1.0.txt",
+  "attribution": "None required. Courtesy credit: Mesh2Motion, Quaternius",
+  "modifications": "Retargeted to our skeleton; single poses combined with recorded sway",
+  "project_path": "game/assets/characters/clips.res"
+ },
+ {
+  "name": "100STYLE Dataset: BentKnees, Crouched, Neutral",
+  "creator": "Ian Mason, Sebastian Starke, Taku Komura",
+  "source_url": "https://zenodo.org/records/8127870",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_file": "docs/licenses/CC-BY-4.0.txt",
+  "attribution": "\"100STYLE Dataset\" by Ian Mason, Sebastian Starke and Taku Komura (https://zenodo.org/records/8127870), licensed under CC BY 4.0. Changes: gait cycles were cut out, averaged, retargeted and stretched.",
+  "modifications": "Gait cycles cut out, averaged, retargeted to our skeleton, stride lengthened, feet cleaned",
+  "project_path": "game/assets/characters/clips.res"
+ },
+ {
+  "name": "Opponent gear (plate carriers, chest rigs, belts, headsets) and detail textures",
+  "creator": "DEAD ANGLE",
+  "source_url": "source/characters/build_gear.py, source/characters/details.py",
+  "license": "Original work",
+  "attribution": "",
+  "modifications": "",
+  "project_path": "game/assets/characters/gear_*.res, game/assets/characters/tex/kit_gear_*.webp, game/assets/characters/tex/detail_*.webp"
+ }
+]

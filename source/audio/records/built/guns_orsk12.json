@@ -1,0 +1,185 @@
+{
+"weapons/orsk12/own": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -11.6,
+"lufs": -17.6,
+"dur": 0.496,
+"ch": 2,
+"peak": -0.6,
+"centroid": 548,
+"bands": [
+-3.3,
+-4.4,
+-8.4,
+-21.6
+],
+"src": [
+"H_21P",
+"O_18",
+"O_21P"
+],
+"frames": 0
+},
+"weapons/orsk12/near": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -10.8,
+"lufs": -16.8,
+"dur": 0.496,
+"ch": 1,
+"peak": -0.6,
+"centroid": 546,
+"bands": [
+-3.3,
+-4.4,
+-8.2,
+-22.3
+],
+"src": [
+"H_21P",
+"O_18",
+"O_21P"
+],
+"frames": 0
+},
+"weapons/orsk12/tail_small": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -10.4,
+"lufs": -19.1,
+"dur": 1.046,
+"ch": 2,
+"peak": -1.0,
+"centroid": 743,
+"bands": [
+-5.6,
+-3.8,
+-5.6,
+-23.0
+],
+"src": [
+"H_21P",
+"O_18",
+"O_21P"
+],
+"frames": 0
+},
+"weapons/orsk12/tail_medium": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -7.9,
+"lufs": -17.2,
+"dur": 1.446,
+"ch": 2,
+"peak": -1.0,
+"centroid": 624,
+"bands": [
+-4.1,
+-4.2,
+-6.6,
+-24.1
+],
+"src": [
+"H_21P",
+"O_18",
+"O_21P"
+],
+"frames": 0
+},
+"weapons/orsk12/tail_large": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -7.6,
+"lufs": -16.0,
+"dur": 2.596,
+"ch": 2,
+"peak": -1.0,
+"centroid": 591,
+"bands": [
+-4.6,
+-3.7,
+-7.1,
+-25.7
+],
+"src": [
+"H_21P",
+"O_18",
+"O_21P"
+],
+"frames": 0
+},
+"weapons/orsk12/tail_corridor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.7,
+"lufs": -18.1,
+"dur": 1.896,
+"ch": 2,
+"peak": -1.0,
+"centroid": 476,
+"bands": [
+-2.9,
+-5.0,
+-8.0,
+-25.3
+],
+"src": [
+"H_21P",
+"O_18",
+"O_21P"
+],
+"frames": 0
+},
+"weapons/orsk12/tail_outdoor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -9.4,
+"lufs": -15.5,
+"dur": 3.096,
+"ch": 2,
+"peak": -1.0,
+"centroid": 624,
+"bands": [
+-8.3,
+-1.7,
+-7.8,
+-37.6
+],
+"src": [
+"H_21P",
+"O_18",
+"O_21P"
+],
+"frames": 0
+},
+"weapons/orsk12/far": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -11.7,
+"lufs": -20.8,
+"dur": 1.903,
+"ch": 1,
+"peak": -1.0,
+"centroid": 514,
+"bands": [
+-4.1,
+-3.0,
+-10.0,
+-36.7
+],
+"src": [
+"H_16P",
+"O_17P"
+],
+"frames": 0
+}
+}

@@ -1,0 +1,214 @@
+{
+"weapons/lode9/own": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -14.7,
+"lufs": -20.8,
+"dur": 0.459,
+"ch": 2,
+"peak": -0.6,
+"centroid": 1193,
+"bands": [
+-5.4,
+-4.5,
+-5.1,
+-14.6
+],
+"src": [
+"X_11",
+"X_15",
+"X_17",
+"X_30",
+"X_39P",
+"X_41",
+"X_9"
+],
+"frames": 0
+},
+"weapons/lode9/near": {
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -13.6,
+"lufs": -19.6,
+"dur": 0.459,
+"ch": 1,
+"peak": -0.6,
+"centroid": 1126,
+"bands": [
+-5.4,
+-4.5,
+-5.1,
+-15.6
+],
+"src": [
+"X_11",
+"X_15",
+"X_17",
+"X_30",
+"X_39P",
+"X_41",
+"X_9"
+],
+"frames": 0
+},
+"weapons/lode9/tail_small": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -10.5,
+"lufs": -19.2,
+"dur": 1.01,
+"ch": 2,
+"peak": -1.0,
+"centroid": 1124,
+"bands": [
+-7.7,
+-3.9,
+-4.0,
+-20.3
+],
+"src": [
+"X_11",
+"X_15",
+"X_17",
+"X_30",
+"X_39P",
+"X_41",
+"X_9"
+],
+"frames": 0
+},
+"weapons/lode9/tail_medium": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -7.3,
+"lufs": -16.7,
+"dur": 1.41,
+"ch": 2,
+"peak": -1.0,
+"centroid": 1095,
+"bands": [
+-9.3,
+-3.2,
+-4.2,
+-21.8
+],
+"src": [
+"X_11",
+"X_15",
+"X_17",
+"X_30",
+"X_39P",
+"X_41",
+"X_9"
+],
+"frames": 0
+},
+"weapons/lode9/tail_large": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -7.3,
+"lufs": -15.2,
+"dur": 2.56,
+"ch": 2,
+"peak": -1.0,
+"centroid": 1010,
+"bands": [
+-7.1,
+-3.8,
+-4.6,
+-22.8
+],
+"src": [
+"X_11",
+"X_15",
+"X_17",
+"X_30",
+"X_39P",
+"X_41",
+"X_9"
+],
+"frames": 0
+},
+"weapons/lode9/tail_corridor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -10.1,
+"lufs": -19.4,
+"dur": 1.86,
+"ch": 2,
+"peak": -1.0,
+"centroid": 938,
+"bands": [
+-5.7,
+-4.2,
+-4.9,
+-21.6
+],
+"src": [
+"X_11",
+"X_15",
+"X_17",
+"X_30",
+"X_39P",
+"X_41",
+"X_9"
+],
+"frames": 0
+},
+"weapons/lode9/tail_outdoor": {
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -10.6,
+"lufs": -17.0,
+"dur": 3.059,
+"ch": 2,
+"peak": -1.0,
+"centroid": 821,
+"bands": [
+-9.4,
+-2.3,
+-5.7,
+-35.4
+],
+"src": [
+"X_11",
+"X_15",
+"X_17",
+"X_30",
+"X_39P",
+"X_41",
+"X_9"
+],
+"frames": 0
+},
+"weapons/lode9/far": {
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -10.9,
+"lufs": -19.7,
+"dur": 1.903,
+"ch": 1,
+"peak": -1.0,
+"centroid": 577,
+"bands": [
+-5.5,
+-2.5,
+-8.6,
+-41.2
+],
+"src": [
+"G_20P",
+"X_30",
+"X_31P"
+],
+"frames": 0
+}
+}

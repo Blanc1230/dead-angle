@@ -1,0 +1,209 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://materials/sky/skyline.gd" id="1_qhvyn"]
+[ext_resource type="Shader" path="res://shaders/surf_facade.gdshader" id="2_xs7y3"]
+[ext_resource type="Texture2D" path="res://assets/hdri/belfast_sunset_puresky.hdr" id="3_qhgme"]
+[ext_resource type="MultiMesh" path="res://materials/sky/towers_0.res" id="4_x0u5d"]
+[ext_resource type="MultiMesh" path="res://materials/sky/towers_1.res" id="5_mvn6n"]
+[ext_resource type="MultiMesh" path="res://materials/sky/towers_2.res" id="6_f5yb6"]
+[ext_resource type="MultiMesh" path="res://materials/sky/towers_3.res" id="7_hq01s"]
+[ext_resource type="Shader" path="res://shaders/surf_city_ground.gdshader" id="8_judnu"]
+[ext_resource type="Shader" path="res://shaders/surf_beacon.gdshader" id="9_0qahx"]
+[ext_resource type="MultiMesh" path="res://materials/sky/beacons.res" id="10_k27jm"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6wooe"]
+render_priority = 0
+shader = ExtResource("2_xs7y3")
+shader_parameter/pano = ExtResource("3_qhgme")
+shader_parameter/pano_turn = 0.0
+shader_parameter/pano_energy = 0.4
+shader_parameter/pano_tint = Color(1, 1, 1, 1)
+shader_parameter/bay = Vector2(1.5, 3.9)
+shader_parameter/pane = Vector2(0.95, 0.8)
+shader_parameter/wall_a = Color(0.36, 0.37, 0.38, 1)
+shader_parameter/wall_b = Color(0.16, 0.17, 0.19, 1)
+shader_parameter/glass_f0 = 0.24
+shader_parameter/lit = 0.4
+shader_parameter/lit_energy = 0.85
+shader_parameter/lit_warm = Color(1, 0.72, 0.42, 1)
+shader_parameter/lit_cool = Color(0.8, 0.9, 1, 1)
+shader_parameter/cool_share = 0.38
+shader_parameter/block = 7.0
+shader_parameter/room_depth = 6.0
+shader_parameter/seed = 0.0
+shader_parameter/sky_light = Vector3(0.2, 0.21, 0.29)
+shader_parameter/sun_color = Vector3(2.1, 0.92, 0.34)
+shader_parameter/sun_dir = Vector3(-0.6917106, 0.07478995, 0.71829164)
+shader_parameter/sun_shade = Vector2(40, 110)
+shader_parameter/street_glow = Vector3(0.085, 0.048, 0.022)
+shader_parameter/street_height = 45.0
+shader_parameter/haze_color = Vector3(0.155, 0.148, 0.195)
+shader_parameter/haze_sun = Vector3(1.9, 0.98, 0.46)
+shader_parameter/sun_focus = 9.0
+shader_parameter/haze_density = 0.0002
+shader_parameter/haze_ground = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_l6xkr"]
+render_priority = 0
+shader = ExtResource("2_xs7y3")
+shader_parameter/pano = ExtResource("3_qhgme")
+shader_parameter/pano_turn = 0.0
+shader_parameter/pano_energy = 0.4
+shader_parameter/pano_tint = Color(1, 1, 1, 1)
+shader_parameter/bay = Vector2(1.8, 3.6)
+shader_parameter/pane = Vector2(0.72, 0.58)
+shader_parameter/wall_a = Color(0.62, 0.59, 0.54, 1)
+shader_parameter/wall_b = Color(0.4, 0.33, 0.29, 1)
+shader_parameter/glass_f0 = 0.1
+shader_parameter/lit = 0.4
+shader_parameter/lit_energy = 0.85
+shader_parameter/lit_warm = Color(1, 0.72, 0.42, 1)
+shader_parameter/lit_cool = Color(0.8, 0.9, 1, 1)
+shader_parameter/cool_share = 0.38
+shader_parameter/block = 4.0
+shader_parameter/room_depth = 6.0
+shader_parameter/seed = 0.0
+shader_parameter/sky_light = Vector3(0.2, 0.21, 0.29)
+shader_parameter/sun_color = Vector3(2.1, 0.92, 0.34)
+shader_parameter/sun_dir = Vector3(-0.6917106, 0.07478995, 0.71829164)
+shader_parameter/sun_shade = Vector2(40, 110)
+shader_parameter/street_glow = Vector3(0.085, 0.048, 0.022)
+shader_parameter/street_height = 45.0
+shader_parameter/haze_color = Vector3(0.155, 0.148, 0.195)
+shader_parameter/haze_sun = Vector3(1.9, 0.98, 0.46)
+shader_parameter/sun_focus = 9.0
+shader_parameter/haze_density = 0.0002
+shader_parameter/haze_ground = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_flpwf"]
+render_priority = 0
+shader = ExtResource("2_xs7y3")
+shader_parameter/pano = ExtResource("3_qhgme")
+shader_parameter/pano_turn = 0.0
+shader_parameter/pano_energy = 0.4
+shader_parameter/pano_tint = Color(1, 1, 1, 1)
+shader_parameter/bay = Vector2(3.2, 3)
+shader_parameter/pane = Vector2(0.66, 0.55)
+shader_parameter/wall_a = Color(0.66, 0.64, 0.6, 1)
+shader_parameter/wall_b = Color(0.45, 0.42, 0.4, 1)
+shader_parameter/glass_f0 = 0.07
+shader_parameter/lit = 0.4
+shader_parameter/lit_energy = 0.85
+shader_parameter/lit_warm = Color(1, 0.72, 0.42, 1)
+shader_parameter/lit_cool = Color(0.8, 0.9, 1, 1)
+shader_parameter/cool_share = 0.12
+shader_parameter/block = 2.0
+shader_parameter/room_depth = 4.0
+shader_parameter/seed = 0.0
+shader_parameter/sky_light = Vector3(0.2, 0.21, 0.29)
+shader_parameter/sun_color = Vector3(2.1, 0.92, 0.34)
+shader_parameter/sun_dir = Vector3(-0.6917106, 0.07478995, 0.71829164)
+shader_parameter/sun_shade = Vector2(40, 110)
+shader_parameter/street_glow = Vector3(0.085, 0.048, 0.022)
+shader_parameter/street_height = 45.0
+shader_parameter/haze_color = Vector3(0.155, 0.148, 0.195)
+shader_parameter/haze_sun = Vector3(1.9, 0.98, 0.46)
+shader_parameter/sun_focus = 9.0
+shader_parameter/haze_density = 0.0002
+shader_parameter/haze_ground = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jq3i1"]
+render_priority = 0
+shader = ExtResource("2_xs7y3")
+shader_parameter/pano = ExtResource("3_qhgme")
+shader_parameter/pano_turn = 0.0
+shader_parameter/pano_energy = 0.4
+shader_parameter/pano_tint = Color(1, 1, 1, 1)
+shader_parameter/bay = Vector2(1.8, 3.6)
+shader_parameter/pane = Vector2(0.72, 0.58)
+shader_parameter/wall_a = Color(0.62, 0.59, 0.54, 1)
+shader_parameter/wall_b = Color(0.4, 0.33, 0.29, 1)
+shader_parameter/glass_f0 = 0.1
+shader_parameter/lit = 0.4
+shader_parameter/lit_energy = 0.85
+shader_parameter/lit_warm = Color(1, 0.72, 0.42, 1)
+shader_parameter/lit_cool = Color(0.8, 0.9, 1, 1)
+shader_parameter/cool_share = 0.38
+shader_parameter/block = 4.0
+shader_parameter/room_depth = 6.0
+shader_parameter/seed = 0.0
+shader_parameter/sky_light = Vector3(0.2, 0.21, 0.29)
+shader_parameter/sun_color = Vector3(2.1, 0.92, 0.34)
+shader_parameter/sun_dir = Vector3(-0.6917106, 0.07478995, 0.71829164)
+shader_parameter/sun_shade = Vector2(40, 110)
+shader_parameter/street_glow = Vector3(0.085, 0.048, 0.022)
+shader_parameter/street_height = 45.0
+shader_parameter/haze_color = Vector3(0.155, 0.148, 0.195)
+shader_parameter/haze_sun = Vector3(1.9, 0.98, 0.46)
+shader_parameter/sun_focus = 9.0
+shader_parameter/haze_density = 0.0002
+shader_parameter/haze_ground = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yvmvg"]
+render_priority = 0
+shader = ExtResource("8_judnu")
+shader_parameter/block_size = 92.0
+shader_parameter/street = 17.0
+shader_parameter/roof = Color(0.2, 0.2, 0.2, 1)
+shader_parameter/road = Color(0.12, 0.12, 0.12, 1)
+shader_parameter/light_level = Vector3(0.1, 0.095, 0.11)
+shader_parameter/lamp = Color(1, 0.7, 0.38, 1)
+shader_parameter/lamp_energy = 0.55
+shader_parameter/traffic = 1.0
+shader_parameter/sun_dir = Vector3(-0.6917106, 0.07478995, 0.71829164)
+shader_parameter/haze_color = Vector3(0.155, 0.148, 0.195)
+shader_parameter/haze_sun = Vector3(1.9, 0.98, 0.46)
+shader_parameter/sun_focus = 9.0
+shader_parameter/haze_density = 0.0002
+shader_parameter/haze_ground = 1.0
+shader_parameter/free_radius = 0.0
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_o86r2"]
+size = Vector2(9000, 9000)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_q7mo0"]
+render_priority = 0
+shader = ExtResource("9_0qahx")
+shader_parameter/energy = 2.0
+shader_parameter/haze_density = 0.0002
+
+[node name="SkylineDusk" type="Node3D" unique_id=889247877]
+script = ExtResource("1_qhvyn")
+metadata/sun_direction = Vector3(-0.6917106, 0.07478995, 0.71829164)
+metadata/camera_far = 5000.0
+
+[node name="Towers0" type="MultiMeshInstance3D" parent="." unique_id=1029262383]
+material_override = SubResource("ShaderMaterial_6wooe")
+cast_shadow = 0
+gi_mode = 0
+multimesh = ExtResource("4_x0u5d")
+
+[node name="Towers1" type="MultiMeshInstance3D" parent="." unique_id=28256342]
+material_override = SubResource("ShaderMaterial_l6xkr")
+cast_shadow = 0
+gi_mode = 0
+multimesh = ExtResource("5_mvn6n")
+
+[node name="Towers2" type="MultiMeshInstance3D" parent="." unique_id=636514249]
+material_override = SubResource("ShaderMaterial_flpwf")
+cast_shadow = 0
+gi_mode = 0
+multimesh = ExtResource("6_f5yb6")
+
+[node name="Roofs" type="MultiMeshInstance3D" parent="." unique_id=974059113]
+material_override = SubResource("ShaderMaterial_jq3i1")
+cast_shadow = 0
+gi_mode = 0
+multimesh = ExtResource("7_hq01s")
+
+[node name="Ground" type="MeshInstance3D" parent="." unique_id=768028983]
+material_override = SubResource("ShaderMaterial_yvmvg")
+cast_shadow = 0
+gi_mode = 0
+mesh = SubResource("PlaneMesh_o86r2")
+
+[node name="Beacons" type="MultiMeshInstance3D" parent="." unique_id=707899730]
+material_override = SubResource("ShaderMaterial_q7mo0")
+cast_shadow = 0
+gi_mode = 0
+multimesh = ExtResource("10_k27jm")

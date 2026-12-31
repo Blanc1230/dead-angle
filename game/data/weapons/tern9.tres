@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"tern9"
+display_name = "TERN 9"
+class_key = &"WCLASS_SMG"
+desc_key = &"WDESC_TERN9"
+slot = 1
+damage = 27
+damage_falloff_start = 14
+damage_falloff_end = 36
+min_damage_factor = 0.5
+penetration = 0.2
+rounds_per_minute = 840
+modes = Array[int]([0, 2, 1])
+magazine = 30
+spare_magazines = 4
+suppressed = true
+loudness_m = 24
+mass_kg = 2.7
+length_m = 0.62
+ads_time = 0.19
+ads_fov_factor = 0.86
+draw_time = 0.46
+holster_time = 0.3
+reload_time = 1.95
+reload_empty_time = 2.55
+move_speed_factor = 0.99
+hip_spread_deg = 1.0
+kick_back = 0.015
+kick_up_deg = 0.82
+kick_side_deg = 0.36
+kick_roll_deg = 0.9
+camera_climb_deg = 0.24
+camera_side_deg = 0.09
+recovery = 0.6
+spring_stiffness = 430
+spring_damping = 22
+hip_position = Vector3(0.12, -0.155, -0.3)
+sight_eye_distance = 0.17

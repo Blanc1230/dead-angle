@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Speed of the finished game on this Mac: every map, full screen on the panel, nothing else running.
+    tools/speed [--app] [--presets=low,medium,high,ultra] [--maps=residence,ward17,level38] [--name=speed_panel]
+--app measures build/DEAD ANGLE.app, otherwise the project. Has the machine for itself like tools/gd perf, and refuses numbers that were taken while another program used the graphics
+chip or while the window was covered. Writes docs/qa/results/<name>.json and .md."""
+import fcntl, json, os, plistlib, re, subprocess, sys, tempfile, time
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); opt = dict((a[2:].split("=", 1) + ["1"])[:2] for a in sys.argv[1:] if a.startswith("--"))
+name = opt.get("name", "speed_panel"); out = os.path.join(R, "docs/qa/results", name + ".json"); rows = json.load(open(out)) if os.path.exists(out) and "add" in opt else []
+def busy():
+    t = subprocess.run(["ioreg", "-r", "-d", "1", "-c", "IOAccelerator"], stdout=subprocess.PIPE, text=True).stdout; m = re.search(r'"Device Utilization %"=(\d+)', t); return int(m.group(1)) if m else 0
+def power(): t = subprocess.run(["pmset", "-g", "batt"], stdout=subprocess.PIPE, text=True).stdout; return "mains" if "AC Power" in t else "battery"
+def play(m, preset):
+    game = ["--qa=perf", f"--map={m}", f"--preset={preset}", "--walk=20", "--fight=16"]
+    if "app" not in opt:
+        t = subprocess.run([os.path.join(R, "tools/gd"), "perf", "-t", "160", "--", "--fullscreen", "--", *game], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace").stdout
+        full = re.search(r"full log: (\S+)", t); return open(full.group(1), errors="replace").read() if full and os.path.exists(full.group(1)) else t
+    held = [open(os.path.join(R, "tools/.locks", n), "a+") for n in ("gate", "project")]; [fcntl.flock(f, fcntl.LOCK_EX) for f in held]      # alone, like tools/gd perf
+    box = os.path.join(R, "build/DEAD ANGLE.app/Contents"); env = plistlib.load(open(box + "/Info.plist", "rb")).get("LSEnvironment", {})
+    log = tempfile.NamedTemporaryFile("w+", suffix=".log", prefix="speed_", delete=False, errors="replace"); q = subprocess.Popen([box + "/MacOS/DEAD ANGLE", "--fullscreen", "--", *game], stdout=log, stderr=subprocess.STDOUT, env={**os.environ, **env}, start_new_session=True)
+    try: q.wait(160)
+    except subprocess.TimeoutExpired: os.killpg(q.pid, 15); q.wait(10)
+    [f.close() for f in held]; return open(log.name, errors="replace").read()
+
+for preset in opt.get("presets", "medium,high").split(","):
+    for m in opt.get("maps", "residence,ward17,level38").split(","):
+        for attempt in range(3):
+            text = play(m, preset)
+            time.sleep(4.0); seen = []
+            for _ in range(5): seen.append(busy()); time.sleep(0.6)      # the chip reports our own run for a few seconds more
+            other = min(seen)
+            got = [json.loads(l[10:]) for l in text.splitlines() if l.startswith("QA_RESULT ")]; bad = [g.get("reason") or "failed" for g in got if g["status"] != "pass"] + ([] if len(got) == 2 else [f"{len(got)} results"])
+            print(time.strftime("%H:%M:%S"), preset, m, "other programs %d %%" % other, "; ".join(f"{g.get('scene', '?')} {g.get('avg_fps', 0):.0f} / {g.get('low1_fps', 0):.0f} gpu {g.get('gpu_ms', 0):.1f}" for g in got), bad, flush=True)
+            if not bad and other < 35: rows += [dict(g, preset=preset, power=power(), at=time.strftime("%Y-%m-%d %H:%M")) for g in got]; break
+        json.dump(rows, open(out, "w"), indent=1)
+t = ["# " + name, "", "Average fps / slowest 1 % of the frames, full screen, frame limit and vertical sync off, nothing else on the graphics chip.", "", "| Map | preset | picture | walk | fight against 12 | GPU walk / fight | main thread | power |", "|---|---|---|---|---|---|---|---|"]
+for i in range(0, len(rows) - 1, 2):
+    a, b = rows[i], rows[i + 1]; t.append(f"| {a['map']} | {a['preset']} | {a.get('window')} x{a.get('render_scale')} | {a['avg_fps']:.0f} / {a['low1_fps']:.0f} | {b['avg_fps']:.0f} / {b['low1_fps']:.0f} | {a['gpu_ms']:.1f} / {b['gpu_ms']:.1f} ms | {a['cpu_ms']:.1f} / {b['cpu_ms']:.1f} ms | {a['power']} |")
+open(out[:-4] + "md", "w").write("\n".join(t) + "\n"); print("\n".join(t))

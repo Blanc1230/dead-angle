@@ -1,0 +1,14 @@
+MakeHuman base mesh hm08 and its bone weights (used for the first-person gloves)
+
+From the header of base.obj:
+  "This asset was explicitly released as CC0 in september 2020."
+  Copyright holders at the point of the release to CC0:
+  (C) 2020 Data Collection AB, https://www.datacollection.se
+  (C) 2020 Joel Palmius
+  (C) 2020 Jonas Hauquier
+  Homepage: http://www.makehumancommunity.org
+From the header of weights.json (MPFB 2.0.18): license "CC0"
+
+Licence: CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+The full text of CC0 1.0 is in docs/licenses/CC0-1.0_audio.txt.

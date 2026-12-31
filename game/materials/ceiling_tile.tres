@@ -1,0 +1,33 @@
+[gd_resource type="ShaderMaterial" load_steps=7 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_grid.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mineral_fibre_c.webp" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mineral_fibre_n.webp" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="4"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="5"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="6"]
+
+[resource]
+resource_name = "ceiling_tile"
+shader = ExtResource("1")
+shader_parameter/tex_c = ExtResource("2")
+shader_parameter/tex_n = ExtResource("3")
+shader_parameter/mask_macro = ExtResource("4")
+shader_parameter/mask_wear = ExtResource("5")
+shader_parameter/mask_detail = ExtResource("6")
+shader_parameter/tile = Vector2(0.6, 0.6)
+shader_parameter/cell = Vector2(0.6, 0.6)
+shader_parameter/joint = 0.024
+shader_parameter/joint_color = Color(0.8118, 0.8039, 0.7725, 1)
+shader_parameter/joint_rough = 0.45
+shader_parameter/joint_depth = -0.5
+shader_parameter/bevel = 0.006
+shader_parameter/cell_shuffle = false
+shader_parameter/cell_turn = 2
+shader_parameter/cell_tone = 0.03
+shader_parameter/cell_tilt = 0.006
+shader_parameter/macro_tone = 0.04
+shader_parameter/detail_normal = 0.05
+shader_parameter/grime = 0.0
+shader_parameter/dust = 0.0
+metadata/surface = &"plaster"

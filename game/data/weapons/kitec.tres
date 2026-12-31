@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"kitec"
+display_name = "KITE C"
+class_key = &"WCLASS_COMPACT"
+desc_key = &"WDESC_KITEC"
+slot = 1
+damage = 37
+damage_falloff_start = 22
+damage_falloff_end = 58
+min_damage_factor = 0.65
+penetration = 0.42
+rounds_per_minute = 760
+modes = Array[int]([0, 1])
+magazine = 25
+spare_magazines = 5
+loudness_m = 68
+mass_kg = 3.2
+length_m = 0.66
+ads_time = 0.22
+ads_fov_factor = 0.82
+draw_time = 0.52
+holster_time = 0.34
+reload_time = 2.55
+reload_empty_time = 3.15
+move_speed_factor = 0.97
+hip_spread_deg = 1.15
+kick_back = 0.024
+kick_up_deg = 1.85
+kick_side_deg = 0.95
+kick_roll_deg = 1.8
+camera_climb_deg = 0.4
+camera_side_deg = 0.25
+recovery = 0.52
+spring_stiffness = 420
+spring_damping = 16.5
+hip_position = Vector3(0.125, -0.16, -0.27)
+sight_eye_distance = 0.17

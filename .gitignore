@@ -1,0 +1,14 @@
+.DS_Store
+/tools/godot-*/
+/tools/venv/
+/tools/gh/
+/tools/.locks/
+/downloads/
+/build/
+/docs/api/
+game/.godot/
+*.tmp
+*.blend1
+__pycache__/
+/docs/qa/tmp/
+/docs/media/*.mp4

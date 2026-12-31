@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_perforated.gdshader" id="1"]
+
+[resource]
+resource_name = "metal_perforated"
+shader = ExtResource("1")
+
+metadata/surface = &"metal"

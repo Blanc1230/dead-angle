@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="DifficultyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/difficulty_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"veteran"
+name_key = &"DIFF_VETERAN"
+desc_key = &"DIFFDESC_VETERAN"
+population = 1.0
+awareness = 1.0
+sight_range = 34
+hearing = 1.15
+reaction_mean = 0.62
+reaction_jitter = 0.18
+decision_quality = 0.8
+aim_error_deg = 4.6
+aim_settle_time = 1.2
+memory_seconds = 34
+communication = 0.8
+investigation = 0.85
+damage_to_player = 0.63
+ammo_factor = 0.85
+utilities = 2
+recovery = 0.1
+show_enemy_direction = false
+allow_crosshair = false
+force_hud = &"minimal"
+score_factor = 1.65

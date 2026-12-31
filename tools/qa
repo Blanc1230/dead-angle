@@ -1,0 +1,261 @@
+#!/usr/bin/env python3
+"""DEAD ANGLE test driver. Runs QA suites through tools/gd (which limits parallel runs), collects every
+QA_RESULT line and writes docs/qa/results/<name>.json and .md. A crash, a time limit, a missing result
+or an error in the log always counts as a failure. Exit code 0 only when everything passed.
+
+  tools/qa smoke   --map=training --mode=recovery --difficulty=regular --seeds=1,2,3
+  tools/qa matrix  [--shards=15] [--maps=..] [--modes=..] [--difficulties=..] [--attempts=3]
+  tools/qa soak    [--cycles=12] [--maps=residence,ward17,level38]
+  tools/qa flow | persist | nav [--maps=..] | shot --map=.. --mark=all | perf --map=.. [--enemies=12]
+  tools/qa record  --map=residence [--mode=clearance] [--seconds=90] [--seed=7]   video of a bot run: docs/media/*.mp4
+  tools/qa launch  --map=residence [--app] [--cold | --warm] [--alone]   first and second start with empty caches (--cold: only the first, --warm: a start with the caches of this Mac); --app uses build/DEAD ANGLE.app
+  tools/qa pictures [--app] --map=residence --seed=3 --out=/folder [--sheets]   pictures of menus and of a real mission, with its real result
+  tools/qa prime   fills the shader caches of this Mac for the exported application, so its first start is quick
+  tools/qa quick   compile check, nav, smoke in all modes, flow, persist   (on the training map)
+  tools/qa full [--only=ai,weapons,..]   every automatic test that needs no window, side by side; the matrix, soak and speed are separate
+Driver options: --name=<file name>  --t=<seconds per process>  --window (smoke, soak and flow in a window)
+Everything else is handed to the game. Headless runs use --fixed-fps 60: exact simulation, as fast as the CPU allows."""
+import fcntl, json, os, plistlib, re, shutil, signal, subprocess, sys, tempfile, time
+from concurrent.futures import ThreadPoolExecutor
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); GD = os.path.join(ROOT, "tools/gd"); OUT = os.path.join(ROOT, "docs/qa/results")
+MAPS = "residence,ward17,level38"; APP = os.path.join(ROOT, "build/DEAD ANGLE.app/Contents/MacOS/DEAD ANGLE"); APP_ID = "local.deadangle.game"
+# printed while the process closes, or because a display was unplugged while the run queued; shown as notes because they say nothing about the played mission
+AT_EXIT = re.compile(r"(still in use at exit|leaked at exit|were leaked|Leaked instance|RID allocations|Index p_screen)")
+ERROR = re.compile(r"^(SCRIPT ERROR|ERROR|USER ERROR|USER SCRIPT ERROR|SHADER ERROR)\b")
+
+def run(label, kind, game, limit, env=None, engine=(), before=None):
+    if kind == "app": return run_app(label, game, limit, env, engine, before)
+    cmd = [GD, kind, "-t", str(limit), "--", *engine, "--", *game]; t = time.time()
+    p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace", env={**os.environ, **(env or {})}); text = p.stdout
+    full = re.search(r"full log: (\S+)", text); log = full.group(1) if full else None
+    if log and os.path.exists(log): text = open(log, errors="replace").read() + text[-200:]
+    code = int((re.findall(r"\[gd\] exit (-?\d+)", text) or [p.returncode])[-1])
+    return digest(label, text, code, limit, log, t)
+
+def gpu_load(seconds=2.0):
+    """Percent, average. Other programs on this Mac (a render, a video) spoil every speed that is measured."""
+    seen = []; end = time.time() + seconds
+    while time.time() < end:
+        seen += [int(v) for v in re.findall(r'"Device Utilization %"=(\d+)', subprocess.run(["ioreg", "-r", "-d", "1", "-c", "IOAccelerator"], stdout=subprocess.PIPE, text=True).stdout)[:1]]; time.sleep(0.2)
+    return round(sum(seen) / max(len(seen), 1))
+def lock(name, mode): f = open(os.path.join(ROOT, "tools/.locks", name), "a+"); fcntl.flock(f, mode); return f
+def run_app(label, game, limit, env, engine, before=None):
+    """The exported application with the environment that Finder gives it (LSEnvironment). It takes a window slot like
+    tools/gd run, or with --alone the whole machine like tools/gd perf. Warnings go to a second file because a release
+    build buffers its output."""
+    alone = "--alone" in sys.argv; slots = [open(os.path.join(ROOT, "tools/.locks", f"win{i}"), "a+") for i in range(2)]; taken = alone
+    while not taken:
+        for f in slots:
+            try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB); taken = True; break
+            except BlockingIOError: pass
+        else: time.sleep(0.4)
+    mode = fcntl.LOCK_EX if alone else fcntl.LOCK_SH; gate = lock("gate", mode); hold = lock("project", mode); gate.close()
+    if alone: print(f"[qa] {label}: GPU {gpu_load()} % busy with other programs before the start, load {os.getloadavg()[0]:.1f}, {'on battery' if 'Battery Power' in subprocess.run(['pmset', '-g', 'batt'], stdout=subprocess.PIPE, text=True).stdout else 'mains power'}", flush=True)
+    if before: before()                                  # only now, or another run of the application fills the cache again while this one queues
+    t = time.time(); plist = plistlib.load(open(os.path.join(os.path.dirname(os.path.dirname(APP)), "Info.plist"), "rb")).get("LSEnvironment", {})
+    log = tempfile.NamedTemporaryFile("w+", suffix=".log", prefix="app_", delete=False, errors="replace"); err = open(log.name + ".err", "w+", errors="replace")
+    p = subprocess.Popen([APP, *engine, "--", *game], stdout=log, stderr=err, env={**os.environ, **plist, **(env or {})}, start_new_session=True)
+    try: code = p.wait(limit)
+    except (subprocess.TimeoutExpired, KeyboardInterrupt) as e:
+        os.killpg(p.pid, signal.SIGTERM); time.sleep(1); code = 124
+        if p.poll() is None: os.killpg(p.pid, signal.SIGKILL)
+        if isinstance(e, KeyboardInterrupt): raise
+    hold.close(); [f.close() for f in slots]; text = open(log.name, errors="replace").read() + "\n" + open(err.name, errors="replace").read()
+    open(log.name, "w").write(text); os.remove(err.name); return digest(label, text, code, limit, log.name, t)
+
+def digest(label, text, code, limit, log, t):
+    cases, errors, notes = [], [], []; lines = re.sub(r"\x1b\[[0-9;]*m", "", text).splitlines()
+    for i, l in enumerate(lines):
+        if l.startswith("QA_RESULT "):
+            try: cases.append(json.loads(l[10:]))
+            except ValueError: errors.append("unreadable QA_RESULT line")
+        elif ERROR.match(l):
+            at = lines[i + 1] if i + 1 < len(lines) else ""       # the stand-in renderer of headless runs is not the game
+            (notes if AT_EXIT.search(l) or "rendering/dummy/" in at else errors).append(l.strip()[:300])
+    wanted = [w for c in cases for w in c.get("expected", [])]           # faults a test provoked on purpose
+    errors = [e for e in errors if not any(w in e for w in wanted)]
+    done = re.search(r"^QA_DONE cases=(\d+)", text, re.M); fault = ""
+    if code == 124: fault = f"time limit of {limit} s"
+    elif not done: fault = f"the process ended early (exit {code})"
+    elif int(done.group(1)) != len(cases): fault = f"{done.group(1)} cases ran but {len(cases)} were reported"
+    if fault or not cases: cases.append({"suite": label, "status": "fail", "reason": fault or "no result", "log": log, "tail": text.splitlines()[-25:]})
+    for c in cases:                                      # an error must not slip through because a case did not see it
+        if errors and all(x.get("status") == "pass" for x in cases): c["status"] = "fail"; c["reason"] = "errors in the log: " + errors[0]
+    for c in cases: c.setdefault("run", label)
+    print(f"[qa] {label}: {sum(c['status'] == 'pass' for c in cases)}/{len(cases)} passed in {time.time() - t:.0f} s" + (f"  ({fault})" if fault else ""), flush=True)
+    return {"label": label, "exit": code, "seconds": round(time.time() - t, 1), "errors": errors[:40], "exit_notes": sorted(set(notes))[:10], "cases": cases}
+
+def title(c):
+    parts = [str(c[k]) for k in ("map", "mode", "difficulty", "seed", "mark", "scene", "screen", "lang", "case") if c.get(k) not in (None, "")]
+    return " / ".join(parts) or c.get("run", c.get("suite", "?"))
+def facts(c):
+    r = c.get("result") or {}; out = []
+    if r: out += [f"{r['reason']}", f"{r['time']:.0f} s", f"{r['kills']}/{r['enemies_total']} down", f"{r['hits']}/{r['shots']} hits", f"-{r['damage_taken']:.0f} health", f"{r.get('noise', 0)} loud", f"grade {r['grade']} {r['score']}"]
+    if c.get("story"): out.append(f"story {c['story']}")
+    if c.get("primary"): out.append(f"{c['primary']} + {c.get('utility')}")
+    if c.get("attempts") and len(c["attempts"]) > 1: out.append(f"{len(c['attempts'])} attempts")
+    b = c.get("bot") or {}
+    if b.get("stuck"): out.append(f"stuck {b['stuck']}x")
+    if b.get("door_failures"): out.append("doors: " + "; ".join(b["door_failures"]))
+    if c.get("rows"): out.append("slowest " + ", ".join(f"{r['what']} {r['ms']:.0f} ms" for r in sorted(c["rows"], key=lambda r: -r["ms"])[:5]))
+    if c.get("growth_per_cycle"): out.append("per cycle " + ", ".join(f"{k} {v}" for k, v in c["growth_per_cycle"].items()))
+    if c.get("avg_fps"): out.append(f"{c['avg_fps']:.0f} fps, 1% low {c['low1_fps']:.0f}, GPU {c['gpu_ms']:.1f} ms, CPU {c['cpu_ms']:.1f} ms, {c['window']} x{c['render_scale']}, {c['draw_calls']:.0f} draws, {c['video_mb']:.0f} MB video")
+    if c.get("stats"): out.append(", ".join(f"{k} {v}" for k, v in c["stats"].items() if not isinstance(v, dict)))
+    if c.get("stuck"): out.append("stopped while: " + str(c["stuck"].get("doing")) + " at " + str(c["stuck"].get("at")))
+    return ", ".join(out)
+
+def grid(cases):
+    """Map and mode against difficulty: the whole matrix at a glance."""
+    levels = ["recruit", "regular", "professional", "veteran", "realism"]; rows = {}
+    for c in cases:
+        r = c.get("result") or {}; text = f"{r['grade']} {r['score']}, {r['time']:.0f} s" if c["status"] == "pass" and r else "**FAIL**"
+        rows.setdefault((c.get("map"), c.get("mode")), {})[c.get("difficulty")] = text
+    grades = {}
+    for c in cases: g = (c.get("result") or {}).get("grade", "none"); grades[g] = grades.get(g, 0) + 1
+    out = ["| Map / mode | " + " | ".join(levels) + " |", "|---|" + "---|" * len(levels)] + [f"| {m} / {k} | " + " | ".join(v.get(l, "") for l in levels) + " |" for (m, k), v in sorted(rows.items(), key=str)]
+    return out + ["", "Grades: " + ", ".join(f"{k} {n}" for k, n in sorted(grades.items())), ""]
+
+def write(name, runs, args):
+    os.makedirs(OUT, exist_ok=True); cases = [c for r in runs for c in r["cases"]]; bad = [c for c in cases if c["status"] != "pass"]
+    data = {"name": name, "date": time.strftime("%Y-%m-%d %H:%M"), "arguments": args, "cases": len(cases), "failed": len(bad), "runs": runs}
+    json.dump(data, open(os.path.join(OUT, name + ".json"), "w"), indent=1, ensure_ascii=False)
+    md = [f"# {name}", "", f"{data['date']}: {len(cases) - len(bad)} of {len(cases)} passed.", "", "| Case | Status | Facts | Reason |", "|---|---|---|---|"]
+    esc = lambda s: str(s).replace("|", "\\|").replace("\n", " ")
+    md += [f"| {esc(title(c))} | {'pass' if c['status'] == 'pass' else '**FAIL**'} | {esc(facts(c))} | {esc(c.get('reason', ''))[:400]} |" for c in cases]
+    if name.startswith("matrix"): md[4:4] = grid(cases)
+    seen = {}
+    for r in runs:
+        for c in r["cases"]:
+            for e in (c.get("errors") or []) if isinstance(c.get("errors"), list) else []: seen[(e["text"], e["where"])] = seen.get((e["text"], e["where"]), 0) + e["count"]
+    if seen: md += ["", "## Errors", ""] + [f"- {n}x `{w}` {esc(t)}" for (t, w), n in sorted(seen.items(), key=lambda x: -x[1])]
+    raw = sorted({e for r in runs for e in r["errors"]})
+    if raw and not seen: md += ["", "## Errors in the logs", ""] + [f"- {esc(e)}" for e in raw]
+    notes = sorted({e for r in runs for e in r["exit_notes"]})
+    if notes: md += ["", "## Notes (printed while closing, or by the renderer stand-in of headless runs)", ""] + [f"- {esc(e)}" for e in notes]
+    open(os.path.join(OUT, name + ".md"), "w").write("\n".join(md) + "\n")
+    print("\n".join(md[2:])); print(f"[qa] {name}: {len(cases) - len(bad)}/{len(cases)} passed -> docs/qa/results/{name}.md"); return len(bad)
+
+def main():
+    if len(sys.argv) < 2 or sys.argv[1] in ("-h", "--help"): print(__doc__); return 2
+    suite = sys.argv[1]; opt = {}; rest = []
+    for a in sys.argv[2:]:
+        k, _, v = a.lstrip("-").partition("=")
+        if k in ("shards", "name", "t", "window", "app", "cold", "warm", "env", "alone"): opt[k] = v or "1"
+        else: rest.append("--" + a.lstrip("-"))
+    get = lambda k, d: next((a.split("=", 1)[1] for a in rest if a.startswith(f"--{k}=")), d)
+    limit = float(opt.get("t", 600)); fast = ("--fixed-fps", "60"); window = "window" in opt; kind = "run" if window else "headless"; engine = () if window else fast; name = opt.get("name", suite); jobs = []
+    if window: engine = ("--windowed", "--resolution", "1280x720")
+    add = lambda label, k, game, env=None, eng=(): jobs.append((label, k, game, limit, env, eng))
+    if suite == "matrix":
+        n = int(opt.get("shards", 15))
+        for i in range(n): add(f"shard {i + 1}/{n}", "headless", ["--qa=matrix", f"--shard={i + 1}/{n}", *rest], None, fast)
+    elif suite == "nav":
+        for m in get("maps", get("map", MAPS)).split(","): add("nav " + m, "headless", ["--qa=nav", f"--map={m}", *[a for a in rest if not a.startswith("--map")]], None, fast)
+    elif suite == "launch": return write(name, launch(limit, opt, rest), rest) and 1
+    elif suite == "prime": return write(name, prime(max(limit, 1200)), rest) and 1
+    elif suite == "record": return write(name, record(limit if "t" in opt else 600, rest), rest) and 1
+    elif suite == "persist": return write(name, persist(limit), rest) and 1
+    elif suite == "perf": add("perf", "perf", ["--qa=perf", *rest], None, ("--windowed", "--resolution", "1920x1080"))
+    elif suite in ("shot", "ui"): add(suite, "run", [f"--qa={suite}", *rest], None, ("--windowed", "--resolution", "1920x1080"))
+    elif suite == "quick":
+        c = subprocess.run([GD, "check"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True).stdout; m = re.search(r"CHECK files=(\d+) broken=(\d+)", c); broken = re.findall(r"^BROKEN (\S+)", c, re.M)
+        first = {"label": "check", "exit": 0, "seconds": 0, "errors": [], "exit_notes": [], "cases": [{"suite": "check", "case": f"compile {m.group(1) if m else '?'} files", "status": "pass" if m and m.group(2) == "0" else "fail", "reason": ", ".join(broken) if m else "the check did not finish"}]}
+        add("nav", "headless", ["--qa=nav", "--map=training"], None, fast); add("flow", "headless", ["--qa=flow"], None, fast)
+        for md in ("clearance", "recovery", "survival"): add("smoke " + md, "headless", ["--qa=smoke", "--map=training", f"--mode={md}", *rest], None, fast)
+        with ThreadPoolExecutor(6) as ex: runs = [first, *ex.map(lambda j: run(*j), jobs), *persist(limit)]
+        return 1 if write(name, runs, rest) else 0
+    elif suite == "pictures": add("pictures", "app" if "app" in opt else "run", ["--qa=pictures", *rest], None, ("--fullscreen",) if "app" in opt else ("--windowed", "--resolution", "1920x1080"))
+    elif suite == "full": return write(name, full(limit, get("only", "").split(",")), rest) and 1
+    elif os.path.exists(os.path.join(ROOT, f"game/qa/suites/{suite}.gd")): add(suite, kind, [f"--qa={suite}", *rest], None, engine)
+    else: print("unknown suite", suite); print(__doc__); return 2
+    with ThreadPoolExecutor(6) as ex: runs = list(ex.map(lambda j: run(*j), jobs))
+    return 1 if write(name, runs, rest) else 0
+
+# test scripts in game/qa/tools: group, name, script, arguments. They print PASS and FAIL lines and end with an exit code.
+SCRIPTS = [("ai", "behaviour", "ai_behaviour_test"), ("ai", "perception", "ai_perception_test"), ("ai", "no omniscience", "ai_omniscience_test"), ("ai", "personalities", "ai_personality_test"),
+    *[("ai", f"half open doors, {m}, {a} degrees", "ai_ajar_test", f"--map={m}", f"--angles={a}") for m in MAPS.split(",") for a in (0, 30, 48, 56)],
+    ("weapons", "arithmetic", "weapons_logic", "--only=numbers"), *[("weapons", f"barrel and walls, {w}", "weapons_world", "--only=wall", f"--weapon={w}") for w in ("halden6", "kitec", "lode9", "orsk12", "tern9")],
+    *[("weapons", w, "weapons_world", f"--only={w}") for w in ("hit", "util", "cost", "real")],
+    ("player", "mouse and trackpad", "player_mouse_test"), ("player", "interface of the player", "player_api_test"), ("player", "movement", "player_move_test"), ("player", "ledges", "player_ledge_test"),
+    *[("player", f"erratic walk, {m}", "player_walk_test", f"--map={m}", "--minutes=10") for m in (MAPS + ",training").split(",")],
+    *[("interface", f"walk through {w}", "ui_walk", f"--part={w}") for w in ("menus", "options", "bindings", "flow")],
+    ("interaction", "logic", "interact_logic"), ("interaction", "loose objects", "interact_props"), ("interaction", "curtains and people who leave", "interact_curtain_freed"),
+    ("sound", "bank and files", "audio_validate"), ("sound", "acoustics", "audio_acoustics"), ("sound", "settings", "audio_settings"), ("sound", "load", "audio_stress"), *[("sound", f"people and hands, {w}", "audio_people", f"--only={w}") for w in ("missions", "death", "steel", "pump", "cloth", "radio", "page")], ("world", "dry rooms", "world_rain", "--map=residence")]
+SUITES = [("world", "nav", m) for m in (MAPS + ",training").split(",")] + [("mission", "rules", m) for m in MAPS.split(",")] + [("mission", "flow", "training"), ("mission", "training", "")] + [("world", "doorwalk", m, f"--shard={i}/2") for m in MAPS.split(",") for i in (1, 2)]
+
+def full(limit, only):
+    want = lambda g: only == [""] or g in only
+    def one(j):
+        group, name, path, *args = j; t = time.time()          # the opponents are simulated step by step; sound and a walking player need a clock that runs
+        cmd = [GD, "headless", "-t", str(limit), "--", "--fixed-fps", "60", "-s", "res://qa/tool_runner.gd", "--", "--qa=tool", f"--tool=res://qa/tools/{path}.gd", *args] if group == "ai" else [GD, "tool", "-t", str(limit), f"res://qa/tools/{path}.gd", *args]
+        p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, errors="replace")
+        text = p.stdout; log = re.search(r"full log: (\S+)", text); text = open(log.group(1), errors="replace").read() if log and os.path.exists(log.group(1)) else text
+        lines = re.sub(r"\x1b\[[0-9;]*m", "", text).splitlines(); bad = [l.strip() for l in lines if re.match(r"\s*FAIL\b", l) or l.startswith("SCRIPT ERROR")]; good = sum(bool(re.match(r"\s*(PASS|ok)\b", l)) for l in lines)
+        said = [l.strip() for l in lines if re.search(r"^(RESULT|ANGLE|WALL|\s*[A-Z_]+ .*failures=|WALK)", l.strip())][-1:] or [""]
+        state = "pass" if p.returncode == 0 and not bad and "TOOL done" in text else "fail"; print(f"[qa] {group}: {name} {state} in {time.time() - t:.0f} s", flush=True)
+        return {"label": name, "exit": p.returncode, "seconds": round(time.time() - t, 1), "errors": [], "exit_notes": [], "cases": [{"suite": group, "case": f"{group}: {name}", "status": state, "stats": {"checks": good} if good else None, "reason": "; ".join(bad[:4]) or ("" if state == "pass" else f"exit {p.returncode}") or said[0][:200], "run": name}]}
+    def suite(j):
+        group, name, m, *args = j; r = run(f"{name} {m}".strip(), "headless", [f"--qa={name}", *([f"--map={m}"] if m else []), *args], limit, None, () if name == "flow" else ("--fixed-fps", "60"))
+        for c in r["cases"]: c["case"] = f"{group}: {name}" + (f", {c['case']}" if c.get("case") else "") + (f", part {args[0][-3:]}" if args else ""); c.setdefault("map", m)
+        return r
+    c = subprocess.run([GD, "check"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True).stdout; m = re.search(r"CHECK files=(\d+) broken=(\d+)", c); broken = re.findall(r"^BROKEN (\S+)", c, re.M)
+    first = {"label": "check", "exit": 0, "seconds": 0, "errors": [], "exit_notes": [], "cases": [{"suite": "check", "case": f"every script, scene and shader loads: {m.group(1) if m else '?'} files", "status": "pass" if m and m.group(2) == "0" else "fail", "reason": ", ".join(broken) if broken or m else c[-300:]}]}
+    with ThreadPoolExecutor(6) as ex:
+        a = [ex.submit(suite, j) for j in SUITES if want(j[0])]; b = [ex.submit(one, j) for j in SCRIPTS if want(j[0])]
+        return [first, *[f.result() for f in a + b], *(persist(limit) if want("interface") else [])]
+
+def launch(limit, opt, rest):
+    """First and second start with an empty HOME. The exported application also gets an empty Metal cache, which is
+    what a new player has; the engine binary shares its Metal cache with every other run, so it is never fully cold."""
+    app = "app" in opt; home = tempfile.mkdtemp(prefix="qa_home_"); env = {"HOME": home, **dict(e.split("=", 1) for e in opt.get("env", "").split(",") if e)}; os.makedirs(os.path.join(home, "Library/Application Support")); runs = []
+    cache = os.path.join(subprocess.run(["getconf", "DARWIN_USER_CACHE_DIR"], stdout=subprocess.PIPE, text=True).stdout.strip(), APP_ID); saved = cache + ".qa_saved"
+    def empty():
+        if os.path.exists(cache): shutil.rmtree(saved, ignore_errors=True); os.rename(cache, saved)
+    if "warm" in opt: env = None                         # the caches this Mac has, as after "tools/qa prime"; settings and records are only read
+    try:
+        for start in ("warm",) if "warm" in opt else ("cold", "warm") if "cold" not in opt else ("cold",):
+            allowed = [] if start == "cold" else ["--play=3"]
+            own = rest if start == "cold" else [a for a in rest if not a.startswith("--loadonly")]        # the second start measures every building
+            runs.append(run(start + " start", "app" if app else ("perf" if "alone" in opt else "run"), ["--qa=launch", *allowed, *own], limit, env, ("--windowed", "--resolution", "1920x1080", *place()), empty if app and start == "cold" else None))
+            for c in runs[-1]["cases"]: c["case"] = start + " start" + (" (application)" if app else "")
+    finally:
+        shutil.rmtree(home, ignore_errors=True)
+        if app and os.path.exists(saved): shutil.rmtree(cache, ignore_errors=True); os.rename(saved, cache)
+    return runs
+
+def prime(limit):
+    """Starts the finished application once per building with the real home folder. macOS and the game then have every
+    shader of this build in their caches, so the owner's first double click is not a first start. Settings and records
+    stay untouched. Run it after the last export."""
+    return [run("prime " + m, "app", ["--qa=launch", f"--map={m}", "--limit=100000", "--load=900"], limit, None, ("--windowed", "--resolution", "1920x1080", *place())) for m in MAPS.split(",") + ["training"]]
+
+def place():
+    """On the built-in screen and above every other window: macOS stops drawing a covered window, and then nothing is measured or recorded."""
+    screens = subprocess.run(["system_profiler", "SPDisplaysDataType"], stdout=subprocess.PIPE, text=True).stdout.count("Resolution:")
+    return ("--always-on-top", "--screen", "1") if screens > 1 else ("--always-on-top", "--position", "20,60")
+
+def record(limit, rest):
+    """One bot run through the movie writer, then ffmpeg: loading cut off, H.264 and AAC, ready to share. It runs alone,
+    because a window that is covered for a moment loses frames."""
+    ffmpeg = subprocess.run([os.path.join(ROOT, "tools/venv/bin/python"), "-c", "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())"], stdout=subprocess.PIPE, text=True).stdout.strip()
+    folder = os.path.join(ROOT, "docs/media"); os.makedirs(folder, exist_ok=True); raw = os.path.join(tempfile.gettempdir(), f"qa_record_{os.getpid()}.avi"); mb = shutil.disk_usage(ROOT).free / 1e6
+    if mb < 7000: return [{"label": "record", "exit": 1, "seconds": 0, "errors": [], "exit_notes": [], "cases": [{"suite": "record", "status": "fail", "reason": f"only {mb:.0f} MB free, the raw video needs about 4 GB"}]}]
+    try:
+        r = run("record", "perf", ["--qa=record", *rest], limit, None, ("--write-movie", raw, "--fixed-fps", "60", "--windowed", "--resolution", "1920x1080", *place())); c = r["cases"][0]
+        if c["status"] == "pass":
+            out = os.path.join(folder, f"gameplay_{c['map']}_{c['mode']}.mp4")
+            long = c["frames"] / 60.0
+            rate = int(min(12000, 105 * 8000 / max(c["frames"] / 60.0, 1.0) - 200))          # film grain is expensive: 105 MB at most
+            p = subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-ss", f"{c['first_frame'] / 60.0:.3f}", "-i", raw, "-vf", f"fade=t=in:d=0.6,fade=t=out:st={long - 1.2:.2f}:d=1.2", "-af", f"afade=t=in:d=0.6,afade=t=out:st={long - 1.2:.2f}:d=1.2", "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-maxrate", f"{rate}k", "-bufsize", f"{rate * 2}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], stderr=subprocess.PIPE, text=True)
+            c["file"] = os.path.relpath(out, ROOT)
+            if p.returncode or not os.path.exists(out) or os.path.getsize(out) < 1e6: c["status"] = "fail"; c["reason"] = "ffmpeg: " + p.stderr[:300]
+            else: print(f"[qa] video {c['file']} {os.path.getsize(out) / 1e6:.0f} MB")
+        return [r]
+    finally:
+        if os.path.exists(raw): os.remove(raw)
+
+def persist(limit):
+    home = tempfile.mkdtemp(prefix="qa_home_"); env = {"HOME": home}; os.makedirs(os.path.join(home, "Library/Application Support"))
+    try: return [run("persist " + p, "headless", ["--qa=persist", "--persist", f"--phase={p}"], limit, env) for p in ("write", "verify")]
+    finally: shutil.rmtree(home, ignore_errors=True)
+sys.exit(main())

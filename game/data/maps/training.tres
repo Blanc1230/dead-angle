@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MapInfo" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/map_info.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"training"
+name_key = &"MAP_TRAINING"
+desc_key = &"MAPDESC_TRAINING"
+architecture_key = &"MAPARCH_TRAINING"
+conditions_key = &"MAPCOND_TRAINING"
+time_of_day = "00:00"
+scene_path = "res://maps/training/training.scn"
+preview_path = "res://assets/ui/previews/training.png"
+enemies_min = 3
+enemies_max = 6
+order = 3

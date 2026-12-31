@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="DifficultyData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/difficulty_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"professional"
+name_key = &"DIFF_PROFESSIONAL"
+desc_key = &"DIFFDESC_PROFESSIONAL"
+population = 0.9
+awareness = 0.9
+sight_range = 31
+hearing = 1.0
+reaction_mean = 0.71
+reaction_jitter = 0.21
+decision_quality = 0.62
+aim_error_deg = 5.25
+aim_settle_time = 1.4
+memory_seconds = 22
+communication = 0.62
+investigation = 0.68
+damage_to_player = 0.55
+ammo_factor = 1.0
+utilities = 2
+recovery = 0.33
+show_enemy_direction = true
+allow_crosshair = true
+force_hud = &""
+score_factor = 1.3

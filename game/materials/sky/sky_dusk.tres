@@ -1,0 +1,25 @@
+[gd_resource type="Sky" format=3 uid="uid://cnc75u7jjpio"]
+
+[ext_resource type="Shader" uid="uid://c7shkbbhefoe0" path="res://shaders/surf_sky.gdshader" id="1_k3ey1"]
+[ext_resource type="Texture2D" uid="uid://dagjuftwl6nsd" path="res://assets/hdri/belfast_sunset_puresky.hdr" id="2_4hbki"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mv0fo"]
+shader = ExtResource("1_k3ey1")
+shader_parameter/pano = ExtResource("2_4hbki")
+shader_parameter/turn = 0.0
+shader_parameter/energy = 0.4
+shader_parameter/flatten = 0.0
+shader_parameter/saturation = 1.0
+shader_parameter/tint = Color(1, 1, 1, 1)
+shader_parameter/mean_color = Vector3(0.27, 0.31, 0.38)
+shader_parameter/haze_color = Vector3(0.155, 0.148, 0.195)
+shader_parameter/haze_sun = Vector3(1.9, 0.98, 0.46)
+shader_parameter/sun_dir = Vector3(-0.6936533, 0, 0.720309)
+shader_parameter/sun_focus = 9.0
+shader_parameter/haze_height = 0.035
+shader_parameter/haze_amount = 0.35
+shader_parameter/ground_color = Vector3(0.05, 0.0475, 0.055)
+
+[resource]
+sky_material = SubResource("ShaderMaterial_mv0fo")
+process_mode = 1

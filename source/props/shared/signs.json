@@ -1,0 +1,560 @@
+{
+"sign_exit_lit": {
+"size": [
+0.42,
+0.15
+],
+"kind": "box",
+"desc": "emergency exit sign, lit",
+"tags": "any"
+},
+"sign_exit_dead": {
+"size": [
+0.42,
+0.15
+],
+"kind": "box",
+"desc": "emergency exit sign, dark",
+"tags": "any"
+},
+"sign_exit_left_lit": {
+"size": [
+0.42,
+0.15
+],
+"kind": "box",
+"desc": "emergency exit sign, lit",
+"tags": "any"
+},
+"sign_exit_left_dead": {
+"size": [
+0.42,
+0.15
+],
+"kind": "box",
+"desc": "emergency exit sign, dark",
+"tags": "any"
+},
+"sign_exit_right_lit": {
+"size": [
+0.42,
+0.15
+],
+"kind": "box",
+"desc": "emergency exit sign, lit",
+"tags": "any"
+},
+"sign_exit_right_dead": {
+"size": [
+0.42,
+0.15
+],
+"kind": "box",
+"desc": "emergency exit sign, dark",
+"tags": "any"
+},
+"sign_extinguisher": {
+"size": [
+0.18,
+0.22
+],
+"kind": "plate",
+"desc": "fire extinguisher sign",
+"tags": "any"
+},
+"sign_hv": {
+"size": [
+0.18,
+0.22
+],
+"kind": "plate",
+"desc": "electrical hazard sign",
+"tags": "any"
+},
+"sign_no_entry": {
+"size": [
+0.18,
+0.22
+],
+"kind": "plate",
+"desc": "no entry sign",
+"tags": "any"
+},
+"sign_no_smoking": {
+"size": [
+0.18,
+0.22
+],
+"kind": "plate",
+"desc": "no smoking sign",
+"tags": "any"
+},
+"sign_fire_door": {
+"size": [
+0.22,
+0.07
+],
+"kind": "plate",
+"desc": "fire door notice",
+"tags": "any"
+},
+"sign_w17_overhead_a": {
+"size": [
+1.4,
+0.53
+],
+"kind": "hang",
+"desc": "overhead direction sign, three lines",
+"tags": "ward17"
+},
+"sign_w17_overhead_b": {
+"size": [
+1.4,
+0.375
+],
+"kind": "hang",
+"desc": "overhead direction sign, two lines",
+"tags": "ward17"
+},
+"sign_w17_overhead_c": {
+"size": [
+1.2,
+0.375
+],
+"kind": "hang",
+"desc": "overhead direction sign, two lines",
+"tags": "ward17"
+},
+"sign_w17_theatre": {
+"size": [
+1.4,
+0.22
+],
+"kind": "hang",
+"desc": "operating theatre header",
+"tags": "ward17"
+},
+"sign_w17_room_01": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate 1701",
+"tags": "ward17"
+},
+"sign_w17_room_02": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate 1702",
+"tags": "ward17"
+},
+"sign_w17_room_03": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate 1703",
+"tags": "ward17"
+},
+"sign_w17_room_04": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate 1704",
+"tags": "ward17"
+},
+"sign_w17_room_05": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate 1705",
+"tags": "ward17"
+},
+"sign_w17_room_06": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate 1706",
+"tags": "ward17"
+},
+"sign_w17_room_07": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate 1707",
+"tags": "ward17"
+},
+"sign_w17_room_08": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate 1708",
+"tags": "ward17"
+},
+"sign_w17_nurses": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Nurses' Station",
+"tags": "ward17"
+},
+"sign_w17_pharmacy": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Pharmacy",
+"tags": "ward17"
+},
+"sign_w17_treatment": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Treatment Room",
+"tags": "ward17"
+},
+"sign_w17_storage": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Storage",
+"tags": "ward17"
+},
+"sign_w17_staff": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Staff Room",
+"tags": "ward17"
+},
+"sign_w17_isolation": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Isolation",
+"tags": "ward17"
+},
+"sign_w17_radiology": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Radiology",
+"tags": "ward17"
+},
+"sign_w17_or1": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Theatre 1",
+"tags": "ward17"
+},
+"sign_w17_boiler": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Boiler Room",
+"tags": "ward17"
+},
+"sign_w17_electric": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Electrical Room",
+"tags": "ward17"
+},
+"sign_w17_laundry": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Soiled Linen",
+"tags": "ward17"
+},
+"sign_w17_archive": {
+"size": [
+0.26,
+0.13
+],
+"kind": "plate",
+"desc": "door plate Medical Records",
+"tags": "ward17"
+},
+"sign_w17_directory": {
+"size": [
+0.63,
+0.84
+],
+"kind": "panel",
+"desc": "floor directory of the hospital",
+"tags": "ward17"
+},
+"sign_w17_floor3": {
+"size": [
+0.4,
+0.4
+],
+"kind": "paint",
+"desc": "painted floor number",
+"tags": "ward17"
+},
+"sign_w17_wall": {
+"size": [
+2.2,
+0.434
+],
+"kind": "paint",
+"desc": "large wall lettering",
+"tags": "ward17"
+},
+"sign_l38_3801": {
+"size": [
+0.2,
+0.2
+],
+"kind": "plate",
+"desc": "door plate 3801 Boardroom",
+"tags": "level38"
+},
+"sign_l38_3804": {
+"size": [
+0.2,
+0.2
+],
+"kind": "plate",
+"desc": "door plate 3804 Meeting Room",
+"tags": "level38"
+},
+"sign_l38_3807": {
+"size": [
+0.2,
+0.2
+],
+"kind": "plate",
+"desc": "door plate 3807 Meeting Room",
+"tags": "level38"
+},
+"sign_l38_3812": {
+"size": [
+0.2,
+0.2
+],
+"kind": "plate",
+"desc": "door plate 3812 Trading Floor",
+"tags": "level38"
+},
+"sign_l38_3815": {
+"size": [
+0.2,
+0.2
+],
+"kind": "plate",
+"desc": "door plate 3815 Server Room",
+"tags": "level38"
+},
+"sign_l38_3818": {
+"size": [
+0.2,
+0.2
+],
+"kind": "plate",
+"desc": "door plate 3818 Executive Office",
+"tags": "level38"
+},
+"sign_l38_3820": {
+"size": [
+0.2,
+0.2
+],
+"kind": "plate",
+"desc": "door plate 3820 Pantry",
+"tags": "level38"
+},
+"sign_l38_3822": {
+"size": [
+0.2,
+0.2
+],
+"kind": "plate",
+"desc": "door plate 3822 Print Room",
+"tags": "level38"
+},
+"sign_l38_direction": {
+"size": [
+1.04,
+0.38
+],
+"kind": "hang",
+"desc": "suspended direction sign",
+"tags": "level38"
+},
+"sign_l38_floor": {
+"size": [
+0.5,
+0.7
+],
+"kind": "panel",
+"desc": "floor marker by the lifts",
+"tags": "level38"
+},
+"sign_l38_wc_m": {
+"size": [
+0.16,
+0.2
+],
+"kind": "plate",
+"desc": "pictogram plate Men",
+"tags": "level38"
+},
+"sign_w17_wc_m": {
+"size": [
+0.2,
+0.25
+],
+"kind": "plate",
+"desc": "pictogram plate Men",
+"tags": "ward17"
+},
+"sign_l38_wc_w": {
+"size": [
+0.16,
+0.2
+],
+"kind": "plate",
+"desc": "pictogram plate Women",
+"tags": "level38"
+},
+"sign_w17_wc_w": {
+"size": [
+0.2,
+0.25
+],
+"kind": "plate",
+"desc": "pictogram plate Women",
+"tags": "ward17"
+},
+"sign_l38_wc_a": {
+"size": [
+0.16,
+0.2
+],
+"kind": "plate",
+"desc": "pictogram plate Accessible",
+"tags": "level38"
+},
+"sign_w17_wc_a": {
+"size": [
+0.2,
+0.25
+],
+"kind": "plate",
+"desc": "pictogram plate Accessible",
+"tags": "ward17"
+},
+"sign_l38_stairs": {
+"size": [
+0.16,
+0.2
+],
+"kind": "plate",
+"desc": "pictogram plate Stairs",
+"tags": "level38"
+},
+"sign_w17_stairs": {
+"size": [
+0.2,
+0.25
+],
+"kind": "plate",
+"desc": "pictogram plate Stairs",
+"tags": "ward17"
+},
+"sign_res_garage": {
+"size": [
+0.16,
+0.058
+],
+"kind": "plate",
+"desc": "small engraved steel label",
+"tags": "residence"
+},
+"sign_res_plant": {
+"size": [
+0.16,
+0.058
+],
+"kind": "plate",
+"desc": "small engraved steel label",
+"tags": "residence"
+},
+"sign_res_cellar": {
+"size": [
+0.16,
+0.058
+],
+"kind": "plate",
+"desc": "small engraved steel label",
+"tags": "residence"
+},
+"sign_res_camera": {
+"size": [
+0.16,
+0.058
+],
+"kind": "plate",
+"desc": "small engraved steel label",
+"tags": "residence"
+},
+"sign_res_private": {
+"size": [
+0.16,
+0.058
+],
+"kind": "plate",
+"desc": "small engraved steel label",
+"tags": "residence"
+},
+"sign_res_number": {
+"size": [
+0.22,
+0.22
+],
+"kind": "plate",
+"desc": "house number plate",
+"tags": "residence"
+}
+}

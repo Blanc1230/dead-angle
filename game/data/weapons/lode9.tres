@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://core/weapon_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"lode9"
+display_name = "LODE P9"
+class_key = &"WCLASS_PISTOL"
+desc_key = &"WDESC_LODE9"
+slot = 2
+damage = 31
+damage_falloff_start = 12
+damage_falloff_end = 32
+min_damage_factor = 0.5
+penetration = 0.18
+rounds_per_minute = 420
+modes = Array[int]([0])
+magazine = 15
+spare_magazines = 3
+loudness_m = 58
+mass_kg = 0.95
+length_m = 0.24
+ads_time = 0.16
+ads_fov_factor = 0.9
+draw_time = 0.32
+holster_time = 0.24
+reload_time = 1.55
+reload_empty_time = 1.95
+move_speed_factor = 1.0
+hip_spread_deg = 1.3
+kick_back = 0.018
+kick_up_deg = 5.2
+kick_side_deg = 0.8
+kick_roll_deg = 1.6
+camera_climb_deg = 0.55
+camera_side_deg = 0.18
+recovery = 0.7
+spring_stiffness = 640
+spring_damping = 27
+hip_position = Vector3(0.09, -0.15, -0.38)
+sight_eye_distance = 0.38

@@ -1,0 +1,705 @@
+{
+"ambience/overcast_open": {
+"frames": 672000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -13.2,
+"lufs": -15.7,
+"dur": 42.0,
+"ch": 2,
+"peak": -3.0,
+"centroid": 372,
+"bands": [
+-5.3,
+-1.6,
+-19.1,
+-71.1
+],
+"src": [
+"212146",
+"256862",
+"337635",
+"344573",
+"350578"
+]
+},
+"ambience/overcast_closed": {
+"frames": 504000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -13.0,
+"lufs": -15.0,
+"dur": 42.0,
+"ch": 2,
+"peak": -3.0,
+"centroid": 184,
+"bands": [
+-2.0,
+-4.3,
+-38.5,
+-90.0
+],
+"src": [
+"212146",
+"256862",
+"337635",
+"344573",
+"350578"
+]
+},
+"ambience/city_open": {
+"frames": 1008000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -13.0,
+"lufs": -16.2,
+"dur": 42.0,
+"ch": 2,
+"peak": -3.0,
+"centroid": 300,
+"bands": [
+-2.7,
+-3.6,
+-14.3,
+-53.5
+],
+"src": [
+"212146",
+"256862",
+"337635",
+"344573",
+"350578"
+]
+},
+"ambience/city_closed": {
+"frames": 672000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -13.6,
+"lufs": -17.1,
+"dur": 42.0,
+"ch": 2,
+"peak": -3.0,
+"centroid": 155,
+"bands": [
+-1.5,
+-5.4,
+-30.4,
+-74.2
+],
+"src": [
+"182908",
+"182910",
+"182912",
+"212146",
+"256862",
+"337635",
+"344573",
+"350578"
+]
+},
+"ambience/city_deep": {
+"frames": 336000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -15.9,
+"lufs": -19.1,
+"dur": 42.0,
+"ch": 2,
+"peak": -3.0,
+"centroid": 72,
+"bands": [
+-0.2,
+-13.9,
+-46.3,
+-90.0
+],
+"src": [
+"212146",
+"256862",
+"337635",
+"344573",
+"350578"
+]
+},
+"ambience/loop_city_opening": {
+"frames": 420000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -11.1,
+"lufs": -13.7,
+"dur": 17.5,
+"ch": 1,
+"peak": -3.0,
+"centroid": 418,
+"bands": [
+-5.3,
+-1.9,
+-13.1,
+-51.8
+],
+"src": [
+"212146",
+"256862",
+"337635",
+"344573",
+"350578"
+]
+},
+"ambience/tone_office": {
+"frames": 496000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -13.9,
+"lufs": -15.4,
+"dur": 31.0,
+"ch": 2,
+"peak": -3.0,
+"centroid": 342,
+"bands": [
+-4.7,
+-2.0,
+-14.5,
+-41.4
+],
+"src": [
+"329546",
+"362431"
+]
+},
+"ambience/tone_server": {
+"frames": 0,
+"n": 1,
+"ext": "ogg",
+"loop": true,
+"loud": -12.8,
+"lufs": -13.7,
+"dur": 31.0,
+"ch": 2,
+"peak": -3.0,
+"centroid": 1776,
+"bands": [
+-5.8,
+-4.7,
+-5.3,
+-9.7
+],
+"src": [
+"269744",
+"329546",
+"332438"
+]
+},
+"ambience/loop_server": {
+"frames": 0,
+"n": 1,
+"ext": "ogg",
+"loop": true,
+"loud": -11.5,
+"lufs": -12.6,
+"dur": 13.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 1644,
+"bands": [
+-13.0,
+-2.4,
+-5.5,
+-10.3
+],
+"src": [
+"269744",
+"329546"
+]
+},
+"ambience/loop_computer": {
+"frames": 192000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -11.9,
+"lufs": -13.4,
+"dur": 12.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 742,
+"bands": [
+-3.9,
+-4.2,
+-6.8,
+-21.1
+],
+"src": [
+"329546"
+]
+},
+"ambience/loop_printer": {
+"frames": 192000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -11.8,
+"lufs": -12.2,
+"dur": 12.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 1313,
+"bands": [
+-5.1,
+-4.7,
+-5.2,
+-12.7
+],
+"src": []
+},
+"ambience/loop_ballast": {
+"frames": 288000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -9.3,
+"lufs": -9.4,
+"dur": 12.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 496,
+"bands": [
+-4.0,
+-2.7,
+-13.8,
+-17.7
+],
+"src": []
+},
+"ambience/ballast_tick": {
+"frames": 0,
+"n": 9,
+"ext": "wav",
+"loop": false,
+"loud": -16.8,
+"lufs": -22.8,
+"dur": 0.109,
+"ch": 1,
+"peak": -1.5,
+"centroid": 2881,
+"bands": [
+-19.8,
+-14.6,
+-0.4,
+-14.6
+],
+"src": []
+},
+"ambience/loop_pump": {
+"frames": 156000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -12.0,
+"lufs": -16.7,
+"dur": 13.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 124,
+"bands": [
+-0.4,
+-10.7,
+-21.6,
+-37.2
+],
+"src": []
+},
+"ambience/loop_lift": {
+"frames": 156000,
+"n": 1,
+"ext": "wav",
+"loop": true,
+"loud": -9.8,
+"lufs": -13.0,
+"dur": 13.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 148,
+"bands": [
+-0.7,
+-8.5,
+-25.7,
+-63.1
+],
+"src": [
+"Hydraulic_elevator_ride"
+]
+},
+"ambience/lift_motor": {
+"frames": 0,
+"n": 3,
+"ext": "ogg",
+"loop": false,
+"loud": -8.2,
+"lufs": -16.1,
+"dur": 11.81,
+"ch": 1,
+"peak": -2.0,
+"centroid": 158,
+"bands": [
+-0.9,
+-7.5,
+-32.2,
+-72.1
+],
+"src": [
+"Hydraulic_elevator_ride"
+]
+},
+"ambience/loop_tap": {
+"frames": 0,
+"n": 1,
+"ext": "ogg",
+"loop": true,
+"loud": -14.4,
+"lufs": -17.0,
+"dur": 12.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 4587,
+"bands": [
+-24.1,
+-13.3,
+-2.2,
+-4.6
+],
+"src": [
+"108466"
+]
+},
+"ambience/drip": {
+"frames": 0,
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -9.1,
+"lufs": -16.9,
+"dur": 1.403,
+"ch": 1,
+"peak": -2.0,
+"centroid": 587,
+"bands": [
+-33.4,
+-0.1,
+-24.1,
+-42.9
+],
+"src": [
+"166315",
+"166316"
+]
+},
+"ambience/loop_drip": {
+"frames": 0,
+"n": 1,
+"ext": "ogg",
+"loop": true,
+"loud": -11.6,
+"lufs": -21.1,
+"dur": 16.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 637,
+"bands": [
+-32.0,
+-0.1,
+-18.0,
+-30.4
+],
+"src": [
+"166315",
+"166316"
+]
+},
+"ambience/plastic": {
+"frames": 0,
+"n": 6,
+"ext": "ogg",
+"loop": false,
+"loud": -10.8,
+"lufs": -13.8,
+"dur": 3.159,
+"ch": 1,
+"peak": -2.0,
+"centroid": 746,
+"bands": [
+-8.2,
+-2.2,
+-6.5,
+-32.6
+],
+"src": [
+"152983",
+"344552",
+"345567",
+"389667"
+]
+},
+"ambience/loop_plastic": {
+"frames": 0,
+"n": 1,
+"ext": "ogg",
+"loop": true,
+"loud": -16.0,
+"lufs": -23.5,
+"dur": 16.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 821,
+"bands": [
+-6.3,
+-2.7,
+-6.8,
+-17.8
+],
+"src": [
+"152983",
+"344552",
+"345567",
+"389667"
+]
+},
+"ambience/pipe_knock": {
+"frames": 0,
+"n": 7,
+"ext": "ogg",
+"loop": false,
+"loud": -9.3,
+"lufs": -14.7,
+"dur": 5.219,
+"ch": 1,
+"peak": -2.0,
+"centroid": 213,
+"bands": [
+-1.4,
+-10.3,
+-24.5,
+-60.8
+],
+"src": [
+"369081",
+"369082",
+"369086",
+"369088",
+"369094"
+]
+},
+"ambience/far_door": {
+"frames": 0,
+"n": 5,
+"ext": "wav",
+"loop": false,
+"loud": -8.6,
+"lufs": -14.8,
+"dur": 3.168,
+"ch": 1,
+"peak": -2.0,
+"centroid": 217,
+"bands": [
+-2.2,
+-5.7,
+-24.7,
+-63.5
+],
+"src": [
+"324508",
+"324509",
+"406625",
+"48980"
+]
+},
+"ambience/timber": {
+"frames": 0,
+"n": 7,
+"ext": "wav",
+"loop": false,
+"loud": -17.5,
+"lufs": -23.8,
+"dur": 0.687,
+"ch": 1,
+"peak": -2.0,
+"centroid": 526,
+"bands": [
+-8.0,
+-1.4,
+-10.5,
+-22.1
+],
+"src": []
+},
+"ambience/steel_creak": {
+"frames": 0,
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -10.9,
+"lufs": -16.4,
+"dur": 4.546,
+"ch": 1,
+"peak": -2.0,
+"centroid": 280,
+"bands": [
+-4.0,
+-2.3,
+-23.4,
+-64.8
+],
+"src": [
+"104096"
+]
+},
+"ambience/glass_tick": {
+"frames": 0,
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -16.3,
+"lufs": -22.3,
+"dur": 0.25,
+"ch": 1,
+"peak": -2.0,
+"centroid": 1524,
+"bands": [
+-7.8,
+-6.8,
+-2.6,
+-17.1
+],
+"src": []
+},
+"ambience/glass_resonance": {
+"frames": 0,
+"n": 5,
+"ext": "wav",
+"loop": false,
+"loud": -9.5,
+"lufs": -13.7,
+"dur": 2.872,
+"ch": 1,
+"peak": -2.0,
+"centroid": 124,
+"bands": [
+-0.7,
+-8.7,
+-29.2,
+-44.2
+],
+"src": []
+},
+"ambience/gust": {
+"frames": 0,
+"n": 6,
+"ext": "ogg",
+"loop": false,
+"loud": -9.5,
+"lufs": -18.4,
+"dur": 5.083,
+"ch": 1,
+"peak": -2.0,
+"centroid": 301,
+"bands": [
+-3.4,
+-5.0,
+-16.9,
+-43.1
+],
+"src": [
+"182902",
+"182908",
+"182910",
+"182911",
+"182921",
+"204347"
+]
+},
+"ambience/printer_wake": {
+"frames": 0,
+"n": 3,
+"ext": "wav",
+"loop": false,
+"loud": -8.9,
+"lufs": -11.5,
+"dur": 1.767,
+"ch": 1,
+"peak": -2.0,
+"centroid": 414,
+"bands": [
+-1.3,
+-7.3,
+-12.0,
+-21.6
+],
+"src": [
+"145265"
+]
+},
+"ambience/fridge_click": {
+"frames": 0,
+"n": 4,
+"ext": "wav",
+"loop": false,
+"loud": -14.9,
+"lufs": -20.8,
+"dur": 0.32,
+"ch": 1,
+"peak": -2.0,
+"centroid": 254,
+"bands": [
+-1.0,
+-7.9,
+-13.2,
+-68.5
+],
+"src": []
+},
+"ambience/vent_tick": {
+"frames": 0,
+"n": 6,
+"ext": "wav",
+"loop": false,
+"loud": -14.7,
+"lufs": -20.1,
+"dur": 0.383,
+"ch": 1,
+"peak": -2.0,
+"centroid": 1054,
+"bands": [
+-31.3,
+-2.6,
+-3.4,
+-63.4
+],
+"src": []
+},
+"ambience/loop_fire": {
+"frames": 0,
+"n": 1,
+"ext": "ogg",
+"loop": true,
+"loud": -20.8,
+"lufs": -25.2,
+"dur": 14.0,
+"ch": 1,
+"peak": -3.0,
+"centroid": 1135,
+"bands": [
+-2.8,
+-5.1,
+-10.4,
+-11.1
+],
+"src": []
+}
+}

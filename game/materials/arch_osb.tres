@@ -1,0 +1,56 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_layered.gdshader" id="1_jmwi2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_b6mkk"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_lcf4c"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_hxbgk"]
+[ext_resource type="Texture2D" path="res://maps/training/tex/osb_c.webp" id="5_4xfqw"]
+[ext_resource type="Texture2D" path="res://maps/training/tex/osb_n.webp" id="6_vjvvk"]
+
+[resource]
+resource_name = "arch_osb"
+render_priority = 0
+shader = ExtResource("1_jmwi2")
+shader_parameter/tex_c = ExtResource("5_4xfqw")
+shader_parameter/tex_n = ExtResource("6_vjvvk")
+shader_parameter/mask_macro = ExtResource("3_lcf4c")
+shader_parameter/mask_wear = ExtResource("4_hxbgk")
+shader_parameter/mask_detail = ExtResource("2_b6mkk")
+shader_parameter/tile = Vector2(2.5, 2.5)
+shader_parameter/tint = Color(1, 0.97, 0.92, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = 1.1
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = 0.05
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/shift_tiling = false
+shader_parameter/turn = null
+shader_parameter/anisotropy = null
+shader_parameter/sheen = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.14
+shader_parameter/macro_rough = 0.08
+shader_parameter/macro_tint = null
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.12
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.45
+shader_parameter/grime_height = 0.5
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.15
+shader_parameter/dust_color = null
+shader_parameter/hands = 0.35
+shader_parameter/streaks = null
+shader_parameter/scratches = 0.25
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+shader_parameter/band_height = null
+shader_parameter/band_tint = null
+shader_parameter/band_line = null
+shader_parameter/band_line_tint = null
+shader_parameter/band_gloss = null
