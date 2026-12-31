@@ -62,7 +62,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/vault_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/vault_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -84,7 +84,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/object/drawer_close_*.wav; game/assets/audio/object/drawer_open_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/object/drawer_close_*.wav; game/assets/audio/object/drawer_open_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -95,7 +95,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/foley/cloth_far_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/cloth_light_*.wav; game/assets/audio/foley/draw_*.wav; game/assets/audio/foley/gear_far_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/pickup_*.wav; game/assets/audio/foley/pin_*.wav; game/assets/audio/foley/pouch_*.wav; game/assets/audio/foley/rattle_*.wav; game/assets/audio/foley/tear_*.wav; game/assets/audio/foley/throw_*.wav; game/assets/audio/foley/vault_*.wav; game/assets/audio/foley/wrap_*.wav; game/assets/audio/object/curtain_*.wav; game/assets/audio/object/curtain_brush_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/foley/cloth_far_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/cloth_light_*.wav; game/assets/audio/foley/draw_*.wav; game/assets/audio/foley/gear_far_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/pickup_*.wav; game/assets/audio/foley/pin_*.wav; game/assets/audio/foley/pouch_*.wav; game/assets/audio/foley/rattle_*.wav; game/assets/audio/foley/tear_*.wav; game/assets/audio/foley/throw_*.wav; game/assets/audio/foley/vault_*.wav; game/assets/audio/foley/wrap_*.wav; game/assets/audio/object/curtain_*.wav; game/assets/audio/object/curtain_brush_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -117,7 +117,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/foley/cloth_far_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/cloth_light_*.wav; game/assets/audio/foley/draw_*.wav; game/assets/audio/foley/gear_far_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/pickup_*.wav; game/assets/audio/foley/pin_*.wav; game/assets/audio/foley/pouch_*.wav; game/assets/audio/foley/rattle_*.wav; game/assets/audio/foley/tear_*.wav; game/assets/audio/foley/throw_*.wav; game/assets/audio/foley/vault_*.wav; game/assets/audio/foley/wrap_*.wav; game/assets/audio/object/curtain_brush_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/foley/cloth_far_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/cloth_light_*.wav; game/assets/audio/foley/draw_*.wav; game/assets/audio/foley/gear_far_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/pickup_*.wav; game/assets/audio/foley/pin_*.wav; game/assets/audio/foley/pouch_*.wav; game/assets/audio/foley/rattle_*.wav; game/assets/audio/foley/tear_*.wav; game/assets/audio/foley/throw_*.wav; game/assets/audio/foley/vault_*.wav; game/assets/audio/foley/wrap_*.wav; game/assets/audio/object/curtain_brush_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -150,7 +150,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/object/drawer_open_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/object/drawer_open_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -161,7 +161,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/object/drawer_close_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/object/drawer_close_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -304,7 +304,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/object/drawer_close_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/object/drawer_close_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -337,7 +337,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/object/drawer_close_*.wav; game/assets/audio/object/drawer_open_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/object/drawer_close_*.wav; game/assets/audio/object/drawer_open_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -1107,7 +1107,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/object/knock_wood_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/object/knock_wood_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -1305,7 +1305,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/impact/wood_*.wav; game/assets/audio/object/knock_wood_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/impact/wood_*.wav; game/assets/audio/object/knock_wood_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -1316,7 +1316,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/impact/plastic_*.wav; game/assets/audio/impact/wood_*.wav; game/assets/audio/object/knock_plastic_*.wav; game/assets/audio/object/knock_wood_*.wav; game/assets/audio/object/switch_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/impact/plastic_*.wav; game/assets/audio/impact/wood_*.wav; game/assets/audio/object/knock_plastic_*.wav; game/assets/audio/object/knock_wood_*.wav; game/assets/audio/object/switch_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -1536,7 +1536,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/impact/wood_*.wav; game/assets/audio/object/decoy_*.wav; game/assets/audio/object/knock_wood_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/impact/wood_*.wav; game/assets/audio/object/decoy_*.wav; game/assets/audio/object/knock_wood_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -1624,7 +1624,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/foley/cloth_far_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/cloth_light_*.wav; game/assets/audio/foley/draw_*.wav; game/assets/audio/foley/gear_far_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/pickup_*.wav; game/assets/audio/foley/pin_*.wav; game/assets/audio/foley/pouch_*.wav; game/assets/audio/foley/rattle_*.wav; game/assets/audio/foley/tear_*.wav; game/assets/audio/foley/throw_*.wav; game/assets/audio/foley/vault_*.wav; game/assets/audio/foley/wrap_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/foley/cloth_far_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/cloth_light_*.wav; game/assets/audio/foley/draw_*.wav; game/assets/audio/foley/gear_far_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/pickup_*.wav; game/assets/audio/foley/pin_*.wav; game/assets/audio/foley/pouch_*.wav; game/assets/audio/foley/rattle_*.wav; game/assets/audio/foley/tear_*.wav; game/assets/audio/foley/throw_*.wav; game/assets/audio/foley/vault_*.wav; game/assets/audio/foley/wrap_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -1756,7 +1756,7 @@
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
   "attribution": "",
   "modifications": "cut, resampled to 48 kHz, filtered, layered and level-matched by source/audio/build_*.py",
-  "project_path": "game/assets/audio/foley/cloth_far_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/cloth_light_*.wav; game/assets/audio/foley/draw_*.wav; game/assets/audio/foley/gear_far_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/pickup_*.wav; game/assets/audio/foley/pin_*.wav; game/assets/audio/foley/pouch_*.wav; game/assets/audio/foley/rattle_*.wav; game/assets/audio/foley/tear_*.wav; game/assets/audio/foley/throw_*.wav; game/assets/audio/foley/vault_*.wav; game/assets/audio/foley/wrap_*.wav",
+  "project_path": "game/assets/audio/foley/chair_*.wav; game/assets/audio/foley/cloth_far_*.wav; game/assets/audio/foley/cloth_heavy_*.wav; game/assets/audio/foley/cloth_light_*.wav; game/assets/audio/foley/draw_*.wav; game/assets/audio/foley/gear_far_*.wav; game/assets/audio/foley/holster_*.wav; game/assets/audio/foley/pickup_*.wav; game/assets/audio/foley/pin_*.wav; game/assets/audio/foley/pouch_*.wav; game/assets/audio/foley/rattle_*.wav; game/assets/audio/foley/tear_*.wav; game/assets/audio/foley/throw_*.wav; game/assets/audio/foley/vault_*.wav; game/assets/audio/foley/wrap_*.wav",
   "via": "FSD50K, Zenodo record 4060432"
  },
  {
@@ -2423,6 +2423,6 @@
   "license": "made for this project",
   "attribution": "",
   "modifications": "",
-  "project_path": "game/assets/audio/ambience/ballast_tick_*.wav; game/assets/audio/ambience/fridge_click_*.wav; game/assets/audio/ambience/glass_resonance_*.wav; game/assets/audio/ambience/glass_tick_*.wav; game/assets/audio/ambience/loop_ballast_*.wav; game/assets/audio/ambience/loop_fire_*.ogg; game/assets/audio/ambience/loop_printer_*.wav; game/assets/audio/ambience/loop_pump_*.wav; game/assets/audio/ambience/timber_*.wav; game/assets/audio/ambience/tone_empty_*.wav; game/assets/audio/ambience/tone_soft_*.wav; game/assets/audio/ambience/vent_tick_*.wav; game/assets/audio/casing/hull_hard_*.wav; game/assets/audio/casing/hull_soft_*.wav; game/assets/audio/impact/carpet_*.wav; game/assets/audio/impact/crack_*.wav; game/assets/audio/impact/paper_*.wav; game/assets/audio/impact/soil_*.wav; game/assets/audio/impact/whizz_*.wav; game/assets/audio/music/failure_*.ogg; game/assets/audio/music/menu_*.wav; game/assets/audio/music/success_*.ogg; game/assets/audio/object/knock_glass_*.wav; game/assets/audio/object/knock_paper_*.wav; game/assets/audio/ui/back_*.wav; game/assets/audio/ui/error_*.wav; game/assets/audio/ui/move_*.wav; game/assets/audio/ui/select_*.wav; game/assets/audio/ui/start_*.wav; game/assets/audio/ui/tick_*.wav; game/assets/audio/voice/heartbeat_*.wav; game/assets/audio/voice/signal_*.wav; game/assets/audio/voice/tinnitus_*.wav"
+  "project_path": "game/assets/audio/ambience/ballast_tick_*.wav; game/assets/audio/ambience/fridge_click_*.wav; game/assets/audio/ambience/glass_resonance_*.wav; game/assets/audio/ambience/glass_tick_*.wav; game/assets/audio/ambience/loop_ballast_*.wav; game/assets/audio/ambience/loop_fire_*.ogg; game/assets/audio/ambience/loop_printer_*.wav; game/assets/audio/ambience/loop_pump_*.wav; game/assets/audio/ambience/timber_*.wav; game/assets/audio/ambience/tone_empty_*.wav; game/assets/audio/ambience/tone_soft_*.wav; game/assets/audio/ambience/vent_tick_*.wav; game/assets/audio/casing/hull_hard_*.wav; game/assets/audio/casing/hull_soft_*.wav; game/assets/audio/impact/carpet_*.wav; game/assets/audio/impact/crack_*.wav; game/assets/audio/impact/paper_*.wav; game/assets/audio/impact/soil_*.wav; game/assets/audio/impact/whizz_*.wav; game/assets/audio/music/failure_*.ogg; game/assets/audio/music/menu_*.wav; game/assets/audio/music/success_*.ogg; game/assets/audio/object/knock_glass_*.wav; game/assets/audio/object/knock_paper_*.wav; game/assets/audio/object/phone_buzz_*.wav; game/assets/audio/ui/back_*.wav; game/assets/audio/ui/error_*.wav; game/assets/audio/ui/move_*.wav; game/assets/audio/ui/select_*.wav; game/assets/audio/ui/start_*.wav; game/assets/audio/ui/tick_*.wav; game/assets/audio/voice/heartbeat_*.wav; game/assets/audio/voice/signal_*.wav; game/assets/audio/voice/tinnitus_*.wav"
  }
 ]

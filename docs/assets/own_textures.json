@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Decals: bullet marks, cracks, leaks, puddles, tape, foot and tyre marks",
+  "creator": "DEAD ANGLE",
+  "source_url": "",
+  "license": "Made for this project",
+  "attribution": "",
+  "modifications": "drawn by source/textures/decals.py and fx_decals.py",
+  "project_path": "game/assets/textures/decals/"
+ },
+ {
+  "name": "Own surface textures and masks (carpet_loop, glaze, mask_*, mineral_fibre, paint_*, paper, plaster_fine, steel_brush, stoneware, zinc)",
+  "creator": "DEAD ANGLE",
+  "source_url": "",
+  "license": "Made for this project",
+  "attribution": "",
+  "modifications": "computed by the scripts in source/textures",
+  "project_path": "game/assets/textures/surf/"
+ },
+ {
+  "name": "Textures of smoke, sparks, dust, glass and doors",
+  "creator": "DEAD ANGLE",
+  "source_url": "",
+  "license": "Made for this project",
+  "attribution": "",
+  "modifications": "computed by source/textures/fx_sprites.py and fx_hardware.py",
+  "project_path": "game/fx/tex/, game/interact/tex/"
+ },
+ {
+  "name": "Pictures of the security cameras in LEVEL 38",
+  "creator": "DEAD ANGLE",
+  "source_url": "",
+  "license": "Made for this project",
+  "attribution": "",
+  "modifications": "renderings of the game's own rooms",
+  "project_path": "source/props/level38/cam_*.jpg, tile_*.jpg"
+ },
+ {
+  "name": "Materials, skies and shaders",
+  "creator": "DEAD ANGLE",
+  "source_url": "",
+  "license": "Made for this project",
+  "attribution": "",
+  "modifications": "written for this project",
+  "project_path": "game/materials/, game/shaders/"
+ }
+]

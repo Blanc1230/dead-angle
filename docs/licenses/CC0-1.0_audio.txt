@@ -133,3 +133,9 @@ express Statement of Purpose.
  d. Affirmer understands and acknowledges that Creative Commons is not a
     party to this document and has no duty or obligation with respect to
     this CC0 or use of the Work.
+
+Metadata of the recordings
+--------------------------
+Titles, uploaders and descriptions of the clips used here (source/audio/records) are an excerpt of the metadata of
+FSD50K by Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font and Xavier Serra, https://zenodo.org/record/4060432,
+licensed under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. The recordings themselves are CC0.
