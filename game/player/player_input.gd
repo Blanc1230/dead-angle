@@ -30,8 +30,10 @@ func _ready() -> void:
 func _input(e: InputEvent) -> void:
 	if not _p or not Game.is_playing(): return
 	if e is InputEventMouseMotion:
-		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED or QA.is_active(): _look += (e as InputEventMouseMotion).screen_relative / DisplayServer.screen_get_max_scale()
+		if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED or QA.is_active(): _look += (e as InputEventMouseMotion).screen_relative / Settings.mouse_scale()
 	elif e is InputEventPanGesture: _swipe -= (e as InputEventPanGesture).delta.y * SWIPE
+	elif e is InputEventMouseButton and e.pressed and not Settings.on_mac and e.button_index in [MOUSE_BUTTON_WHEEL_UP, MOUSE_BUTTON_WHEEL_DOWN] and (e as InputEventMouseButton).factor < 1.0:
+		_swipe += (e as InputEventMouseButton).factor * (1.0 if e.button_index == MOUSE_BUTTON_WHEEL_UP else -1.0)      # the touchpad of a Windows laptop turns the wheel in many small steps
 	elif e is InputEventMouseButton and e.pressed:
 		if e.button_index == MOUSE_BUTTON_WHEEL_UP: _notches += maxf((e as InputEventMouseButton).factor, 0.25)
 		elif e.button_index == MOUSE_BUTTON_WHEEL_DOWN: _notches -= maxf((e as InputEventMouseButton).factor, 0.25)

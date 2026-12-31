@@ -13,7 +13,7 @@ static var _overlay: ShaderMaterial
 
 func _ready() -> void:
 	focus.name = "Focus"; add_child(focus); focus.used.connect(take)
-	if _overlay == null: _overlay = ShaderMaterial.new(); _overlay.shader = load("res://shaders/fx_highlight.gdshader")
+	if _overlay == null: _overlay = ShaderMaterial.new(); _overlay.shader = load("res://shaders/fx_highlight.gdshader"); _overlay.set_shader_parameter(&"share", 1.0 if Settings.on_mac else 0.04)
 	_build(); Events.focus_changed.connect(func(i: Interactable, _p: StringName) -> void: _focused = i == focus)
 func _build() -> void: pass
 func _apply(_by: Node) -> bool: return true

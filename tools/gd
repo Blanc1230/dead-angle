@@ -11,7 +11,7 @@ simultaneous game windows, so several workers can use one project without corrup
   tools/gd run [-t SEC] -- ARGS        run the game in a window       (max 2 at once)
   tools/gd perf [-t SEC] -- ARGS       run alone, nothing else active (exclusive)
   tools/gd editor [-t SEC] -- ARGS     run the windowed editor        (exclusive; bakes)
-  tools/gd export                      build build/DEAD ANGLE.app     (exclusive, opens a window for the shader baker)
+  tools/gd export [windows]            build build/DEAD ANGLE.app, or build/windows   (exclusive, opens a window for the shader baker)
 Game user arguments go after a second "--", e.g.  tools/gd run -- -- --qa=shot --map=residence
 Exit code 124 means timeout. The full log path is printed when the output is trimmed."""
 import fcntl, os, re, shutil, signal, subprocess, sys, tempfile, time
@@ -75,7 +75,8 @@ def main():
         # The shader baker takes a third off the first start (measured 189 s -> 121 s). It is skipped silently without a
         # window, and it packs whatever an earlier export left in .godot/exported, so that goes first.
         shutil.rmtree(os.path.join(GAME, ".godot/exported"), ignore_errors=True); keep_text()
-        return execute(["--path", GAME, "--windowed", "--export-release", "macOS", os.path.join(ROOT, "build/DEAD ANGLE.app")], t, noise="is_inside_tree|scene/3d/node_3d.cpp")
+        what, to = ("Windows", "build/windows/DEAD ANGLE.exe") if rest[:1] == ["windows"] else ("macOS", "build/DEAD ANGLE.app"); os.makedirs(os.path.dirname(os.path.join(ROOT, to)), exist_ok=True)
+        return execute(["--path", GAME, "--windowed", "--export-release", what, os.path.join(ROOT, to)], t, noise="is_inside_tree|scene/3d/node_3d.cpp")
     if cmd == "editor": k = project(fcntl.LOCK_EX); return execute(["--path", GAME, "-e", *rest], t)
     if cmd == "perf": k = project(fcntl.LOCK_EX); return execute(["--path", GAME, *rest], t)
     if cmd == "check": s = slot("cpu", 6); k = project(fcntl.LOCK_SH, t > LONG); return execute(["--headless", "--path", GAME, "-s", "res://qa/check_all.gd", *rest], t)

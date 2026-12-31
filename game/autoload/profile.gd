@@ -41,6 +41,7 @@ func save() -> void:
 	f.store_string(JSON.stringify({version = 1, records = records, totals = totals, loadout = loadout, custom_difficulty = custom_difficulty, last = last}, "\t")); f.close()
 	DirAccess.rename_absolute(tmp, PATH)
 func _load() -> void:
+	if not FileAccess.file_exists(PATH) and FileAccess.file_exists(PATH + ".tmp"): DirAccess.rename_absolute(PATH + ".tmp", PATH)      # Windows deletes the old file before it moves the new one
 	if not FileAccess.file_exists(PATH): return
 	var d: Variant = JSON.parse_string(FileAccess.get_file_as_string(PATH))
 	if not d is Dictionary: push_warning("Profile unreadable, starting fresh"); DirAccess.rename_absolute(PATH, PATH + ".corrupt"); return

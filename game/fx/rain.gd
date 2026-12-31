@@ -88,12 +88,17 @@ func _quality() -> void:
 ## but Low the heavy rain had vanished (0.03 % of the pixels moved, 6 % without them). So each drop starts brighter and more solid.
 const AVERAGED_OPACITY := 1.65
 const AVERAGED_LIGHT := 5.0             ## only for what falls: a splash stays in its place long enough to be seen
-func _averaged() -> bool: return Settings.get_value(&"graphics/upscaler") in ["metalfx_temporal", "fsr2"] or Settings.get_value(&"graphics/aa") == "taa"
+const FSR_OPACITY := 1.3               ## FSR 2 shows transparent things of the newest picture at full strength and needs far less
+const FSR_LIGHT := 2.2
+func _boost() -> Vector2:
+	var u: String = Settings.get_value(&"graphics/upscaler")
+	if u == "fsr2": return Vector2(FSR_OPACITY, FSR_LIGHT)
+	return Vector2(AVERAGED_OPACITY, AVERAGED_LIGHT) if u == "metalfx_temporal" or Settings.get_value(&"graphics/aa") == "taa" else Vector2.ONE
 func set_intensity(v: float) -> void:
 	intensity = clampf(v, 0.0, 1.0)
 	for m in wet_materials: m.set_shader_parameter(&"rain", intensity)
 	if _drops == null: return
-	var more := _averaged(); var solid := AVERAGED_OPACITY if more else 1.0; var light := ambient * (AVERAGED_LIGHT if more else 1.0); light.a = 1.0
+	var more := _boost(); var solid := more.x; var light := ambient * more.y; light.a = 1.0
 	(_drops.material_override as ShaderMaterial).set_shader_parameter(&"opacity", 0.60 * solid * lerpf(0.5, 1.0, intensity)); (_sheets.material_override as ShaderMaterial).set_shader_parameter(&"opacity", 0.30 * lerpf(1.0, solid, 0.7) * intensity)
 	(_drops.material_override as ShaderMaterial).set_shader_parameter(&"ambient", light)
 	_quality()

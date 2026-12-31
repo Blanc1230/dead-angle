@@ -179,6 +179,7 @@ SCRIPTS = [("ai", "behaviour", "ai_behaviour_test"), ("ai", "perception", "ai_pe
     ("player", "mouse and trackpad", "player_mouse_test"), ("player", "interface of the player", "player_api_test"), ("player", "movement", "player_move_test"), ("player", "ledges", "player_ledge_test"),
     *[("player", f"erratic walk, {m}", "player_walk_test", f"--map={m}", "--minutes=10") for m in (MAPS + ",training").split(",")],
     *[("interface", f"walk through {w}", "ui_walk", f"--part={w}") for w in ("menus", "options", "bindings", "flow")],
+    ("interface", "a machine that is not a Mac", "ui_pc_test", "--like-pc"),
     ("interaction", "logic", "interact_logic"), ("interaction", "loose objects", "interact_props"), ("interaction", "curtains and people who leave", "interact_curtain_freed"),
     ("sound", "bank and files", "audio_validate"), ("sound", "acoustics", "audio_acoustics"), ("sound", "settings", "audio_settings"), ("sound", "load", "audio_stress"), *[("sound", f"people and hands, {w}", "audio_people", f"--only={w}") for w in ("missions", "death", "steel", "pump", "cloth", "radio", "page")], ("world", "dry rooms", "world_rain", "--map=residence")]
 SUITES = [("world", "nav", m) for m in (MAPS + ",training").split(",")] + [("mission", "rules", m) for m in MAPS.split(",")] + [("mission", "flow", "training"), ("mission", "training", "")] + [("world", "doorwalk", m, f"--shard={i}/2") for m in MAPS.split(",") for i in (1, 2)]

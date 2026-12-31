@@ -48,7 +48,8 @@ As of the preview 0.9.0 (31 December 2026). Nothing here stops a mission from be
 ## System / 系統
 
 - The app takes about 1.9 GB. Around 300 MB of that are textures in a second format which a Mac with Apple silicon does not use; the engine packs both.
-- The game is not registered with Apple. macOS therefore asks once for permission (System Settings → Privacy & Security → Open Anyway).
-- Apple silicon only, macOS 14 or newer.
+- The game is not registered with Apple or signed for Windows. macOS therefore asks once for permission (System Settings → Privacy & Security → Open Anyway), Windows shows a warning (More info → Run anyway).
+- Mac: Apple silicon only, macOS 14 or newer.
+- Windows: 64 bit only. This version has not been tested on a real Windows computer. If it fails, the file `%APPDATA%\DEAD ANGLE\logs\godot.log` tells why. Windows 版未在真正的 Windows 電腦上測試過；開不到時，請把上面這個紀錄檔傳給我們。
 - macOS stops drawing a window that is completely covered by another one. That is by design of the system; the game pauses when it loses the focus.
 - When the game closes, its log can mention a few objects that were released late. It has no effect.

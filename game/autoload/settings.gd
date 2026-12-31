@@ -80,6 +80,9 @@ const PRESETS := {
 	"high": {lines = 800, upscaler = "metalfx_temporal", textures = "high", shadows = "high", lighting = "high", reflections = "high", effects = "high", aa = "taa", ao = "high", post = "high"},
 	"ultra": {lines = 1080, upscaler = "metalfx_temporal", textures = "ultra", shadows = "ultra", lighting = "ultra", reflections = "ultra", effects = "ultra", aa = "taa", ao = "ultra", post = "high"},
 }
+## MetalFX exists only on a Mac. Everywhere else the two methods of the same kind that run on every graphics card take its place.
+const ELSEWHERE := {"metalfx_temporal": "fsr2", "metalfx_spatial": "fsr1"}
+static var on_mac := OS.get_name() == "macOS" and not "--like-pc" in OS.get_cmdline_user_args()      # the argument shows the other face of the game on a Mac
 const LEAST := 2.0 / 3.0               ## part of these lines that is left at the lowest resolution
 const PROFILES := {
 	"tactical": {motion_blur = 0.0, head_bob = 0.35, shake = 0.5, grain = 0.1, chromatic = 0.0, distortion = 0.0, vignette = 0.15, dof = 0.1, exposure_adapt = 0.4},
@@ -116,6 +119,10 @@ func get_value(key: StringName) -> Variant:
 	assert(DEFS.has(key), "Unknown setting %s" % key)
 	return _values[key]
 
+## What an option can be on this machine, and what it is as long as nobody has touched it.
+func choices(key: StringName) -> Array: return DEFS[key].o.filter(func(v: String) -> bool: return on_mac or not ELSEWHERE.has(v))
+func home(key: StringName) -> Variant: return "0" if key == &"graphics/fps_limit" and not on_mac else _sanitize(key, DEFS[key].d)      # displays of 75, 144 or 165 Hz: only vsync paces them evenly
+
 func set_value(key: StringName, value: Variant) -> void:
 	if not DEFS.has(key): push_error("Unknown setting %s" % key); return
 	var v: Variant = _sanitize(key, value)
@@ -130,7 +137,7 @@ func set_value(key: StringName, value: Variant) -> void:
 	changed.emit(key, v)
 
 func reset_to_defaults(emit := true) -> void:
-	for k: StringName in DEFS: _values[k] = DEFS[k].d
+	for k: StringName in DEFS: _values[k] = home(k)
 	_default_bindings()
 	if emit:
 		_register_actions(); apply_all()
@@ -170,7 +177,9 @@ func _fit_output() -> void:
 	if w.content_scale_mode != mode: w.content_scale_mode = mode
 
 ## Pixels of the engine for each one of the display in use: 2 on an ordinary display beside a Retina panel, otherwise 1.
-func _doubling() -> float: return DisplayServer.screen_get_max_scale() / maxf(DisplayServer.screen_get_scale(get_window().current_screen), 0.1)
+func _doubling() -> float: return DisplayServer.screen_get_max_scale() / maxf(DisplayServer.screen_get_scale(get_window().current_screen), 0.1) if on_mac else 1.0
+## macOS reports the way of the mouse in the pixels of its sharpest display, other systems in counts of the mouse.
+func mouse_scale() -> float: return DisplayServer.screen_get_max_scale() if on_mac else 1.0
 
 ## In a window below 1920 x 1080 the interface would shrink as well, to captions of 10 pixels at 1280 x 720. It keeps its size as
 ## long as the sheets have room for it, and that is the largest scale a player can choose.
@@ -198,7 +207,9 @@ func _sanitize(key: StringName, v: Variant) -> Variant:
 	match d.t:
 		"bool": return bool(v)
 		"float": return String.num(clampf(snappedf(float(v), d.step), d.min, d.max), 4).to_float()      # 0.6, not 0.6000000000000001
-		"enum": return str(v) if str(v) in d.o else d.d
+		"enum":
+			var s := str(v) if str(v) in d.o else str(d.d)
+			return s if on_mac else ELSEWHERE.get(s, s)
 	return v
 
 ## The quality measurement changes options for some seconds. The player's own choice is kept aside, so nothing of the
@@ -230,7 +241,7 @@ func _load() -> void:
 		var p := String(k).split("/")
 		if c.has_section_key(p[0], p[1]): _values[k] = _sanitize(k, c.get_value(p[0], p[1]))
 	var preset: String = _values[&"graphics/preset"]          # a newer version may define a preset differently
-	if preset != "custom": for k: String in PRESETS[preset]: if k != "lines": _values[StringName("graphics/" + k)] = PRESETS[preset][k]
+	if preset != "custom": for k: String in PRESETS[preset]: if k != "lines": _values[StringName("graphics/" + k)] = _sanitize(StringName("graphics/" + k), PRESETS[preset][k])
 	if int(c.get_value("meta", "version", 1)) < 2 and _values[&"camera/profile"] == "tactical" and _values[&"camera/dof"] == 0.0: _values[&"camera/dof"] = DEFS[&"camera/dof"].d      # in version 1 a zero left the weapon out of focus
 	for a: StringName in ACTIONS:
 		var b: Variant = c.get_value("bindings", a) if c.has_section_key("bindings", a) else null
@@ -345,8 +356,9 @@ func _apply_resolution() -> void:
 	var r: String = get_value(&"graphics/resolution")
 	var s := DisplayServer.screen_get_usable_rect()
 	var want := s.size * 3 / 4 if r == "native" else Vector2i(Vector2(r.get_slice("x", 0).to_int(), r.get_slice("x", 1).to_int()) * _doubling())
-	want = want.min(s.size)
-	DisplayServer.window_set_size(want); DisplayServer.window_set_position(s.position + (s.size - want) / 2)
+	var edge := Vector2i.ZERO if on_mac else (DisplayServer.window_get_size_with_decorations() - DisplayServer.window_get_size()).maxi(0)      # Windows places the inner area; the title bar comes on top
+	want = want.min(s.size - edge)
+	DisplayServer.window_set_size(want); DisplayServer.window_set_position(s.position + (s.size - edge - want) / 2 + Vector2i(edge.x / 2, edge.y - edge.x / 2))
 
 func apply_scale() -> void:
 	## Internal 3D resolution = chosen resolution x render scale. In full screen the window always
@@ -355,7 +367,6 @@ func apply_scale() -> void:
 	var vp := get_viewport(); var scale := clampf(float(get_value(&"graphics/render_scale")) * _target_lines() / maxf(output_size().y, 1.0), 0.2, 1.0)
 	var mode: String = get_value(&"graphics/upscaler"); var taa: bool = get_value(&"graphics/aa") == "taa"
 	var m: int = {"bilinear": Viewport.SCALING_3D_MODE_BILINEAR, "fsr1": Viewport.SCALING_3D_MODE_FSR, "fsr2": Viewport.SCALING_3D_MODE_FSR2, "metalfx_spatial": Viewport.SCALING_3D_MODE_METALFX_SPATIAL, "metalfx_temporal": Viewport.SCALING_3D_MODE_METALFX_TEMPORAL}[mode]
-	if OS.get_name() != "macOS" and mode.begins_with("metalfx"): m = Viewport.SCALING_3D_MODE_FSR2
 	if m == Viewport.SCALING_3D_MODE_METALFX_TEMPORAL and scale < 0.32: m = Viewport.SCALING_3D_MODE_METALFX_SPATIAL
 	if m == Viewport.SCALING_3D_MODE_METALFX_TEMPORAL: scale = maxf(scale, 0.34)   # it enlarges three times at most; where clearly more is needed the spatial one takes over, which is also faster
 	vp.scaling_3d_mode = m as Viewport.Scaling3DMode; vp.scaling_3d_scale = scale

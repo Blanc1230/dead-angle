@@ -19,6 +19,7 @@ var screen: UiScreen
 var screen_id: StringName = &""
 var dialog: UiDialog
 var _quitting: UiDialog                ## the question of _ask_to_quit
+var _asked_at := 0                    ## when it was asked, ms
 var stack: Array[StringName] = []
 var states := {}                       ## screen id -> Dictionary kept while the program runs
 var last_page_width := 0.0
@@ -149,7 +150,10 @@ func _unhandled_input(e: InputEvent) -> void:
 
 ## Cmd+Q, the close button or the system want to end a running mission; Q is a key for leaning. A second request means it.
 func _ask_to_quit() -> void:
-	if dialog and dialog == _quitting: Game.quit(); return
+	if dialog and dialog == _quitting:
+		if Settings.on_mac or Time.get_ticks_msec() - _asked_at > 1500: Game.quit()      # Windows sends one press of Alt+F4 twice
+		return
+	_asked_at = Time.get_ticks_msec()
 	if Game.state == Game.State.PLAYING: Game.set_state(Game.State.PAUSED)
 	_quitting = ask(&"QUIT_TITLE", tr(&"QUIT_BODY_MISSION") + "\n" + tr(&"RESULT_TRAINING" if Game.config.training else &"ABORT_BODY"), [&"QUIT_CONFIRM", &"UI_STAY"], func(i: int) -> void: if i == 0: Game.quit())
 

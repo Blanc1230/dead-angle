@@ -109,6 +109,7 @@ SCORE_DAMAGE,Damage avoided,避免受傷
 SCORE_NOISE,Loud moments,暴露聲響
 SCORE_DIFFICULTY,Difficulty factor,難度係數
 LOAD_FIRST_NOTE,Your Mac compiles the materials once after an installation. This takes a minute or two.,安裝後，這台 Mac 需要編譯一次材質，大約需要一兩分鐘。
+LOAD_FIRST_NOTE_PC,Your computer compiles the materials once after an installation. This takes a few minutes.,安裝後，這台電腦需要編譯一次材質，大約需要幾分鐘。
 LOAD_WARM,"Checking weapons, glass and light",正在檢查武器、玻璃與光線
 LOAD_FIRST_COUNT,First start: preparing materials {n} of {m},第一次啟動：正在準備材質 {n}／{m}
 LOAD_FIRST_MISSION,"First start: preparing materials {n} of {m}. Once only, it takes about a minute",第一次啟動：正在準備材質 {n}／{m}，僅此一次，約需一分鐘

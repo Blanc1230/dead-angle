@@ -360,6 +360,7 @@ SET_GRAPHICS_RENDER_SCALE,Render scale,算繪比例
 SETD_GRAPHICS_RENDER_SCALE,Share of the resolution that is really computed. The strongest lever for speed.,實際運算的解析度比例，對效能影響最大。
 SET_GRAPHICS_UPSCALER,Upscaling,升頻方式
 SETD_GRAPHICS_UPSCALER,"Reconstructs the full picture from the smaller one. MetalFX Temporal looks best on Apple chips. It enlarges three times at most, beyond that MetalFX Spatial takes over.",由較小的畫面重建完整影像。在 Apple 晶片上，MetalFX 時序升頻效果最好；它最多放大三倍，超過時改用空間升頻。
+SETD_GRAPHICS_UPSCALER_PC,"Reconstructs the full picture from the smaller one. FSR 2 looks best and smooths edges by itself. FSR 1 is faster.",由較小的畫面重建完整影像。FSR 2 的畫質最好，並會自行平滑邊緣；FSR 1 較快。
 SET_GRAPHICS_VSYNC,Vertical sync,垂直同步
 SETD_GRAPHICS_VSYNC,Prevents tearing. Switching it off lowers the delay.,避免畫面撕裂；關閉可降低延遲。
 SET_GRAPHICS_FPS_LIMIT,Frame limit,幀率上限
@@ -519,9 +520,12 @@ OPT_PROTAN,Protanopia,紅色弱
 OPT_TRITAN,Tritanopia,藍黃色弱
 # benchmark,,
 BENCH_OPEN,Measure this Mac,測試這台 Mac
+BENCH_OPEN_PC,Measure this computer,測試這台電腦
 BENCH_OPEN_DESC,"Runs all four presets in a real level and proposes one. Takes about 20 seconds, the first time about two minutes.",在實際關卡中測試四種畫質並提出建議，約需 20 秒；第一次約需兩分鐘。
+BENCH_OPEN_DESC_PC,"Runs all four presets in a real level and proposes one. Takes about 20 seconds, the first time some minutes.",在實際關卡中測試四種畫質並提出建議，約需 20 秒；第一次可能需要幾分鐘。
 BENCH_OFFER_TITLE,Find the right picture quality?,要找出合適的畫質嗎？
 BENCH_OFFER_BODY,"A measurement in a real level proposes a preset for this Mac. The first one takes about two minutes, later ones 20 seconds. It can be repeated at any time under Settings, Graphics.",在實際關卡中測試，為這台 Mac 建議合適的畫質。第一次約需兩分鐘，之後約 20 秒，可隨時在「設定」的「畫面」頁重測。
+BENCH_OFFER_BODY_PC,"A measurement in a real level proposes a preset for this computer. The first one can take some minutes, later ones 20 seconds. It can be repeated at any time under Settings, Graphics.",在實際關卡中測試，為這台電腦建議合適的畫質。第一次可能需要幾分鐘，之後約 20 秒，可隨時在「設定」的「畫面」頁重測。
 BENCH_RUN,Measure now,立即測試
 BENCH_SKIP,Not now,暫時不要
 BENCH_TITLE,Quality measurement,畫質測試
@@ -531,6 +535,7 @@ BENCH_PREPARING,"First start: preparing the materials, {n} %",第一次啟動：
 BENCH_MEASURING,Measuring: {preset},測試中：{preset}
 BENCH_ROW,{fps} fps   1 % low {low}   {ms} ms,{fps} fps   最低 1 % {low}   {ms} ms
 BENCH_RESULT,"Recommended: {preset}, held at {cap} frames per second. Measured without a limit: {fps}.",建議使用：{preset}，並固定在每秒 {cap} 幀。不設上限時的實測平均為 {fps} 幀。
+BENCH_RESULT_PC,"Recommended: {preset}. Measured without a limit: {fps} frames per second.",建議使用：{preset}。不設上限時的實測平均為每秒 {fps} 幀。
 BENCH_APPLY,Use this preset,套用建議
 BENCH_AGAIN,Measure again,重新測試
 BENCH_KEEP,Keep the current setting,維持目前設定

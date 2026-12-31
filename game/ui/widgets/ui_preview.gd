@@ -107,7 +107,7 @@ func _input(e: InputEvent) -> void:
 	if _mode != "turn" or _plan == null or not (e is InputEventMouseMotion): return
 	var m := e as InputEventMouseMotion; var k: float = PlayerInput.RADIANS_PER_COUNT * Settings.get_value(&"controls/sensitivity")
 	if _key == &"controls/ads_sensitivity": k *= Settings.get_value(&"controls/ads_sensitivity")
-	_plan.steer_by(m.screen_relative.x / DisplayServer.screen_get_max_scale() * k, Settings.get_value(&"controls/smoothing"))
+	_plan.steer_by(m.screen_relative.x / Settings.mouse_scale() * k, Settings.get_value(&"controls/smoothing"))
 
 func _draw() -> void:
 	if _mode in ["turn", "plan", "audio"]: draw_rect(Rect2(Vector2.ZERO, size), UiStyle.bg)

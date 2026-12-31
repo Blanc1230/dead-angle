@@ -63,10 +63,10 @@ func _command(key: StringName, note: StringName, run: Callable, off := false) ->
 
 func _option(key: StringName) -> void:
 	var d: Dictionary = Settings.DEFS[key]; var o := UiOption.new(); var id := String(key).replace("/", "_").to_upper()
-	o.key = key; o.name_key = StringName("SET_" + id); o.kind = d.t; o.home = d.d; o.value = Settings.get_value(key)
+	o.key = key; o.name_key = StringName("SET_" + id); o.kind = d.t; o.home = Settings.home(key); o.value = Settings.get_value(key)
 	if d.t == "float": o.lo = d.min; o.hi = d.max; o.step = d.step; o.format = UiValues.text.bind(key)
-	elif d.t == "enum": o.options = d.o; o.labels = d.o.map(func(v: String) -> String: return UiValues.text(v, key))
-	o.focus_entered.connect(func() -> void: _preview.show_key(key); _explain(o.name_key, _note(key, id), tr(&"UI_DEFAULT").format({v = UiValues.text(d.d, key)})))
+	elif d.t == "enum": o.options = Settings.choices(key); o.labels = o.options.map(func(v: String) -> String: return UiValues.text(v, key))
+	o.focus_entered.connect(func() -> void: _preview.show_key(key); _explain(o.name_key, _note(key, id), tr(&"UI_DEFAULT").format({v = UiValues.text(Settings.home(key), key)})))
 	var late := key == &"access/ui_scale"          # a new scale rebuilds the sheet, so it waits for the release
 	(o.committed if late else o.edited).connect(func(v: Variant) -> void: Settings.set_value(key, v); _save_in = 0.4; _preview.show_change(key))
 	_rows[key] = o; _list.add_child(o)
@@ -102,8 +102,8 @@ func _reset_tab() -> void:
 	ui.ask(&"UI_RESET_TAB", tr(&"UI_RESET_TAB_BODY").format({tab = tr(StringName("TAB_" + String(_tab).to_upper()))}), [&"UI_RESET", &"UI_CANCEL"], func(i: int) -> void:
 		if i != 0: return
 		var last: Array[StringName] = [&"graphics/preset", &"camera/profile"]          # these overwrite others, so they come at the end
-		for k: StringName in _rows: if Settings.DEFS.has(k) and not k in last: Settings.set_value(k, Settings.DEFS[k].d)
-		for k in last: if _rows.has(k): Settings.set_value(k, Settings.DEFS[k].d)
+		for k: StringName in _rows: if Settings.DEFS.has(k) and not k in last: Settings.set_value(k, Settings.home(k))
+		for k in last: if _rows.has(k): Settings.set_value(k, Settings.home(k))
 		if _tab == &"controls": _reset_bindings()
 		Settings.save())
 

@@ -142,7 +142,7 @@ func _finished() -> void:
 	var c := UiItem.make(&"BENCH_KEEP", UiItem.Look.PLAIN, &"Item", 46.0); c.trailing = tr(StringName("OPT_" + current.to_upper())); c.pressed.connect(func() -> void: ui.back()); _buttons.add_child(c); a.grab_focus()
 
 ## A steady rate feels better than a high one that wavers: 120 only when the display and the margin allow it.
-func _cap() -> String: return "120" if DisplayServer.screen_get_refresh_rate() > 100.0 and _results[_best].median_ms * MARGIN <= 1000.0 / 120.0 else "60"
+func _cap() -> String: return "0" if not Settings.on_mac else "120" if DisplayServer.screen_get_refresh_rate() > 100.0 and _results[_best].median_ms * MARGIN <= 1000.0 / 120.0 else "60"
 
 func leave() -> void:
 	if not _running: return

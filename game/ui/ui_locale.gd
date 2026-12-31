@@ -7,12 +7,13 @@ const LOCALES: Array[String] = ["en", "zh_TW"]
 static var keys := {}                 ## key -> fragment that defined it
 static var problems := PackedStringArray()
 static var _loaded := false
+static var _pc := {}                  ## key -> texts that replace it on every machine that is not a Mac, from rows called KEY_PC
 
 static func ensure() -> void:
 	if not _loaded: reload()
 
 static func reload() -> void:
-	_loaded = true; keys.clear(); problems.clear()
+	_loaded = true; keys.clear(); problems.clear(); _pc.clear()
 	var out: Array[Translation] = []
 	for l in LOCALES:
 		var t := Translation.new(); t.locale = l; out.append(t)
@@ -25,6 +26,7 @@ static func reload() -> void:
 			var t := load(DIR.path_join(n)) as Translation
 			if t: TranslationServer.add_translation(t)
 			else: problems.append("%s could not be loaded" % n)
+	if not Settings.on_mac: for k: String in _pc: for i in out.size(): out[i].add_message(k, _pc[k][i])
 	for t in out:
 		if t.get_message_count() > 0: TranslationServer.add_translation(t)
 	for p in problems: push_warning("Locale: " + p)
@@ -45,3 +47,4 @@ static func _read(file: String, out: Array[Translation]) -> void:
 			var text := row[col[i]] if col[i] < row.size() else ""
 			if text == "": problems.append("%s: %s has no %s text" % [file, key, LOCALES[i]]); text = key
 			out[i].add_message(key, text.c_unescape())
+			if key.ends_with("_PC"): _pc.get_or_add(key.trim_suffix("_PC"), []).append(text.c_unescape())

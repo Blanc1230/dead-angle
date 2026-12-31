@@ -10,12 +10,27 @@
 
 ## 下載與開啟
 
-**只適用於 Apple 晶片的 Mac（M1 或更新），macOS 14 或以上。** 沒有 Windows 版。
+到 [Releases](../../releases/latest) 下載你電腦用的檔案：
 
-1. 到 [Releases](../../releases/latest) 下載 `DEAD-ANGLE-0.9.0-mac.zip`，按兩下解壓。
-2. 按兩下 `DEAD ANGLE`。macOS 會說無法驗證開發者，因為這個遊戲沒有向 Apple 付費登記。先按「完成」。
-3. 打開「系統設定」→「隱私權與安全性」（香港版叫「私隱與保安」），向下捲動，按「強制打開」（香港版「強制開啟」），再確認一次。之後按兩下就可以開。
-4. **第一次啟動要準備畫面資料，可能要等一至數分鐘**，請不要強制結束。之後就快了。
+| 電腦 | 檔案 |
+|---|---|
+| **Mac**：Apple 晶片（M1 或更新），macOS 14 或以上 | `DEAD-ANGLE-0.9.0-mac.zip` |
+| **Windows** 10 或 11，64 位元，最好有獨立顯示卡 | `DEAD-ANGLE-0.9.0-windows.zip` |
+
+**Windows 版未在真正的 Windows 電腦上測試過。** 遊戲是在 Mac 上製作的，Windows 版只用模擬方法檢查過。開不到或畫面有錯，請在 [Issues](../../issues) 告訴我們。
+
+**Mac：**
+
+1. 按兩下解壓，再按兩下 `DEAD ANGLE`。macOS 會說無法驗證開發者，因為這個遊戲沒有向 Apple 付費登記。先按「完成」。
+2. 打開「系統設定」→「隱私權與安全性」（香港版叫「私隱與保安」），向下捲動，按「強制打開」（香港版「強制開啟」），再確認一次。之後按兩下就可以開。
+
+**Windows：**
+
+1. 先把整個 zip 解壓縮，`DEAD ANGLE.exe` 和 `DEAD ANGLE.pck` 要放在同一個資料夾。
+2. 按兩下 `DEAD ANGLE.exe`。出現「Windows 已保護您的電腦」時，按「其他資訊」，再按「仍要執行」，因為這個遊戲沒有付費簽署。
+3. 連按五次 Shift 時，Windows 會問要不要開「相黏鍵」。在那個視窗關掉這個快速鍵，或者在遊戲設定裡把「快速移動」改成別的鍵。結束遊戲用主選單或 Alt + F4。
+
+**第一次啟動要準備畫面資料，可能要等一至數分鐘**，請不要強制結束。之後就快了。
 
 建議先玩「訓練」，學會全部操作。速度不夠時，在「設定 → 畫面」選「中」或「低」。
 
@@ -61,12 +76,12 @@
 
 A slow, tense, realistic indoor shooter for one player. Three buildings, three kinds of mission, five difficulties, five invented weapons, English and Traditional Chinese. **This is an unfinished preview (0.9.0).** It can be played from start to end, with rough edges.
 
-**Macs with Apple silicon only (M1 or newer), macOS 14 or later.** There is no Windows version.
+Download the file for your computer from [Releases](../../releases/latest):
 
-1. Download `DEAD-ANGLE-0.9.0-mac.zip` from [Releases](../../releases/latest) and unpack it.
-2. Double-click `DEAD ANGLE`. macOS says that it cannot verify the developer, because the game is not registered with Apple. Choose *Done*.
-3. Open *System Settings → Privacy & Security*, scroll down, click *Open Anyway* and confirm. From then on a double-click is enough.
-4. **The first start prepares the graphics and can take from one to several minutes.** Please do not force it to quit. Later starts are quick.
+- **Mac** with Apple silicon (M1 or newer), macOS 14 or later: `DEAD-ANGLE-0.9.0-mac.zip`. Unpack it and double-click `DEAD ANGLE`. macOS says that it cannot verify the developer, because the game is not registered with Apple. Choose *Done*, open *System Settings → Privacy & Security*, scroll down, click *Open Anyway* and confirm. From then on a double-click is enough.
+- **Windows** 10 or 11, 64 bit, preferably with a separate graphics card: `DEAD-ANGLE-0.9.0-windows.zip`. Unpack the whole zip, then start `DEAD ANGLE.exe`. If *Windows protected your PC* appears, choose *More info*, then *Run anyway*. Pressing Shift five times opens the Windows question about Sticky Keys; switch that shortcut off there, or put moving fast on another key. **This version has not been tested on a real Windows computer**; please report problems under [Issues](../../issues).
+
+**The first start prepares the graphics and can take from one to several minutes.** Please do not force it to quit. Later starts are quick.
 
 Start with *Training*. If the game is slow, choose *Medium* or *Low* under *Settings → Graphics*. [All keys](docs/manual/CONTROLS.md), [graphics guide](docs/GRAPHICS_GUIDE.md), [known issues](docs/KNOWN_ISSUES.md).
 

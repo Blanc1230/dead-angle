@@ -89,7 +89,8 @@ func _on_setting(_k: StringName, _v: Variant) -> void:
 	var calm: bool = Settings.get_value(&"access/reduced_motion")
 	motion.motion_scale = 0.4 if calm else 1.0
 	motion.shake = float(Settings.get_value(&"camera/shake")) * (0.2 if calm else 1.0)
-	_near_focus = 0.0 if Settings.get_value(&"graphics/post") == "off" else clampf(float(Settings.get_value(&"camera/dof")) / CameraFx.NEAR_ONLY, 0.0, 1.0)
+	var raw: bool = not Settings.on_mac and Settings.get_value(&"graphics/upscaler") == "fsr2"      # FSR 2 stops smoothing whatever this pass touches
+	_near_focus = 0.0 if raw or Settings.get_value(&"graphics/post") == "off" else clampf(float(Settings.get_value(&"camera/dof")) / CameraFx.NEAR_ONLY, 0.0, 1.0)
 	var bob: float = Settings.get_value(&"camera/head_bob"); motion.bob_scale = bob / 0.35 * 0.795 if bob < 0.35 else lerpf(0.795, 1.25, (bob - 0.35) / 0.65)
 
 # ------------------------------------------------------------------ public API
