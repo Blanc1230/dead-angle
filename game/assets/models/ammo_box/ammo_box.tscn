@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ammo_box/ammo_box.res" id="1_24n0t"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_umftf"]
+size = Vector3(0.30999434, 0.217, 0.161)
+
+[node name="ammo_box" type="Node3D" unique_id=176808469]
+metadata/size = Vector3(0.31, 0.217, 0.161)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1654
+metadata/gi = "dynamic"
+metadata/description = "steel ammunition box, olive, stencilled"
+metadata/movable = true
+metadata/mass = 7.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=839094287]
+gi_mode = 2
+mesh = ExtResource("1_24n0t")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=9888131]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1859861712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1085, 0)
+shape = SubResource("BoxShape3D_umftf")

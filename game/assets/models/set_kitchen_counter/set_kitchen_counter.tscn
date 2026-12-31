@@ -1,0 +1,121 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/kitchen_wall_run/kitchen_wall_run.tscn" id="1_k5plh"]
+[ext_resource type="PackedScene" path="res://assets/models/coffee_machine/coffee_machine.tscn" id="2_gb7jv"]
+[ext_resource type="PackedScene" path="res://assets/models/kettle/kettle.tscn" id="3_2uw7p"]
+[ext_resource type="PackedScene" path="res://assets/models/plate_stack/plate_stack.tscn" id="4_tx71s"]
+[ext_resource type="PackedScene" path="res://assets/models/fruit_bowl/fruit_bowl.tscn" id="5_j0eqi"]
+[ext_resource type="PackedScene" path="res://assets/models/espresso_cup/espresso_cup.tscn" id="6_jntp8"]
+[ext_resource type="PackedScene" path="res://assets/models/tumbler/tumbler.tscn" id="7_1dmld"]
+[ext_resource type="PackedScene" path="res://assets/models/vase_tall/vase_tall.tscn" id="8_b2mgj"]
+
+[node name="set_kitchen_counter" type="Node3D" unique_id=744258518]
+metadata/size = Vector3(3.6115084, 2.478, 0.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 22634
+metadata/gi = "static"
+metadata/description = "Wall kitchen with kettle, plates, coffee machine and fruit"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="kitchen_wall_run" type="Node3D" parent="." unique_id=1384166681 instance=ExtResource("1_k5plh")]
+metadata/size = Vector3(3.6, 2.478, 0.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1152
+metadata/gi = "static"
+metadata/description = "Wall kitchen 3.6 m: walnut base units, marble worktop and splashback, floating shelf with light strip, black wall cupboards"
+metadata/source = "villa"
+
+[node name="coffee_machine" type="Node3D" parent="." unique_id=1645902123 instance=ExtResource("2_gb7jv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0.92, 0.06)
+metadata/size = Vector3(0.31, 0.512, 0.43)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 1898
+metadata/gi = "dynamic"
+metadata/description = "Bean-to-cup coffee machine with display, cup under the spout"
+metadata/source = "office"
+
+[node name="kettle" type="Node3D" parent="." unique_id=1184463008 instance=ExtResource("3_2uw7p")]
+transform = Transform3D(-0.8660254, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, -0.8660254, -0.85, 0.92, 0.05)
+metadata/size = Vector3(0.17, 0.179, 0.3183429)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1808
+metadata/gi = "dynamic"
+metadata/description = "Matt black gooseneck kettle on its base"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.2
+
+[node name="plate_stack" type="Node3D" parent="." unique_id=1334128522 instance=ExtResource("4_tx71s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.92, 0.02)
+metadata/size = Vector3(0.27061415, 0.1385, 0.27302507)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 7632
+metadata/gi = "dynamic"
+metadata/description = "Stack of six plates and four bowls"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.5
+
+[node name="fruit_bowl" type="Node3D" parent="." unique_id=1314725266 instance=ExtResource("5_j0eqi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3, 0.92, 0)
+metadata/size = Vector3(0.31, 0.13777491, 0.31)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2512
+metadata/gi = "dynamic"
+metadata/description = "Turned walnut bowl with apples, pears and lemons"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="espresso_cup" type="Node3D" parent="." unique_id=1304016196 instance=ExtResource("6_jntp8")]
+transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, -0.98, 0.92, -0.14)
+metadata/size = Vector3(0.14588296, 0.058, 0.12831853)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1892
+metadata/gi = "dynamic"
+metadata/description = "Espresso cup on a saucer, half drunk"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.25
+
+[node name="tumbler" type="Node3D" parent="." unique_id=1797562441 instance=ExtResource("7_1dmld")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0.92, 0.05)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 280
+metadata/gi = "dynamic"
+metadata/description = "Water glass, empty"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.2
+
+[node name="tumbler2" type="Node3D" parent="." unique_id=1983539176 instance=ExtResource("7_1dmld")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.73, 0.92, 0.02)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 280
+metadata/gi = "dynamic"
+metadata/description = "Water glass, empty"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.2
+
+[node name="vase_tall" type="Node3D" parent="." unique_id=493141191 instance=ExtResource("8_b2mgj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.52, 0.92, 0.08)
+metadata/size = Vector3(0.40239078, 1.1308786, 0.45043257)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 5180
+metadata/gi = "dynamic"
+metadata/description = "Tall matt black vase with three bare branches"
+metadata/source = "villa"

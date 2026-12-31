@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/work_light_off/work_light_off.res" id="1_rbqo2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1txyl"]
+size = Vector3(0.1, 1.45, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tqu8k"]
+size = Vector3(0.6, 0.24, 0.16)
+
+[node name="work_light_off" type="Node3D" unique_id=1621875723]
+metadata/size = Vector3(0.836, 1.687, 0.787)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 4172
+metadata/gi = "dynamic"
+metadata/description = "twin LED work light on a tripod, off"
+metadata/light_state = "off"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=876934136]
+gi_mode = 2
+mesh = ExtResource("1_rbqo2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1343649038]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=430211319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0)
+shape = SubResource("BoxShape3D_1txyl")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=2113292801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, -0.02)
+shape = SubResource("BoxShape3D_tqu8k")

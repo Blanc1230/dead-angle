@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/smoke_detector_hanging/smoke_detector_hanging.res" id="1_kw1vb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d3ic2"]
+size = Vector3(0.13199466, 0.16362843, 0.12396583)
+
+[node name="smoke_detector_hanging" type="Node3D" unique_id=847883580]
+metadata/size = Vector3(0.132, 0.164, 0.124)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1260
+metadata/gi = "dynamic"
+metadata/description = "smoke detector dangling from its wires"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=405186330]
+gi_mode = 2
+mesh = ExtResource("1_kw1vb")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1662710205]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=471031277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.008997, -0.081814, -0.004983)
+shape = SubResource("BoxShape3D_d3ic2")

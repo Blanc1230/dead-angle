@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wall_clock_office/wall_clock_office.res" id="1_37u6q"]
+[ext_resource type="ArrayMesh" path="res://assets/models/wall_clock_office/wall_clock_office_hour_hand.res" id="2_3c0im"]
+[ext_resource type="ArrayMesh" path="res://assets/models/wall_clock_office/wall_clock_office_minute_hand.res" id="3_rto1n"]
+[ext_resource type="ArrayMesh" path="res://assets/models/wall_clock_office/wall_clock_office_glass.res" id="4_imboh"]
+
+[node name="wall_clock_office" type="Node3D" unique_id=1509052152]
+metadata/size = Vector3(0.304, 0.304, 0.040000014)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 1312
+metadata/gi = "dynamic"
+metadata/description = "Plain wall clock at 17:35, black rim; hands are the nodes HourHand and MinuteHand"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2001584208]
+gi_mode = 2
+mesh = ExtResource("1_37u6q")
+
+[node name="HourHand" type="MeshInstance3D" parent="." unique_id=2061967180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.024)
+gi_mode = 2
+mesh = ExtResource("2_3c0im")
+
+[node name="MinuteHand" type="MeshInstance3D" parent="." unique_id=815826066]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.027)
+gi_mode = 2
+mesh = ExtResource("3_rto1n")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=877902641]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("4_imboh")

@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_world.res" id="1_gatad"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_world_magazine.res" id="2_xfdlf"]
+
+[node name="Halden6World" type="Node3D" unique_id=1729615693]
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=287218450]
+mesh = ExtResource("1_gatad")
+
+[node name="Magazine" type="MeshInstance3D" parent="." unique_id=881464624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.055, -0.133)
+mesh = ExtResource("2_xfdlf")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=1664960903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.078, -0.541)
+
+[node name="GripL" type="Marker3D" parent="." unique_id=493223817]
+transform = Transform3D(-0.68633467, 0.2078723, -0.696946, -0.13854134, -0.97810453, -0.15529911, -0.71396846, -0.010031328, 0.700106, -0.00267, 0.04568, -0.20173)
+
+[node name="GripR" type="Marker3D" parent="." unique_id=1187161441]
+transform = Transform3D(0.24036247, 0.9647212, -0.10741993, -0.966592, 0.22772962, -0.11763994, -0.089027025, 0.13210747, 0.9872294, 0.01252, -0.01255, 0.02996)
+
+[node name="Eject" type="Marker3D" parent="." unique_id=124688954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021, 0.078, -0.095)
+
+[node name="SightLine" type="Marker3D" parent="." unique_id=1219303710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.146, -0.088)
+
+[node name="MagWell" type="Marker3D" parent="." unique_id=1525971550]
+transform = Transform3D(1, 0, 0, 0, 0.9982049, -0.059892293, 0, 0.059892293, 0.9982049, 0, 0.055, -0.133)

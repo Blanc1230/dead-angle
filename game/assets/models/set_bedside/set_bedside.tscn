@@ -1,0 +1,59 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/bedside_table/bedside_table.tscn" id="1_q11o3"]
+[ext_resource type="PackedScene" path="res://assets/models/table_lamp_ceramic/table_lamp_ceramic.tscn" id="2_subgn"]
+[ext_resource type="PackedScene" path="res://assets/models/book_open/book_open.tscn" id="3_h3570"]
+[ext_resource type="PackedScene" path="res://assets/models/tumbler_water/tumbler_water.tscn" id="4_bcl02"]
+
+[node name="set_bedside" type="Node3D" unique_id=43431067]
+metadata/size = Vector3(0.5446125, 0.912, 0.45600003)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 4740
+metadata/gi = "static"
+metadata/description = "Bedside table: lamp, book, water, glasses"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="bedside_table" type="Node3D" parent="." unique_id=1667777423 instance=ExtResource("1_q11o3")]
+metadata/size = Vector3(0.5, 0.452, 0.456)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 432
+metadata/gi = "static"
+metadata/description = "Bedside table, one drawer slightly open, open shelf"
+metadata/source = "villa"
+
+[node name="table_lamp_ceramic" type="Node3D" parent="." unique_id=1721829998 instance=ExtResource("2_subgn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11, 0.452, 0.04)
+metadata/size = Vector3(0.302, 0.46, 0.302)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3688
+metadata/gi = "dynamic"
+metadata/description = "Table lamp, ribbed black ceramic base, linen shade, lit"
+metadata/source = "villa"
+
+[node name="book_open" type="Node3D" parent="." unique_id=1302739402 instance=ExtResource("3_h3570")]
+transform = Transform3D(0.9702957, 0, 0.2419219, 0, 1, 0, -0.2419219, 0, 0.9702957, 0.11, 0.452, -0.07)
+metadata/size = Vector3(0.30400002, 0.024611052, 0.21600004)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 228
+metadata/gi = "dynamic"
+metadata/description = "Open book, face up"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="tumbler_water" type="Node3D" parent="." unique_id=760559515 instance=ExtResource("4_bcl02")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.452, 0.1)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 392
+metadata/gi = "dynamic"
+metadata/description = "Water glass, half full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3

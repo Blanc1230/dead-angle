@@ -1,0 +1,51 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_cloth.gdshader" id="1_wt00i"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_5wn4r"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_sadde"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_ogkk8"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linen_c.webp" id="5_ty0xt"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linen_n.webp" id="6_5ha5j"]
+
+[resource]
+resource_name = "curtain_heavy"
+render_priority = 0
+shader = ExtResource("1_wt00i")
+shader_parameter/tex_c = ExtResource("5_ty0xt")
+shader_parameter/tex_n = ExtResource("6_5ha5j")
+shader_parameter/mask_macro = ExtResource("3_sadde")
+shader_parameter/mask_wear = ExtResource("4_ogkk8")
+shader_parameter/mask_detail = ExtResource("2_5wn4r")
+shader_parameter/tile = Vector2(0.27, 0.27)
+shader_parameter/tint = Color(0.66, 0.62, 0.57, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = null
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = null
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/translucency = 0.12
+shader_parameter/sway = null
+shader_parameter/sway_speed = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.05
+shader_parameter/macro_rough = null
+shader_parameter/macro_tint = null
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.0
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.1
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.0
+shader_parameter/dust_color = null
+shader_parameter/hands = null
+shader_parameter/streaks = null
+shader_parameter/scratches = null
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+metadata/surface = &"fabric"

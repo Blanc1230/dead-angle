@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/towel_rail/towel_rail.res" id="1_c10v1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_56uas"]
+size = Vector3(0.5, 1.2, 0.1)
+
+[node name="towel_rail" type="Node3D" unique_id=1130140247]
+metadata/size = Vector3(0.53, 1.2, 0.11879542)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 6492
+metadata/gi = "dynamic"
+metadata/description = "Heated black towel ladder with two hung towels"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1980703440]
+gi_mode = 2
+mesh = ExtResource("1_c10v1")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1856757108]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=336192785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.06)
+shape = SubResource("BoxShape3D_56uas")

@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/step_ladder/step_ladder.res" id="1_t65xg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qs3bu"]
+size = Vector3(0.46, 1.5, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nbqo0"]
+size = Vector3(0.46, 1.6, 0.12)
+
+[node name="step_ladder" type="Node3D" unique_id=1830783515]
+metadata/size = Vector3(0.56, 1.727, 0.99)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 2504
+metadata/gi = "dynamic"
+metadata/description = "aluminium A-frame step ladder, 1.7 m, open"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=110511610]
+gi_mode = 2
+mesh = ExtResource("1_t65xg")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=31505602]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=539345471]
+transform = Transform3D(1, 0, 0, 0, 0.984808, -0.173648, 0, 0.173648, 0.984808, 0, 0.7995, -0.26)
+shape = SubResource("BoxShape3D_qs3bu")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=295411564]
+transform = Transform3D(1, 0, 0, 0, 0.945519, 0.325568, 0, -0.325568, 0.945519, 0, 0.7995, 0.14)
+shape = SubResource("BoxShape3D_nbqo0")

@@ -1,0 +1,54 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/prop_layered.gdshader" id="1_gf1qx"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_6kafx"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_oaol0"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_l73td"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/concrete_cast_c.webp" id="5_3xifu"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/concrete_cast_n.webp" id="6_t6lre"]
+
+[resource]
+resource_name = "granite_rough"
+render_priority = 0
+shader = ExtResource("1_gf1qx")
+shader_parameter/tex_c = ExtResource("5_3xifu")
+shader_parameter/tex_n = ExtResource("6_t6lre")
+shader_parameter/mask_macro = ExtResource("3_oaol0")
+shader_parameter/mask_wear = ExtResource("4_l73td")
+shader_parameter/mask_detail = ExtResource("2_6kafx")
+shader_parameter/tile = Vector2(1, 1)
+shader_parameter/tint = Color(0.5, 0.5, 0.49, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = 2.2
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = 0.12
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/shift_tiling = true
+shader_parameter/turn = null
+shader_parameter/anisotropy = null
+shader_parameter/sheen = null
+shader_parameter/clearcoat = null
+shader_parameter/crease = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.13
+shader_parameter/macro_rough = 0.1
+shader_parameter/macro_tint = Color(0.7354, 0.7354, 0.7354, 1)
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.22
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.3
+shader_parameter/grime_height = null
+shader_parameter/grime_color = Color(0.4784, 0.4471, 0.4, 1)
+shader_parameter/dust = 0.12
+shader_parameter/dust_color = null
+shader_parameter/hands = 0.35
+shader_parameter/streaks = 0.25
+shader_parameter/scratches = null
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+metadata/surface = &"concrete"

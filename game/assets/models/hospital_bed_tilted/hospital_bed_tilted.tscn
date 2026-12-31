@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/hospital_bed_tilted/hospital_bed_tilted.res" id="1_erytt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_12bqo"]
+size = Vector3(1, 0.3, 2.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l20xs"]
+size = Vector3(0.88, 0.14, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rv41q"]
+size = Vector3(0.93, 0.56, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s20ej"]
+size = Vector3(0.93, 0.4, 0.05)
+
+[node name="hospital_bed_tilted" type="Node3D" unique_id=855839292]
+metadata/size = Vector3(1.918, 1.101, 2.364)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 17304
+metadata/gi = "static"
+metadata/description = "ward bed with a missing castor, tilted onto one corner, mattress slid half off"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=60224638]
+mesh = ExtResource("1_erytt")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1086441876]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=244106826]
+transform = Transform3D(0.984468, 0.144923, 0.099098, -0.152986, 0.985045, 0.079255, -0.08613, -0.093184, 0.991916, -0.384505, 0.545402, 0.117937)
+shape = SubResource("BoxShape3D_12bqo")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1838697469]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=431542578]
+transform = Transform3D(0.971149, 0.191958, -0.141495, -0.182236, 0.980088, 0.078856, 0.153815, -0.050795, 0.986793, -0.174505, 0.645401, -0.102063)
+shape = SubResource("BoxShape3D_l20xs")
+
+[node name="Body3" type="StaticBody3D" parent="." unique_id=772965059]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body3" unique_id=1758878350]
+transform = Transform3D(0.984468, 0.144923, 0.099098, -0.152986, 0.985045, 0.079255, -0.08613, -0.093184, 0.991916, -0.434505, 0.785402, 1.167937)
+shape = SubResource("BoxShape3D_rv41q")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body3" unique_id=890771770]
+transform = Transform3D(0.984468, 0.144923, 0.099098, -0.152986, 0.985045, 0.079255, -0.08613, -0.093184, 0.991916, -0.364505, 0.615402, -0.902063)
+shape = SubResource("BoxShape3D_s20ej")

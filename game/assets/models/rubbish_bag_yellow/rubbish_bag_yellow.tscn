@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/rubbish_bag_yellow/rubbish_bag_yellow.res" id="1_p5w8o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hts8p"]
+size = Vector3(0.49699867, 0.58732206, 0.48721597)
+
+[node name="rubbish_bag_yellow" type="Node3D" unique_id=590762458]
+metadata/size = Vector3(0.497, 0.587, 0.487)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 2128
+metadata/gi = "dynamic"
+metadata/description = "tied yellow clinical waste sack"
+metadata/movable = true
+metadata/mass = 5.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1655351469]
+gi_mode = 2
+mesh = ExtResource("1_p5w8o")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1431848627]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=736872774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.293661, 0)
+shape = SubResource("BoxShape3D_hts8p")

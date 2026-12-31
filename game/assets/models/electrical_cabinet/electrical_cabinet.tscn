@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/electrical_cabinet/electrical_cabinet.res" id="1_nl1nl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qkupb"]
+size = Vector3(0.8, 1.9, 0.32)
+
+[node name="electrical_cabinet" type="Node3D" unique_id=606335335]
+metadata/size = Vector3(0.8, 1.9, 0.349)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 3270
+metadata/gi = "static"
+metadata/description = "free-standing switch cabinet, two doors, warning label"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1263409964]
+mesh = ExtResource("1_nl1nl")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1585083047]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=410422779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0.0145)
+shape = SubResource("BoxShape3D_qkupb")

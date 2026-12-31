@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_coffee_table_round/ph_coffee_table_round.res" id="1_w1lcv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2yxic"]
+size = Vector3(1.301301, 0.49088025, 1.1265222)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wme5q"]
+size = Vector3(0.10072611, 0.44115338, 1.3013016)
+
+[node name="ph_coffee_table_round" type="Node3D" unique_id=140092315]
+metadata/size = Vector3(1.301301, 0.49100944, 1.3013016)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 4044
+metadata/gi = "static"
+metadata/description = "round lounge table, white top on bent steel"
+metadata/movable = true
+metadata/mass = 18.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=328530914]
+mesh = ExtResource("1_w1lcv")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1442927589]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=664111864]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24556932, 0)
+shape = SubResource("BoxShape3D_2yxic")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1360582476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00036319904, 0.22057669, 0)
+shape = SubResource("BoxShape3D_wme5q")

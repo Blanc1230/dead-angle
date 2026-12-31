@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_name/l38_name.res" id="1_4kypc"]
+
+[node name="l38_name" type="Node3D" unique_id=2113199758]
+metadata/size = Vector3(6.643961, 0.42524606, 0.0492003)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 5768
+metadata/gi = "dynamic"
+metadata/description = "company name in cut steel letters, 7 m, stands 25 mm off the wall"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1265348630]
+gi_mode = 2
+mesh = ExtResource("1_4kypc")

@@ -1,0 +1,57 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pantry_unit/pantry_unit.res" id="1_4mcew"]
+[ext_resource type="ArrayMesh" path="res://assets/models/pantry_unit/pantry_unit_cups.res" id="2_4141m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cavo4"]
+size = Vector3(3, 0.9, 0.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ko08o"]
+size = Vector3(3, 0.6, 0.36)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v7ira"]
+size = Vector3(2.9, 0.04, 0.24)
+
+[node name="pantry_unit" type="Node3D" unique_id=1798110169]
+metadata/size = Vector3(3, 2.4, 0.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 11140
+metadata/gi = "static"
+metadata/description = "Office pantry 3.0 m: white base units, dark stone counter with sink and tap, oak open shelf with cups, wall cupboards, splash light"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2058444376]
+mesh = ExtResource("1_4mcew")
+
+[node name="Cups" type="MeshInstance3D" parent="." unique_id=1268085381]
+gi_mode = 2
+mesh = ExtResource("2_4141m")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1872266827]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=3683397]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_cavo4")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=974462334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0.13)
+shape = SubResource("BoxShape3D_ko08o")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=284786765]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.43, 0.18)
+shape = SubResource("BoxShape3D_v7ira")
+
+[node name="Light" type="Marker3D" parent="." unique_id=2048367973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.78, 0)
+gizmo_extents = 0.05
+metadata/light = {
+"down": true,
+"kelvin": 3500.0,
+"kind": "area",
+"lumens": 700.0,
+"range": 2.5,
+"size": [2.6, 0.04]
+}

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "hull"
+albedo_color = Color(0.09, 0.11, 0.07, 1)
+roughness = 0.45
+use_z_clip_scale = true
+z_clip_scale = 0.35

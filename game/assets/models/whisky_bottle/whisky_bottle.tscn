@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/whisky_bottle/whisky_bottle.res" id="1_h0dho"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gnvga"]
+size = Vector3(0.086, 0.26, 0.086)
+
+[node name="whisky_bottle" type="Node3D" unique_id=1758485083]
+metadata/size = Vector3(0.086, 0.26, 0.086)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 564
+metadata/gi = "dynamic"
+metadata/description = "Square whisky decanter with stopper, one third full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.1
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=291519896]
+gi_mode = 2
+mesh = ExtResource("1_h0dho")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=591815813]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1659914623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, 0)
+shape = SubResource("BoxShape3D_gnvga")

@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/prop_glass.gdshader" id="1_w1inf"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="2_wsl54"]
+
+[resource]
+resource_name = "liquid_water"
+render_priority = 0
+shader = ExtResource("1_w1inf")
+shader_parameter/body = Color(0.4, 0.52, 0.55, 1)
+shader_parameter/density = 0.06
+shader_parameter/edge = 0.45
+shader_parameter/edge_power = null
+shader_parameter/roughness_base = 0.02
+shader_parameter/smear = 0.0
+shader_parameter/mask_macro = ExtResource("2_wsl54")

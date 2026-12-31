@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/door_lever_set/door_lever_set.res" id="1_6bdlb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hibx2"]
+size = Vector3(0.14781648, 0.22, 0.06743681)
+
+[node name="door_lever_set" type="Node3D" unique_id=2124319845]
+metadata/size = Vector3(0.148, 0.22, 0.067)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 572
+metadata/gi = "dynamic"
+metadata/description = "lever handle with long escutcheon and cylinder; origin at the spindle"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1537558033]
+gi_mode = 2
+mesh = ExtResource("1_6bdlb")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=983026419]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=993337943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.051408, -0.03, -0.033718)
+shape = SubResource("BoxShape3D_hibx2")

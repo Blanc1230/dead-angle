@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/record_player/record_player.res" id="1_xq26l"]
+[ext_resource type="ArrayMesh" path="res://assets/models/record_player/record_player_glass.res" id="2_xiq8s"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b466u"]
+size = Vector3(0.44, 0.09, 0.35)
+
+[node name="record_player" type="Node3D" unique_id=1583691068]
+metadata/size = Vector3(0.44, 0.39734754, 0.3957415)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3326
+metadata/gi = "dynamic"
+metadata/description = "Belt-drive turntable, record on the platter, arm lifted, clear lid open"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 6.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1742846721]
+gi_mode = 2
+mesh = ExtResource("1_xq26l")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=1284487575]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("2_xiq8s")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1888632870]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1524497519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.045, 0)
+shape = SubResource("BoxShape3D_b466u")

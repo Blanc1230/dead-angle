@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "glass_amber"
+transparency = 1
+albedo_color = Color(0.2901961, 0.14117648, 0.03529412, 0.86)
+metallic_specular = 0.6
+roughness = 0.08

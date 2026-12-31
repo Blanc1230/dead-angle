@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/notebook_open/notebook_open.res" id="1_1r45s"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1hool"]
+size = Vector3(0.30200002, 0.017699996, 0.21400003)
+
+[node name="notebook_open" type="Node3D" unique_id=612104387]
+metadata/size = Vector3(0.30200002, 0.017699996, 0.21400003)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 448
+metadata/gi = "dynamic"
+metadata/description = "Open notebook with handwritten notes and a pen"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=631727759]
+gi_mode = 2
+mesh = ExtResource("1_1r45s")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=635480591]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1926805972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.008849998, 0)
+shape = SubResource("BoxShape3D_1hool")

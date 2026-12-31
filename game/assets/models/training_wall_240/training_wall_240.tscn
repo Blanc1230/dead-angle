@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/training_wall_240/training_wall_240.res" id="1_uun84"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a4yxx"]
+size = Vector3(2.4, 2.4, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vgjug"]
+size = Vector3(0.045, 0.06, 0.76)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1n6jk"]
+size = Vector3(0.045, 0.06, 0.76)
+
+[node name="training_wall_240" type="Node3D" unique_id=1742348117]
+metadata/size = Vector3(2.4, 2.4, 0.78)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("training", "any")
+metadata/tris = 2838
+metadata/gi = "static"
+metadata/description = "plywood wall 2.4 x 2.4 m on feet"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1706485306]
+mesh = ExtResource("1_uun84")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1876198828]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=543803407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+shape = SubResource("BoxShape3D_a4yxx")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=942498771]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.08, 0.03, 0)
+shape = SubResource("BoxShape3D_vgjug")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=652575941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08, 0.03, 0)
+shape = SubResource("BoxShape3D_1n6jk")

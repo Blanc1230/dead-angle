@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pallet/pallet.res" id="1_bb2ub"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lw5vd"]
+size = Vector3(1.2, 0.144, 0.8)
+
+[node name="pallet" type="Node3D" unique_id=861937727]
+metadata/size = Vector3(1.2, 0.146, 0.8)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 2152
+metadata/gi = "static"
+metadata/description = "wooden pallet 1.2 x 0.8 m"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=160513027]
+mesh = ExtResource("1_bb2ub")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1652756680]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=155323581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.072, 0)
+shape = SubResource("BoxShape3D_lw5vd")

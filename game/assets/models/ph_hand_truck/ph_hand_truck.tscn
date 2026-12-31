@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_hand_truck/ph_hand_truck.res" id="1_2yl8n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jvoq3"]
+size = Vector3(0.5932529, 0.19092888, 0.6923566)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0bv3s"]
+size = Vector3(0.4207433, 1.3276691, 0.19644634)
+
+[node name="ph_hand_truck" type="Node3D" unique_id=996049220]
+metadata/size = Vector3(0.5932529, 1.4023422, 0.6923566)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 6500
+metadata/gi = "static"
+metadata/description = "sack truck"
+metadata/movable = true
+metadata/mass = 12.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=603032648]
+mesh = ExtResource("1_2yl8n")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1602062868]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=556871114]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09546444, 0)
+shape = SubResource("BoxShape3D_jvoq3")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1839638442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006502636, 0.7385076, 0.16455814)
+shape = SubResource("BoxShape3D_0bv3s")

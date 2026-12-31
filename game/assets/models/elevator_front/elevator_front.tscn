@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/elevator_front/elevator_front.res" id="1_wk3x8"]
+[ext_resource type="ArrayMesh" path="res://assets/models/elevator_front/elevator_front_door_l.res" id="2_orohe"]
+[ext_resource type="ArrayMesh" path="res://assets/models/elevator_front/elevator_front_door_r.res" id="3_4tpt0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3fdpd"]
+size = Vector3(1.7, 2.42, 0.06)
+
+[node name="elevator_front" type="Node3D" unique_id=1464066869]
+metadata/size = Vector3(1.64, 2.42, 0.1)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 420
+metadata/gi = "static"
+metadata/description = "Lift front 1.7 x 2.4 m: brushed steel double doors 1.0 m clear (closed), stone-dark architrave. Origin on the wall at floor level; doors are separate nodes DoorL, DoorR"
+metadata/source = "office"
+metadata/door_travel = 0.52
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1121590186]
+mesh = ExtResource("1_wk3x8")
+
+[node name="DoorL" type="MeshInstance3D" parent="." unique_id=1809471282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27, 0, 0.02)
+gi_mode = 2
+mesh = ExtResource("2_orohe")
+
+[node name="DoorR" type="MeshInstance3D" parent="." unique_id=2066590973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0, 0.02)
+gi_mode = 2
+mesh = ExtResource("3_4tpt0")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1698367812]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=384789889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.21, 0)
+shape = SubResource("BoxShape3D_3fdpd")

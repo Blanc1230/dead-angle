@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/prop_glass.gdshader" id="1_7m0rj"]
+
+[resource]
+resource_name = "liquid_whisky"
+render_priority = 0
+shader = ExtResource("1_7m0rj")
+shader_parameter/body = Color(0.62, 0.3, 0.06, 1)
+shader_parameter/density = 0.66
+shader_parameter/edge = 0.92
+shader_parameter/edge_power = 2.0
+shader_parameter/roughness_base = 0.02
+shader_parameter/smear = 0.0

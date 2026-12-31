@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_camera_small/ph_camera_small.res" id="1_pvj7r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i6bxf"]
+size = Vector3(0.14064963, 0.20853713, 0.39365596)
+
+[node name="ph_camera_small" type="Node3D" unique_id=1306807524]
+metadata/size = Vector3(0.14064963, 0.20853713, 0.39365596)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 4499
+metadata/gi = "dynamic"
+metadata/description = "small camera housing with bracket"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1649535632]
+gi_mode = 2
+mesh = ExtResource("1_pvj7r")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1075661875]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1237181286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.19682798)
+shape = SubResource("BoxShape3D_i6bxf")

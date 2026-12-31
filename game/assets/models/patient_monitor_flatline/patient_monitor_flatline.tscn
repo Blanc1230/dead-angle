@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/patient_monitor_flatline/patient_monitor_flatline.res" id="1_gj5yq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc0dg"]
+size = Vector3(0.46, 0.86, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ahde"]
+size = Vector3(0.36, 0.3, 0.3)
+
+[node name="patient_monitor_flatline" type="Node3D" unique_id=1669295625]
+metadata/size = Vector3(0.614, 1.17, 0.515)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 7106
+metadata/gi = "dynamic"
+metadata/description = "patient monitor on a cart, still running, flat baseline at 04:17"
+metadata/ScreenGlow = {
+"color": "#7fd8a0",
+"kind": "omni",
+"lumens": 14.0,
+"range": 1.6
+}
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=779978238]
+gi_mode = 2
+mesh = ExtResource("1_gj5yq")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=137464949]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=600375279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014309, 0.431194, -0.046145)
+shape = SubResource("BoxShape3D_jc0dg")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1725057279]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=747365591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014309, 1.001194, -0.026145)
+shape = SubResource("BoxShape3D_8ahde")
+
+[node name="ScreenGlow" type="Marker3D" parent="." unique_id=1299167692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014309, 1.021194, -0.346145)
+gizmo_extents = 0.05
+metadata/light = {
+"color": "#7fd8a0",
+"kind": "omni",
+"lumens": 14.0,
+"range": 1.6
+}

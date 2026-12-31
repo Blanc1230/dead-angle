@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/laptop_sleep/laptop_sleep.res" id="1_iesxy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_voxu6"]
+size = Vector3(0.32500002, 0.22488637, 0.26339594)
+
+[node name="laptop_sleep" type="Node3D" unique_id=1567409888]
+metadata/size = Vector3(0.32500002, 0.22488637, 0.26339594)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence", "ward17")
+metadata/tris = 478
+metadata/gi = "dynamic"
+metadata/description = "Open laptop, asleep"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=680176756]
+gi_mode = 2
+mesh = ExtResource("1_iesxy")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=954144275]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=197603143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0408761e-09, 0.11244319, 0.019197954)
+shape = SubResource("BoxShape3D_voxu6")

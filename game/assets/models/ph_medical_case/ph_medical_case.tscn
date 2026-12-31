@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_medical_case/ph_medical_case.res" id="1_d34vc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_duucp"]
+size = Vector3(0.52548146, 0.09751215, 0.34908473)
+
+[node name="ph_medical_case" type="Node3D" unique_id=1498097197]
+metadata/size = Vector3(0.52548146, 0.09751215, 0.3501693)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 3718
+metadata/gi = "dynamic"
+metadata/description = "first-aid case, open"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1595438181]
+gi_mode = 2
+mesh = ExtResource("1_d34vc")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1474465180]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1337519482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.048756074, 0.00054228306)
+shape = SubResource("BoxShape3D_duucp")

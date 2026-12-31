@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/foliage.gdshader" id="1_a31d0"]
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/foliage.png" id="2_qwo5i"]
+
+[resource]
+resource_name = "leaf_foliage"
+render_priority = 0
+shader = ExtResource("1_a31d0")
+shader_parameter/tex = ExtResource("2_qwo5i")
+shader_parameter/wind = null
+shader_parameter/gloss = null
+shader_parameter/tint = null
+shader_parameter/wet = null

@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/operating_table/operating_table.res" id="1_cbs8b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g2dqd"]
+size = Vector3(0.52, 0.12, 1.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_744t2"]
+size = Vector3(0.32, 0.68, 0.36)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0txpv"]
+size = Vector3(0.52, 0.12, 2.1)
+
+[node name="operating_table" type="Node3D" unique_id=1787377538]
+metadata/size = Vector3(1.6, 1.192, 2.136)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 8184
+metadata/gi = "static"
+metadata/description = "operating table with segmented vinyl pads, column and heavy base"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2110160728]
+mesh = ExtResource("1_cbs8b")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2042891446]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=500842136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021068, 0.063, 0.139557)
+shape = SubResource("BoxShape3D_g2dqd")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1564982681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021068, 0.463, 0.139557)
+shape = SubResource("BoxShape3D_744t2")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1837900465]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=512806420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021068, 0.873, -0.010443)
+shape = SubResource("BoxShape3D_0txpv")

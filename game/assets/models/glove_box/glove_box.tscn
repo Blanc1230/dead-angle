@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/glove_box/glove_box.res" id="1_vynkv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m384n"]
+size = Vector3(0.24, 0.13166463, 0.1257)
+
+[node name="glove_box" type="Node3D" unique_id=1651087200]
+metadata/size = Vector3(0.24, 0.132, 0.126)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 270
+metadata/gi = "dynamic"
+metadata/description = "carton of examination gloves, one glove pulled out"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=466980112]
+gi_mode = 2
+mesh = ExtResource("1_vynkv")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=672238037]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1615177528]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065832, 0)
+shape = SubResource("BoxShape3D_m384n")

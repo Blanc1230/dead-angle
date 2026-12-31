@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/umbrella_stand/umbrella_stand.res" id="1_djxul"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xu8td"]
+size = Vector3(0.24, 0.55, 0.24)
+
+[node name="umbrella_stand" type="Node3D" unique_id=1712127156]
+metadata/size = Vector3(0.24, 0.8860233, 0.24)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2460
+metadata/gi = "dynamic"
+metadata/description = "Black steel umbrella stand with two wet umbrellas, small puddle tray"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1410232641]
+gi_mode = 2
+mesh = ExtResource("1_djxul")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=527238780]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1019387916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.275, 0)
+shape = SubResource("BoxShape3D_xu8td")

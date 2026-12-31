@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_l38_floor/sign_l38_floor.res" id="1_eoe7v"]
+
+[node name="sign_l38_floor" type="Node3D" unique_id=1430942897]
+metadata/size = Vector3(0.5, 0.7, 0.019)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 150
+metadata/gi = "dynamic"
+metadata/description = "floor marker by the lifts"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=145465346]
+gi_mode = 2
+mesh = ExtResource("1_eoe7v")

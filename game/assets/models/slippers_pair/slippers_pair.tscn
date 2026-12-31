@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/slippers_pair/slippers_pair.res" id="1_4sqhm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nixt1"]
+size = Vector3(0.26131564, 0.07499148, 0.3282522)
+
+[node name="slippers_pair" type="Node3D" unique_id=2121638275]
+metadata/size = Vector3(0.26131564, 0.07499148, 0.3282522)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1840
+metadata/gi = "dynamic"
+metadata/description = "Grey felt slippers by the bed"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=326075341]
+gi_mode = 2
+mesh = ExtResource("1_4sqhm")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2034841921]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2130883246]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0054945606, 0.03749574, -0.00057807873)
+shape = SubResource("BoxShape3D_nixt1")

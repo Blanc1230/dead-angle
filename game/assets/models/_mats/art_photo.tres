@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/art_photo.png" id="1_roi1r"]
+
+[resource]
+resource_name = "art_photo"
+albedo_texture = ExtResource("1_roi1r")
+roughness = 0.55
+texture_filter = 5

@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/perforated.png" id="1_jacxi"]
+
+[resource]
+resource_name = "rack_mesh_door"
+transparency = 2
+alpha_scissor_threshold = 0.4
+alpha_antialiasing_mode = 1
+alpha_antialiasing_edge = 0.3
+albedo_texture = ExtResource("1_jacxi")
+metallic = 0.3
+roughness = 0.5
+uv1_scale = Vector3(11, 11, 1)
+texture_filter = 5

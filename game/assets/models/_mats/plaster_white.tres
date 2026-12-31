@@ -1,0 +1,54 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/prop_layered.gdshader" id="1_15re1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_0dpmm"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_54tpw"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_mhc51"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/plaster_fine_c.webp" id="5_e88vd"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/plaster_fine_n.webp" id="6_qnhvl"]
+
+[resource]
+resource_name = "plaster_white"
+render_priority = 0
+shader = ExtResource("1_15re1")
+shader_parameter/tex_c = ExtResource("5_e88vd")
+shader_parameter/tex_n = ExtResource("6_qnhvl")
+shader_parameter/mask_macro = ExtResource("3_54tpw")
+shader_parameter/mask_wear = ExtResource("4_mhc51")
+shader_parameter/mask_detail = ExtResource("2_0dpmm")
+shader_parameter/tile = Vector2(0.62, 0.62)
+shader_parameter/tint = Color(0.9843, 0.9765, 0.9529, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = null
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = null
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/shift_tiling = true
+shader_parameter/turn = null
+shader_parameter/anisotropy = null
+shader_parameter/sheen = null
+shader_parameter/clearcoat = null
+shader_parameter/crease = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.025
+shader_parameter/macro_rough = 0.05
+shader_parameter/macro_tint = Color(0.7354, 0.7354, 0.7354, 1)
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.05
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.14
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = null
+shader_parameter/dust_color = null
+shader_parameter/hands = 0.35
+shader_parameter/streaks = null
+shader_parameter/scratches = null
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+metadata/surface = &"plaster"

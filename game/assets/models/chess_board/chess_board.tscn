@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/chess_board/chess_board.res" id="1_eqqqm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4bsu5"]
+size = Vector3(0.485513, 0.10819711, 0.42)
+
+[node name="chess_board" type="Node3D" unique_id=762844764]
+metadata/size = Vector3(0.485513, 0.10819711, 0.42)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 4340
+metadata/gi = "dynamic"
+metadata/description = "Chess board with an unfinished game"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1411707659]
+gi_mode = 2
+mesh = ExtResource("1_eqqqm")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1285401884]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=512999887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.032756507, 0.05370145, 0)
+shape = SubResource("BoxShape3D_4bsu5")

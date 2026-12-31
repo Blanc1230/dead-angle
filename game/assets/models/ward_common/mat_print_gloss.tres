@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_print.gdshader" id="1_kdhdr"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/atlas_ward.png" id="2_u7pjs"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="3_a4t0m"]
+
+[resource]
+resource_name = "print_gloss"
+render_priority = 0
+shader = ExtResource("1_kdhdr")
+shader_parameter/atlas = ExtResource("2_u7pjs")
+shader_parameter/grunge = ExtResource("3_a4t0m")
+shader_parameter/rough = 0.24
+shader_parameter/dirt = 0.35
+shader_parameter/age = 0.2
+shader_parameter/emit = 0.0

@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/speaker_tower/speaker_tower.res" id="1_cl1ww"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kehx2"]
+size = Vector3(0.26, 1.035, 0.36)
+
+[node name="speaker_tower" type="Node3D" unique_id=1434725145]
+metadata/size = Vector3(0.26, 1.035, 0.36)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3732
+metadata/gi = "static"
+metadata/description = "Floor-standing loudspeaker, walnut cabinet, exposed drivers"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=447387793]
+mesh = ExtResource("1_cl1ww")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=959807837]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=874385484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5175, 0)
+shape = SubResource("BoxShape3D_kehx2")

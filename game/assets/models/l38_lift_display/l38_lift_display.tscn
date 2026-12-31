@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_lift_display/l38_lift_display.res" id="1_3qmml"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_782bv"]
+size = Vector3(0.26, 0.13, 0.0186)
+
+[node name="l38_lift_display" type="Node3D" unique_id=1879580747]
+metadata/size = Vector3(0.26, 0.13, 0.0186)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 46
+metadata/gi = "dynamic"
+metadata/description = "floor display above a lift, showing 38"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=248630892]
+gi_mode = 2
+mesh = ExtResource("1_3qmml")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=197166075]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=60181150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.3841857e-09, -0.0093)
+shape = SubResource("BoxShape3D_782bv")

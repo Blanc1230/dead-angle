@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/notice_board/notice_board.res" id="1_8c6w0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w4mww"]
+size = Vector3(1.2, 0.90000004, 0.024)
+
+[node name="notice_board" type="Node3D" unique_id=677715119]
+metadata/size = Vector3(1.2, 0.9, 0.024)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1490
+metadata/gi = "static"
+metadata/description = "cork notice board 1.2 x 0.9 m with rosters, posters and notes"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1893604321]
+mesh = ExtResource("1_8c6w0")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=640091306]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=93002820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.012)
+shape = SubResource("BoxShape3D_w4mww")

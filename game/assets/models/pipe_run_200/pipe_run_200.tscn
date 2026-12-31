@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pipe_run_200/pipe_run_200.res" id="1_p60wp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8w50o"]
+size = Vector3(2, 0.5, 0.22)
+
+[node name="pipe_run_200" type="Node3D" unique_id=1556882933]
+metadata/size = Vector3(2, 0.467, 0.22)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 1780
+metadata/gi = "static"
+metadata/description = "two lagged pipes and a bare one on brackets, 2.0 m, tiles; origin on the wall"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1036076654]
+mesh = ExtResource("1_p60wp")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=261462020]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=570052021]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02, -0.11)
+shape = SubResource("BoxShape3D_8w50o")

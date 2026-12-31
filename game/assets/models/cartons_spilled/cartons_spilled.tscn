@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cartons_spilled/cartons_spilled.res" id="1_u6e34"]
+
+[node name="cartons_spilled" type="Node3D" unique_id=90152810]
+metadata/size = Vector3(0.869, 0.14, 0.831)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1344
+metadata/gi = "dynamic"
+metadata/description = "medicine cartons and bottles scattered on the floor, 1.1 m patch"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=104459775]
+gi_mode = 2
+mesh = ExtResource("1_u6e34")

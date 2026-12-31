@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_side_table/ph_side_table.res" id="1_xp8wl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f3hx6"]
+size = Vector3(0.5488286, 0.2425164, 0.44882846)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fgkaf"]
+size = Vector3(0.5488285, 0.051535666, 0.44882846)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bojex"]
+size = Vector3(0.5500001, 0.5487577, 0.04596971)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qt5ik"]
+size = Vector3(0.5500001, 0.5487577, 0.04596971)
+
+[node name="ph_side_table" type="Node3D" unique_id=2139503374]
+metadata/size = Vector3(0.55000013, 0.5506623, 0.45000008)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 2756
+metadata/gi = "static"
+metadata/description = "small open side table, dark stained"
+metadata/movable = true
+metadata/mass = 7.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1724288820]
+mesh = ExtResource("1_xp8wl")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2104547755]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1694864660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42940408, 0)
+shape = SubResource("BoxShape3D_f3hx6")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=9721244]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.027086664, 0)
+shape = SubResource("BoxShape3D_fgkaf")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=801227819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9802322e-08, 0.27628344, -0.20201519)
+shape = SubResource("BoxShape3D_bojex")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1884640006]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9802322e-08, 0.27628344, 0.20201519)
+shape = SubResource("BoxShape3D_qt5ik")

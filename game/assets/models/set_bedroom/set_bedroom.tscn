@@ -1,0 +1,128 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/bed_platform_unmade/bed_platform_unmade.tscn" id="1_agyas"]
+[ext_resource type="PackedScene" path="res://assets/models/bedside_table/bedside_table.tscn" id="2_keu66"]
+[ext_resource type="PackedScene" path="res://assets/models/table_lamp_ceramic/table_lamp_ceramic.tscn" id="3_h5hd5"]
+[ext_resource type="PackedScene" path="res://assets/models/tumbler_water/tumbler_water.tscn" id="4_vupq7"]
+[ext_resource type="PackedScene" path="res://assets/models/telephone_off_hook/telephone_off_hook.tscn" id="5_w5hti"]
+[ext_resource type="PackedScene" path="res://assets/models/books_stack/books_stack.tscn" id="6_ynoo8"]
+[ext_resource type="PackedScene" path="res://assets/models/slippers_pair/slippers_pair.tscn" id="7_7uvss"]
+[ext_resource type="PackedScene" path="res://assets/models/suitcase_half_packed/suitcase_half_packed.tscn" id="8_dpuy2"]
+[ext_resource type="PackedScene" path="res://assets/models/rug_dark/rug_dark.tscn" id="9_ufv4j"]
+
+[node name="set_bedroom" type="Node3D" unique_id=581960101]
+metadata/size = Vector3(3.6822324, 0.9888696, 2.9919128)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 36212
+metadata/gi = "static"
+metadata/description = "Unmade bed with both bedside tables, slippers, suitcase on the floor"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="bed_platform_unmade" type="Node3D" parent="." unique_id=1919289203 instance=ExtResource("1_agyas")]
+metadata/size = Vector3(1.9, 0.98088044, 2.22)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 18850
+metadata/gi = "static"
+metadata/description = "The same bed slept in: duvet thrown back in heavy folds, dented pillows, creased sheet"
+metadata/source = "villa"
+
+[node name="bedside_table" type="Node3D" parent="." unique_id=1667777423 instance=ExtResource("2_keu66")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.18, 0, 0.8)
+metadata/size = Vector3(0.5, 0.452, 0.456)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 432
+metadata/gi = "static"
+metadata/description = "Bedside table, one drawer slightly open, open shelf"
+metadata/source = "villa"
+
+[node name="table_lamp_ceramic" type="Node3D" parent="." unique_id=1721829998 instance=ExtResource("3_h5hd5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.18, 0.452, 0.85)
+metadata/size = Vector3(0.302, 0.46, 0.302)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3688
+metadata/gi = "dynamic"
+metadata/description = "Table lamp, ribbed black ceramic base, linen shade, lit"
+metadata/source = "villa"
+
+[node name="tumbler_water" type="Node3D" parent="." unique_id=760559515 instance=ExtResource("4_vupq7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.03, 0.452, 0.7)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 392
+metadata/gi = "dynamic"
+metadata/description = "Water glass, half full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="bedside_table2" type="Node3D" parent="." unique_id=1603841810 instance=ExtResource("2_keu66")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.18, 0, 0.8)
+metadata/size = Vector3(0.5, 0.452, 0.456)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 432
+metadata/gi = "static"
+metadata/description = "Bedside table, one drawer slightly open, open shelf"
+metadata/source = "villa"
+
+[node name="telephone_off_hook" type="Node3D" parent="." unique_id=669641712 instance=ExtResource("5_w5hti")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.18, 0.452, 0.78)
+metadata/size = Vector3(0.41942224, 0.058955, 0.23584494)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2262
+metadata/gi = "dynamic"
+metadata/description = "Desk telephone, receiver lying beside it, cord stretched"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="books_stack" type="Node3D" parent="." unique_id=2092794934 instance=ExtResource("6_ynoo8")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, 1.2, 0.452, 0.9)
+metadata/size = Vector3(0.2597317, 0.117152385, 0.19125256)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 424
+metadata/gi = "dynamic"
+metadata/description = "Four books lying in a stack"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 3.0
+
+[node name="slippers_pair" type="Node3D" parent="." unique_id=2121638275 instance=ExtResource("7_7uvss")]
+transform = Transform3D(0.34202015, 0, 0.9396926, 0, 1, 0, -0.9396926, 0, 0.34202015, 1.2, 0, -0.1)
+metadata/size = Vector3(0.26131564, 0.07499148, 0.3282522)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1840
+metadata/gi = "dynamic"
+metadata/description = "Grey felt slippers by the bed"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="suitcase_half_packed" type="Node3D" parent="." unique_id=1310668654 instance=ExtResource("8_dpuy2")]
+transform = Transform3D(0.17364822, 0, 0.9848077, 0, 1, 0, -0.9848077, 0, 0.17364822, -1.5, 0, -0.55)
+metadata/size = Vector3(0.72, 0.15198386, 1.2003593)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 5252
+metadata/gi = "dynamic"
+metadata/description = "Hard-shell suitcase open on the bed or floor, half packed, a shirt hanging out"
+metadata/source = "villa"
+
+[node name="rug_dark" type="Node3D" parent="." unique_id=1724413655 instance=ExtResource("9_ufv4j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, -1)
+metadata/size = Vector3(2.4031358, 0.060286183, 1.703852)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2640
+metadata/gi = "static"
+metadata/description = "Dark flat-woven rug 2.4 x 1.7 m, one corner turned up"
+metadata/source = "villa"

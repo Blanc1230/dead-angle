@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/art_field.png" id="1_unlp2"]
+
+[resource]
+resource_name = "art_field"
+albedo_texture = ExtResource("1_unlp2")
+roughness = 0.78
+texture_filter = 5

@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fuse_box/fuse_box.res" id="1_lhdo3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g38br"]
+size = Vector3(0.36, 0.527, 0.12)
+
+[node name="fuse_box" type="Node3D" unique_id=994081829]
+metadata/size = Vector3(0.36, 0.527, 0.12)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1078
+metadata/gi = "dynamic"
+metadata/description = "surface-mounted distribution board, closed steel door"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2067142370]
+gi_mode = 2
+mesh = ExtResource("1_lhdo3")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=401962280]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=162365789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0235, -0.06)
+shape = SubResource("BoxShape3D_g38br")

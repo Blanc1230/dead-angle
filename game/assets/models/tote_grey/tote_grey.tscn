@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/tote_grey/tote_grey.res" id="1_3bs4j"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o4g41"]
+size = Vector3(0.5, 0.3, 0.392)
+
+[node name="tote_grey" type="Node3D" unique_id=314314046]
+metadata/size = Vector3(0.5, 0.3, 0.392)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 400
+metadata/gi = "dynamic"
+metadata/description = "Large grey storage box"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 7.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1357007833]
+gi_mode = 2
+mesh = ExtResource("1_3bs4j")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1081196730]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2113266973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+shape = SubResource("BoxShape3D_o4g41")

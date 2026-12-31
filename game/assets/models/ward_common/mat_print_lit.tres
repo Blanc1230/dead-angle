@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_print.gdshader" id="1_8hesk"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/atlas_ward.png" id="2_1323g"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="3_dj06o"]
+
+[resource]
+resource_name = "print_lit"
+render_priority = 0
+shader = ExtResource("1_8hesk")
+shader_parameter/atlas = ExtResource("2_1323g")
+shader_parameter/grunge = ExtResource("3_dj06o")
+shader_parameter/rough = 0.4
+shader_parameter/dirt = 0.2
+shader_parameter/age = 0.0
+shader_parameter/emit = 1.6

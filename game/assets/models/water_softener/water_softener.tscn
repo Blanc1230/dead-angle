@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/water_softener/water_softener.res" id="1_st4tu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0otdy"]
+size = Vector3(0.32, 0.7, 0.5)
+
+[node name="water_softener" type="Node3D" unique_id=1342274595]
+metadata/size = Vector3(0.33, 0.71, 0.6114127)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 990
+metadata/gi = "static"
+metadata/description = "Water softener: resin tank and brine cabinet with control head, hoses"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2021874550]
+mesh = ExtResource("1_st4tu")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=350281947]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1006428146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+shape = SubResource("BoxShape3D_0otdy")

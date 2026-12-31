@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_pachira_small/ph_pachira_small.res" id="1_qmqu8"]
+
+[node name="ph_pachira_small" type="Node3D" unique_id=1759694551]
+metadata/size = Vector3(0.5031452, 0.7350474, 0.60735697)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 5091
+metadata/gi = "dynamic"
+metadata/description = "pachira bush, for planters"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=389941829]
+gi_mode = 2
+mesh = ExtResource("1_qmqu8")

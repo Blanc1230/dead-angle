@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_exit_lit/sign_exit_lit.res" id="1_6vguj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iu5cq"]
+size = Vector3(0.44, 0.17, 0.0385)
+
+[node name="sign_exit_lit" type="Node3D" unique_id=1892754394]
+metadata/size = Vector3(0.44, 0.17, 0.038)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 362
+metadata/gi = "dynamic"
+metadata/description = "emergency exit sign, lit"
+metadata/Light = {
+"color": "#59c795",
+"kind": "omni",
+"lumens": 30.0,
+"range": 2.6
+}
+metadata/light_state = "on"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1741186626]
+gi_mode = 2
+mesh = ExtResource("1_6vguj")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2117002110]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1213660768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.01925)
+shape = SubResource("BoxShape3D_iu5cq")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1354259068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.12)
+gizmo_extents = 0.05
+metadata/light = {
+"color": "#59c795",
+"kind": "omni",
+"lumens": 30.0,
+"range": 2.6
+}

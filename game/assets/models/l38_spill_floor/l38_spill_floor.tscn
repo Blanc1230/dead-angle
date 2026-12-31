@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_spill_floor/l38_spill_floor.res" id="1_lnpmm"]
+
+[node name="l38_spill_floor" type="Node3D" unique_id=277886845]
+metadata/size = Vector3(0.4675819, 0.0008, 0.22701016)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 1020
+metadata/gi = "dynamic"
+metadata/description = "coffee that ran off the desk, on carpet"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=716005358]
+gi_mode = 2
+mesh = ExtResource("1_lnpmm")

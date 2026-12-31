@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/planter_tree/planter_tree.res" id="1_3so4h"]
+[ext_resource type="ArrayMesh" path="res://assets/models/planter_tree/planter_tree_leaves.res" id="2_djvgr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cbbjh"]
+size = Vector3(0.7, 0.6, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_drmwo"]
+size = Vector3(0.12, 1, 0.12)
+
+[node name="planter_tree" type="Node3D" unique_id=153794474]
+metadata/size = Vector3(2.4318464, 2.894745, 1.9143537)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 8428
+metadata/gi = "static"
+metadata/description = "Square concrete planter 0.7 m with a 2.6 m indoor tree and ferns"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2035742399]
+mesh = ExtResource("1_3so4h")
+
+[node name="Leaves" type="MeshInstance3D" parent="." unique_id=571506011]
+gi_mode = 2
+mesh = ExtResource("2_djvgr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=395158864]
+collision_mask = 0
+metadata/surface = &"concrete"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=212211843]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+shape = SubResource("BoxShape3D_cbbjh")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1638704325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+shape = SubResource("BoxShape3D_drmwo")

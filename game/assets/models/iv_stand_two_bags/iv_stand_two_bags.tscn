@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/iv_stand_two_bags/iv_stand_two_bags.res" id="1_s1myr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i6ja5"]
+size = Vector3(0.05, 1.96, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qf2rd"]
+size = Vector3(0.5, 0.1, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0vl3n"]
+size = Vector3(0.18, 0.22, 0.14)
+
+[node name="iv_stand_two_bags" type="Node3D" unique_id=282595922]
+metadata/size = Vector3(0.614, 2.03, 0.585)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 8202
+metadata/gi = "dynamic"
+metadata/description = "IV stand with two bags, one drained, tangled lines and an infusion pump"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1573350453]
+gi_mode = 2
+mesh = ExtResource("1_s1myr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=531330276]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1087240103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003527, 0.99, 0.022646)
+shape = SubResource("BoxShape3D_i6ja5")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1214954845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003527, 0.06, 0.022646)
+shape = SubResource("BoxShape3D_qf2rd")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=29947524]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=657777659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.003527, 1.12, -0.047354)
+shape = SubResource("BoxShape3D_0vl3n")

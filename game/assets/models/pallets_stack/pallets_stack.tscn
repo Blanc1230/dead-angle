@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pallets_stack/pallets_stack.res" id="1_qt8ne"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jy8im"]
+size = Vector3(1.22, 0.73, 0.82)
+
+[node name="pallets_stack" type="Node3D" unique_id=1011882622]
+metadata/size = Vector3(1.249, 0.73, 0.853)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 10760
+metadata/gi = "static"
+metadata/description = "stack of five pallets"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=3540455]
+mesh = ExtResource("1_qt8ne")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=247892450]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1068215017]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.003947, 0.365, -0.008295)
+shape = SubResource("BoxShape3D_jy8im")

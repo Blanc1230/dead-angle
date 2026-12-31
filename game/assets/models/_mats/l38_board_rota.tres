@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/level38/tex/l38_board_rota.png" id="1_p72mq"]
+
+[resource]
+resource_name = "l38_board_rota"
+albedo_texture = ExtResource("1_p72mq")
+roughness = 0.16
+texture_filter = 5

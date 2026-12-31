@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/chair_conference/chair_conference.res" id="1_x3twf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3ly5m"]
+size = Vector3(0.52, 0.06, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8km8y"]
+size = Vector3(0.5, 0.48, 0.07)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7om4b"]
+size = Vector3(0.1, 0.4, 0.1)
+
+[node name="chair_conference" type="Node3D" unique_id=401670720]
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=472974556]
+gi_mode = 2
+mesh = ExtResource("1_x3twf")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=793076881]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=22678588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0)
+shape = SubResource("BoxShape3D_3ly5m")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1065502300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.69, 0.28)
+shape = SubResource("BoxShape3D_8km8y")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1158892611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+shape = SubResource("BoxShape3D_7om4b")

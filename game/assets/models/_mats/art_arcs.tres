@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/art_arcs.png" id="1_ux8p5"]
+
+[resource]
+resource_name = "art_arcs"
+albedo_texture = ExtResource("1_ux8p5")
+roughness = 0.7
+texture_filter = 5

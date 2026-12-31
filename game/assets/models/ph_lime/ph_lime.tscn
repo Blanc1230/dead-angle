@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_lime/ph_lime.res" id="1_4bt4v"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ukwqm"]
+size = Vector3(0.06014408, 0.07565985, 0.06130803)
+
+[node name="ph_lime" type="Node3D" unique_id=1762908453]
+metadata/size = Vector3(0.06014408, 0.07565985, 0.06130803)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 700
+metadata/gi = "dynamic"
+metadata/description = "lime"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1463166639]
+gi_mode = 2
+mesh = ExtResource("1_4bt4v")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=185312152]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1453115984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.037829924, 0)
+shape = SubResource("BoxShape3D_ukwqm")

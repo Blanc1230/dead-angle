@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/worktop_stainless_sink/worktop_stainless_sink.res" id="1_65x3b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_um77d"]
+size = Vector3(1.8, 0.05, 0.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8yxuc"]
+size = Vector3(1.74, 0.03, 0.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ivn8t"]
+size = Vector3(0.05, 0.9, 0.56)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1c8ku"]
+size = Vector3(0.05, 0.9, 0.56)
+
+[node name="worktop_stainless_sink" type="Node3D" unique_id=889506862]
+metadata/size = Vector3(1.8, 1.165, 0.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 3310
+metadata/gi = "static"
+metadata/description = "stainless worktop 1.8 m with one sink and tap"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=889769237]
+mesh = ExtResource("1_65x3b")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=832081408]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1379268305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, 0)
+shape = SubResource("BoxShape3D_um77d")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=407189472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26, 0)
+shape = SubResource("BoxShape3D_8yxuc")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=2005082596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 0.45, 0)
+shape = SubResource("BoxShape3D_ivn8t")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1534094374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.86, 0.45, 0)
+shape = SubResource("BoxShape3D_1c8ku")

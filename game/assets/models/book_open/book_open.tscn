@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/book_open/book_open.res" id="1_rb0g5"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qyofl"]
+size = Vector3(0.30400002, 0.024611052, 0.21600004)
+
+[node name="book_open" type="Node3D" unique_id=1302739402]
+metadata/size = Vector3(0.30400002, 0.024611052, 0.21600004)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 228
+metadata/gi = "dynamic"
+metadata/description = "Open book, face up"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=356933734]
+gi_mode = 2
+mesh = ExtResource("1_rb0g5")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=630862420]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=727578168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012305526, 0)
+shape = SubResource("BoxShape3D_qyofl")

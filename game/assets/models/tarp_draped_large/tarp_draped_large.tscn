@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/tarp_draped_large/tarp_draped_large.res" id="1_fw734"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qrcv0"]
+size = Vector3(1.2, 0.8, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nebbq"]
+size = Vector3(0.46, 1.08, 0.46)
+
+[node name="tarp_draped_large" type="Node3D" unique_id=1655515395]
+metadata/size = Vector3(2.115, 1.048, 1.334)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 5376
+metadata/gi = "static"
+metadata/description = "tarpaulin over stored furniture, 1.7 x 1.2 x 1.1 m"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=490138717]
+mesh = ExtResource("1_fw734")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1080681876]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=154738927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.102215, 0.382428, -0.022622)
+shape = SubResource("BoxShape3D_qrcv0")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1958178557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.417785, 0.522428, 0.027378)
+shape = SubResource("BoxShape3D_nebbq")

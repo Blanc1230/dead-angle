@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/letters_pile/letters_pile.res" id="1_o0wff"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1m8vr"]
+size = Vector3(0.30248716, 0.01, 0.3548071)
+
+[node name="letters_pile" type="Node3D" unique_id=1941932316]
+metadata/size = Vector3(0.30248716, 0.0072087417, 0.3548071)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 200
+metadata/gi = "dynamic"
+metadata/description = "Small pile of opened letters and envelopes"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.2
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=907098657]
+gi_mode = 2
+mesh = ExtResource("1_o0wff")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=370427905]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=648691819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027405389, 0.0034043707, 0.01234286)
+shape = SubResource("BoxShape3D_1m8vr")

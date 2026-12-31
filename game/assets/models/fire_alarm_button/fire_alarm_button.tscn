@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fire_alarm_button/fire_alarm_button.res" id="1_rtxm4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kxbsu"]
+size = Vector3(0.1, 0.1, 0.0495)
+
+[node name="fire_alarm_button" type="Node3D" unique_id=1429427222]
+metadata/size = Vector3(0.1, 0.1, 0.049)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 342
+metadata/gi = "dynamic"
+metadata/description = "break-glass fire alarm call point"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1993667346]
+gi_mode = 2
+mesh = ExtResource("1_rtxm4")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=359446563]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1876493411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.02475)
+shape = SubResource("BoxShape3D_kxbsu")

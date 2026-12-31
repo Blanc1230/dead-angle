@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/emergency_light/emergency_light.res" id="1_kknjp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_20vfs"]
+size = Vector3(0.3, 0.2229465, 0.09036007)
+
+[node name="emergency_light" type="Node3D" unique_id=133725322]
+metadata/size = Vector3(0.3, 0.223, 0.09)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1068
+metadata/gi = "dynamic"
+metadata/description = "twin-head battery emergency light, on; origin on the wall"
+metadata/Light = {
+"angle": 50.0,
+"kelvin": 5200.0,
+"kind": "spot",
+"lumens": 260.0,
+"range": 7.0
+}
+metadata/light_state = "on"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=702399432]
+gi_mode = 2
+mesh = ExtResource("1_kknjp")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1367836008]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=719814179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.046473, -0.042776)
+shape = SubResource("BoxShape3D_20vfs")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1067602912]
+transform = Transform3D(1, 0, 0, 0, 0.939693, 0.34202, 0, -0.34202, 0.939693, 0, 0.1, -0.16)
+gizmo_extents = 0.05
+metadata/light = {
+"angle": 50.0,
+"kelvin": 5200.0,
+"kind": "spot",
+"lumens": 260.0,
+"range": 7.0
+}

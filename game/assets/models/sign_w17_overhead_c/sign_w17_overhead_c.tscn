@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_w17_overhead_c/sign_w17_overhead_c.res" id="1_6caec"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dyk63"]
+size = Vector3(1.212, 0.801, 0.031197693)
+
+[node name="sign_w17_overhead_c" type="Node3D" unique_id=1442598474]
+metadata/size = Vector3(1.212, 0.801, 0.031)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 656
+metadata/gi = "dynamic"
+metadata/description = "overhead direction sign, two lines, double sided, hangs 0.42 m below the ceiling"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=237681183]
+gi_mode = 2
+mesh = ExtResource("1_6caec")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1049581876]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=679918544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4005, 0)
+shape = SubResource("BoxShape3D_dyk63")

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/book_spines.png" id="1_87g7p"]
+
+[resource]
+resource_name = "book_spines"
+albedo_texture = ExtResource("1_87g7p")
+roughness = 0.75
+texture_filter = 5

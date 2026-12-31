@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/credenza/credenza.res" id="1_1m173"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ecgcw"]
+size = Vector3(2, 0.662, 0.47)
+
+[node name="credenza" type="Node3D" unique_id=1450099122]
+metadata/size = Vector3(2, 0.662, 0.482)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 548
+metadata/gi = "static"
+metadata/description = "Low walnut credenza 2.0 m, four doors, black plinth, stone top"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1430247233]
+mesh = ExtResource("1_1m173")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1135441126]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1658667672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.331, 0)
+shape = SubResource("BoxShape3D_ecgcw")

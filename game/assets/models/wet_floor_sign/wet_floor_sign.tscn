@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wet_floor_sign/wet_floor_sign.res" id="1_q5ip7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2sili"]
+size = Vector3(0.29, 0.63, 0.32)
+
+[node name="wet_floor_sign" type="Node3D" unique_id=139870176]
+metadata/size = Vector3(0.29, 0.635, 0.299)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 664
+metadata/gi = "dynamic"
+metadata/description = "folding wet floor sign, standing"
+metadata/movable = true
+metadata/mass = 0.9
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1773185464]
+gi_mode = 2
+mesh = ExtResource("1_q5ip7")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1717072436]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1483078532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3157, 0)
+shape = SubResource("BoxShape3D_2sili")

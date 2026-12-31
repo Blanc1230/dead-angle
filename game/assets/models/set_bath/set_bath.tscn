@@ -1,0 +1,81 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/bathtub_oval/bathtub_oval.tscn" id="1_g8rqn"]
+[ext_resource type="PackedScene" path="res://assets/models/tub_filler/tub_filler.tscn" id="2_7kfa4"]
+[ext_resource type="PackedScene" path="res://assets/models/side_table_drum/side_table_drum.tscn" id="3_1ggs2"]
+[ext_resource type="PackedScene" path="res://assets/models/toiletries/toiletries.tscn" id="4_68y3k"]
+[ext_resource type="PackedScene" path="res://assets/models/towel_floor/towel_floor.tscn" id="5_bhgoe"]
+[ext_resource type="PackedScene" path="res://assets/models/towels_folded/towels_folded.tscn" id="6_n7pux"]
+
+[node name="set_bath" type="Node3D" unique_id=1823171289]
+metadata/size = Vector3(2.3054688, 1.0000222, 1.7218953)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 12884
+metadata/gi = "static"
+metadata/description = "Tub with filler, towel dropped, side table with toiletries"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="bathtub_oval" type="Node3D" parent="." unique_id=1147797627 instance=ExtResource("1_g8rqn")]
+metadata/size = Vector3(1.702, 0.577, 0.802)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2332
+metadata/gi = "static"
+metadata/description = "Freestanding oval tub 1.7 x 0.8 m, matt white mineral cast, waste and overflow"
+metadata/source = "villa"
+
+[node name="tub_filler" type="Node3D" parent="." unique_id=948376166 instance=ExtResource("2_7kfa4")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0, 0, 0.5)
+metadata/size = Vector3(0.22, 0.9977086, 0.313649)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1620
+metadata/gi = "static"
+metadata/description = "Floor-standing black tub mixer with hand shower"
+metadata/source = "villa"
+
+[node name="side_table_drum" type="Node3D" parent="." unique_id=25100404 instance=ExtResource("3_1ggs2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 0, -0.1)
+metadata/size = Vector3(0.45, 0.472, 0.45)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1056
+metadata/gi = "static"
+metadata/description = "Round walnut drum side table, 0.45 m"
+metadata/source = "villa"
+
+[node name="toiletries" type="Node3D" parent="." unique_id=1390065705 instance=ExtResource("4_68y3k")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, 1.15, 0.466, -0.1)
+metadata/size = Vector3(0.28, 0.18415459, 0.15)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1568
+metadata/gi = "dynamic"
+metadata/description = "Tray with toothbrush glass, bottles and cream jar"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="towel_floor" type="Node3D" parent="." unique_id=1799797446 instance=ExtResource("5_bhgoe")]
+transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, -0.5, 0, -0.72)
+metadata/size = Vector3(0.60545874, 0.21120629, 0.3688578)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3464
+metadata/gi = "dynamic"
+metadata/description = "Damp towel dropped on the floor"
+metadata/source = "villa"
+
+[node name="towels_folded" type="Node3D" parent="." unique_id=1643525844 instance=ExtResource("6_n7pux")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.15, 0, 0.55)
+metadata/size = Vector3(0.3330171, 0.17105117, 0.24647817)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2844
+metadata/gi = "dynamic"
+metadata/description = "Stack of three folded towels"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0

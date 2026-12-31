@@ -1,0 +1,35 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_cloth.gdshader" id="1_omj76"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/m_weave.png" id="2_0gjc0"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/n_weave.png" id="3_1i3yj"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="4_1c30v"]
+
+[resource]
+resource_name = "canvas_od"
+render_priority = 0
+shader = ExtResource("1_omj76")
+shader_parameter/grunge = ExtResource("4_1c30v")
+shader_parameter/detail_normal = ExtResource("3_1i3yj")
+shader_parameter/detail_mod = ExtResource("2_0gjc0")
+shader_parameter/base_color = Color(0.30980393, 0.32156864, 0.2509804, 1)
+shader_parameter/aged_color = Color(0.35686275, 0.3529412, 0.27058825, 1)
+shader_parameter/under_color = Color(0.3137255, 0.2901961, 0.26666668, 1)
+shader_parameter/rim_color = Color(0.29411766, 0.2, 0.14117648, 1)
+shader_parameter/dust_color = null
+shader_parameter/age = 0.7
+shader_parameter/metal = 0.0
+shader_parameter/rough = 0.94
+shader_parameter/rough_var = 0.4
+shader_parameter/detail_scale = 9.0
+shader_parameter/detail_strength = 0.8
+shader_parameter/lum_mod = 1.4
+shader_parameter/chips = -1.0
+shader_parameter/chip_edge = 0.0
+shader_parameter/under_metal = 0.6
+shader_parameter/under_rough = 0.6
+shader_parameter/scratch = 0.0
+shader_parameter/dirt = 0.6
+shader_parameter/dust = 0.3
+shader_parameter/backlight = 0.0
+shader_parameter/mesh_open = 0.0

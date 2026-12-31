@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/papers_scattered_a/papers_scattered_a.res" id="1_ujcml"]
+
+[node name="papers_scattered_a" type="Node3D" unique_id=986068775]
+metadata/size = Vector3(1.131, 0.058, 1.226)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1360
+metadata/gi = "dynamic"
+metadata/description = "patient records scattered on the floor, 1.2 m patch"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=488462115]
+gi_mode = 2
+mesh = ExtResource("1_ujcml")

@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/place_setting_eaten/place_setting_eaten.res" id="1_aebqx"]
+
+[node name="place_setting_eaten" type="Node3D" unique_id=2072768288]
+metadata/size = Vector3(0.5568293, 0.215, 0.401)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 4488
+metadata/gi = "dynamic"
+metadata/description = "Place setting, half-eaten meal, crossed cutlery, wine and water glass, crumpled napkin. Front = the diner's side"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=630373090]
+gi_mode = 2
+mesh = ExtResource("1_aebqx")

@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/hifi_amp/hifi_amp.res" id="1_c0i7x"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6konx"]
+size = Vector3(0.434, 0.114999995, 0.36200002)
+
+[node name="hifi_amp" type="Node3D" unique_id=2054808239]
+metadata/size = Vector3(0.434, 0.114999995, 0.36200002)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1674
+metadata/gi = "static"
+metadata/description = "Integrated amplifier, brushed front, three knobs"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 9.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=759404211]
+mesh = ExtResource("1_c0i7x")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=275861680]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1606714404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.057499997, -0.005999997)
+shape = SubResource("BoxShape3D_6konx")

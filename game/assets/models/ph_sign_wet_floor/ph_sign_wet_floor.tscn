@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_sign_wet_floor/ph_sign_wet_floor.res" id="1_bmbu1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mp700"]
+size = Vector3(0.30005485, 0.629544, 0.35850933)
+
+[node name="ph_sign_wet_floor" type="Node3D" unique_id=1917894489]
+metadata/size = Vector3(0.30005485, 0.629544, 0.35850933)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 228
+metadata/gi = "dynamic"
+metadata/description = "folding wet-floor sign"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=574826864]
+gi_mode = 2
+mesh = ExtResource("1_bmbu1")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1558747332]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=717323952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.314772, 0)
+shape = SubResource("BoxShape3D_mp700")

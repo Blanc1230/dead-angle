@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ivy_wall/ivy_wall.res" id="1_o3x4a"]
+
+[node name="ivy_wall" type="Node3D" unique_id=8687884]
+metadata/size = Vector3(2.47606, 2.3821223, 0.54894316)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2680
+metadata/gi = "dynamic"
+metadata/description = "Loose climbing plant for a concrete wall, 1.6 x 2.4 m, wind. Origin at the foot"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1677579060]
+gi_mode = 2
+mesh = ExtResource("1_o3x4a")

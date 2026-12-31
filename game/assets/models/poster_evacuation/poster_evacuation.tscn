@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/poster_evacuation/poster_evacuation.res" id="1_ve63r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8udwd"]
+size = Vector3(0.6, 0.43, 0.018)
+
+[node name="poster_evacuation" type="Node3D" unique_id=1878289544]
+metadata/size = Vector3(0.6, 0.43, 0.018)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 822
+metadata/gi = "dynamic"
+metadata/description = "evacuation plan in an aluminium frame"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1072330618]
+gi_mode = 2
+mesh = ExtResource("1_ve63r")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1203659613]
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1470198702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.009)
+shape = SubResource("BoxShape3D_8udwd")

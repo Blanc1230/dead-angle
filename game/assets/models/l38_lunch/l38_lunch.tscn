@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_lunch/l38_lunch.res" id="1_qonug"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wb37o"]
+size = Vector3(0.272139, 0.0476, 0.4012564)
+
+[node name="l38_lunch" type="Node3D" unique_id=1868334055]
+metadata/size = Vector3(0.272139, 0.0476, 0.4012564)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 7736
+metadata/gi = "dynamic"
+metadata/description = "half-eaten lunch box, rice, vegetables, chopsticks across the corner"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1925092740]
+gi_mode = 2
+mesh = ExtResource("1_qonug")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1445807213]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1740612973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.010399581, 0.0238, -0.09810257)
+shape = SubResource("BoxShape3D_wb37o")

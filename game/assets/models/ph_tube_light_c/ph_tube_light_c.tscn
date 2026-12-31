@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_tube_light_c/ph_tube_light_c.res" id="1_wr6ca"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7j3w2"]
+size = Vector3(0.9109227, 0.034076117, 0.04016953)
+
+[node name="ph_tube_light_c" type="Node3D" unique_id=1466205951]
+metadata/size = Vector3(0.9121809, 0.03535317, 0.04044725)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 2056
+metadata/gi = "static"
+metadata/description = "fluorescent batten with side wings"
+metadata/lamp_surface = 1
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2027378097]
+mesh = ExtResource("1_wr6ca")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1489550638]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=488913941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4901161e-07, -0.017038058, 8.2526356e-05)
+shape = SubResource("BoxShape3D_7j3w2")

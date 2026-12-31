@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/medicine_cabinet/medicine_cabinet.res" id="1_butlm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6t6cr"]
+size = Vector3(0.9, 1.8, 0.44)
+
+[node name="medicine_cabinet" type="Node3D" unique_id=16851978]
+metadata/size = Vector3(0.904, 1.8, 0.457)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 13694
+metadata/gi = "static"
+metadata/description = "steel medicine cabinet, glazed upper doors, stocked, solid lower doors"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=805012387]
+mesh = ExtResource("1_butlm")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=358409015]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=798767026]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0.0185)
+shape = SubResource("BoxShape3D_6t6cr")

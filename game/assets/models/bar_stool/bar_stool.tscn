@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bar_stool/bar_stool.res" id="1_np5r2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f2xpa"]
+size = Vector3(0.4, 0.69, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a6lab"]
+size = Vector3(0.4, 0.18, 0.05)
+
+[node name="bar_stool" type="Node3D" unique_id=746195225]
+metadata/size = Vector3(0.41872573, 0.85434777, 0.44136286)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2748
+metadata/gi = "static"
+metadata/description = "Counter stool 0.66 m, black steel, cognac leather seat with low back"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1765165319]
+mesh = ExtResource("1_np5r2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1033272512]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=83563652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.345, 0)
+shape = SubResource("BoxShape3D_f2xpa")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1987156644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0.21)
+shape = SubResource("BoxShape3D_a6lab")

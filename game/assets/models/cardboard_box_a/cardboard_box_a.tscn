@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cardboard_box_a/cardboard_box_a.res" id="1_p2ywa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ybrxx"]
+size = Vector3(0.45857066, 0.3212008, 0.35718167)
+
+[node name="cardboard_box_a" type="Node3D" unique_id=714941203]
+metadata/size = Vector3(0.459, 0.321, 0.357)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1090
+metadata/gi = "dynamic"
+metadata/description = "sealed carton 0.45 x 0.35 x 0.32 m, printed"
+metadata/movable = true
+metadata/mass = 5.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=409513818]
+gi_mode = 2
+mesh = ExtResource("1_p2ywa")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1725008902]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=261699234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1606, 0)
+shape = SubResource("BoxShape3D_ybrxx")

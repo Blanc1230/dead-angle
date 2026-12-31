@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/workbench/workbench.res" id="1_q47ke"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a58u8"]
+size = Vector3(1.8, 0.9, 0.7)
+
+[node name="workbench" type="Node3D" unique_id=359789048]
+metadata/size = Vector3(1.8, 1.03, 0.83)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2560
+metadata/gi = "static"
+metadata/description = "Workbench 1.8 m, thick oak top, steel frame, vice, drawers, clutter shelf"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=208000593]
+mesh = ExtResource("1_q47ke")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1480164311]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1508263905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_a58u8")

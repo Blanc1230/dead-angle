@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/troffer_120_flicker/troffer_120_flicker.res" id="1_41q6w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_umndm"]
+size = Vector3(1.2, 0.094, 0.6)
+
+[node name="troffer_120_flicker" type="Node3D" unique_id=70571767]
+metadata/size = Vector3(1.2, 0.094, 0.6)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 2364
+metadata/gi = "dynamic"
+metadata/description = "recessed 1.2 x 0.6 m fluorescent troffer with louvre, one failing tube, for flicker; ceiling plane at the origin, needs an opening"
+metadata/Light = {
+"kelvin": 4600.0,
+"kind": "area",
+"lumens": 700.0,
+"range": 7.0,
+"size": [1.14, 0.56]
+}
+metadata/light_state = "flicker"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1377204922]
+gi_mode = 2
+mesh = ExtResource("1_41q6w")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1580511178]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=403890155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.041, 0)
+shape = SubResource("BoxShape3D_umndm")
+
+[node name="Light" type="Marker3D" parent="." unique_id=312878591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.06, 0)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 4600.0,
+"kind": "area",
+"lumens": 700.0,
+"range": 7.0,
+"size": [1.14, 0.56]
+}

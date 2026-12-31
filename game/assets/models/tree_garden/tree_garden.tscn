@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/tree_garden/tree_garden.res" id="1_u25op"]
+[ext_resource type="ArrayMesh" path="res://assets/models/tree_garden/tree_garden_leaves.res" id="2_6w0ea"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_35dhp"]
+size = Vector3(0.24, 1.8, 0.24)
+
+[node name="tree_garden" type="Node3D" unique_id=1173691159]
+metadata/size = Vector3(2.9972274, 3.5816827, 3.2559185)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 12648
+metadata/gi = "static"
+metadata/description = "Multi-stem tree for the interior garden, 3.6 m, light airy crown, alpha-tested leaves with wind"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1161958800]
+mesh = ExtResource("1_u25op")
+
+[node name="Leaves" type="MeshInstance3D" parent="." unique_id=376395633]
+gi_mode = 2
+mesh = ExtResource("2_6w0ea")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=334254440]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1498530052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("BoxShape3D_35dhp")

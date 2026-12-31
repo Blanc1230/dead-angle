@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wash_basin/wash_basin.res" id="1_xx08n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5gvrq"]
+size = Vector3(0.56, 0.22, 0.43)
+
+[node name="wash_basin" type="Node3D" unique_id=777861767]
+metadata/size = Vector3(0.56, 1.349, 0.437)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 2916
+metadata/gi = "static"
+metadata/description = "wall-hung wash basin with elbow taps, trap, splash tiles and a fogged mirror; origin on the wall at floor level"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=338684715]
+mesh = ExtResource("1_xx08n")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=931023198]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=288989327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -0.215)
+shape = SubResource("BoxShape3D_5gvrq")

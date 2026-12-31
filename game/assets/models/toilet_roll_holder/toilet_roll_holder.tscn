@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/toilet_roll_holder/toilet_roll_holder.res" id="1_feuj2"]
+
+[node name="toilet_roll_holder" type="Node3D" unique_id=1092335427]
+metadata/size = Vector3(0.16, 0.15501295, 0.13386588)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 604
+metadata/gi = "dynamic"
+metadata/description = "Toilet roll on a black holder, loose end hanging"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1641542613]
+gi_mode = 2
+mesh = ExtResource("1_feuj2")

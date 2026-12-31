@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/binder_open/binder_open.res" id="1_805y1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7wxj1"]
+size = Vector3(0.57, 0.046499494, 0.31)
+
+[node name="binder_open" type="Node3D" unique_id=1838182080]
+metadata/size = Vector3(0.57, 0.046, 0.31)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1060
+metadata/gi = "dynamic"
+metadata/description = "open file with patient notes"
+metadata/movable = true
+metadata/mass = 0.7
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1912668125]
+gi_mode = 2
+mesh = ExtResource("1_805y1")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=23807140]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=912357861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02325, 0)
+shape = SubResource("BoxShape3D_7wxj1")

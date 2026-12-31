@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/books_stack_tall/books_stack_tall.res" id="1_i6l5w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j736f"]
+size = Vector3(0.33036909, 0.27041233, 0.2521367)
+
+[node name="books_stack_tall" type="Node3D" unique_id=1247711776]
+metadata/size = Vector3(0.33036909, 0.27041233, 0.2521367)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 954
+metadata/gi = "dynamic"
+metadata/description = "Floor stack of nine books"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 9.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1373986357]
+gi_mode = 2
+mesh = ExtResource("1_i6l5w")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=513634955]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=278371368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.828636e-06, 0.13520615, -0.0013188169)
+shape = SubResource("BoxShape3D_j736f")

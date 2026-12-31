@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/iv_stand_empty/iv_stand_empty.res" id="1_wr6s1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dipc7"]
+size = Vector3(0.05, 1.74, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ign6v"]
+size = Vector3(0.5, 0.1, 0.5)
+
+[node name="iv_stand_empty" type="Node3D" unique_id=468825051]
+metadata/size = Vector3(0.6, 1.79, 0.572)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 4780
+metadata/gi = "dynamic"
+metadata/description = "IV stand without bags, hooks turned"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=300371583]
+gi_mode = 2
+mesh = ExtResource("1_wr6s1")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=734609043]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=518551297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001883, 0.87, 0.023658)
+shape = SubResource("BoxShape3D_dipc7")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=630750278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.001883, 0.06, 0.023658)
+shape = SubResource("BoxShape3D_ign6v")

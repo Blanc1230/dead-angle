@@ -1,0 +1,106 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_body.res" id="1_6omqs"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_bolt.res" id="2_4ct3d"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_charginghandle.res" id="3_egskf"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_trigger.res" id="4_rqq6e"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_selector.res" id="5_lgmkq"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_magazine.res" id="6_i5udm"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_round.res" id="7_pjp6o"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/halden6/halden6_stock.res" id="8_oon6y"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_enclosed.res" id="9_wo1ne"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_enclosed_glassfront.res" id="10_w43de"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_enclosed_glassrear.res" id="11_vrq73"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_light.res" id="12_7l7gd"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_iron_front.res" id="13_2mwsl"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_iron_rear.res" id="14_c50nf"]
+
+[node name="Halden6" type="Node3D" unique_id=944344611]
+metadata/bolt_travel = 0.076
+metadata/trigger_deg = 14.0
+metadata/mag_drop = Vector3(0, -0.3, 0)
+metadata/hand_pose_r = &"rifle_grip"
+metadata/hand_pose_l = &"handguard"
+metadata/colour_scheme = &"fjord"
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=1455547804]
+mesh = ExtResource("1_6omqs")
+
+[node name="Bolt" type="MeshInstance3D" parent="." unique_id=722901786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.078, -0.09)
+mesh = ExtResource("2_4ct3d")
+
+[node name="ChargingHandle" type="MeshInstance3D" parent="." unique_id=692262299]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018, 0.0832, -0.157)
+mesh = ExtResource("3_egskf")
+
+[node name="Trigger" type="MeshInstance3D" parent="." unique_id=246300020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.046, -0.058)
+mesh = ExtResource("4_rqq6e")
+
+[node name="Selector" type="MeshInstance3D" parent="." unique_id=1053058162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.049, -0.006)
+mesh = ExtResource("5_lgmkq")
+
+[node name="Magazine" type="MeshInstance3D" parent="." unique_id=352573952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.055, -0.133)
+mesh = ExtResource("6_i5udm")
+
+[node name="Round" type="MeshInstance3D" parent="Magazine" unique_id=236757422]
+mesh = ExtResource("7_pjp6o")
+
+[node name="Stock" type="MeshInstance3D" parent="." unique_id=588399018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.072, 0.072)
+mesh = ExtResource("8_oon6y")
+
+[node name="Sight" type="MeshInstance3D" parent="." unique_id=1203718769]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.111, -0.118)
+mesh = ExtResource("9_wo1ne")
+
+[node name="GlassFront" type="MeshInstance3D" parent="Sight" unique_id=1850124152]
+cast_shadow = 0
+mesh = ExtResource("10_w43de")
+
+[node name="GlassRear" type="MeshInstance3D" parent="Sight" unique_id=1390999696]
+cast_shadow = 0
+mesh = ExtResource("11_vrq73")
+
+[node name="Light" type="MeshInstance3D" parent="." unique_id=946778999]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0235, 0.078, -0.41)
+mesh = ExtResource("12_7l7gd")
+
+[node name="SightFront" type="MeshInstance3D" parent="." unique_id=1026236031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.111, -0.428)
+mesh = ExtResource("13_2mwsl")
+
+[node name="SightRear" type="MeshInstance3D" parent="." unique_id=1352204935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.111, 0.036)
+mesh = ExtResource("14_c50nf")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=1085084795]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.078, -0.541)
+gizmo_extents = 0.03
+
+[node name="Eject" type="Marker3D" parent="." unique_id=1696410332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021, 0.078, -0.095)
+gizmo_extents = 0.03
+
+[node name="MagWell" type="Marker3D" parent="." unique_id=2087649688]
+transform = Transform3D(1, 0, 0, 0, 0.9982049, -0.059892293, 0, 0.059892293, 0.9982049, 0, 0.055, -0.133)
+gizmo_extents = 0.03
+
+[node name="LightMount" type="Marker3D" parent="." unique_id=1945831171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.037, 0.078, -0.456)
+gizmo_extents = 0.03
+
+[node name="SightLine" type="Marker3D" parent="." unique_id=2105191352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.146, -0.088)
+gizmo_extents = 0.03
+
+[node name="GripR" type="Marker3D" parent="." unique_id=1540262822]
+transform = Transform3D(0.24036247, 0.9647212, -0.10741993, -0.966592, 0.22772962, -0.11763994, -0.089027025, 0.13210747, 0.9872294, 0.01252, -0.01255, 0.02996)
+gizmo_extents = 0.03
+
+[node name="GripL" type="Marker3D" parent="." unique_id=1663482694]
+transform = Transform3D(-0.68633467, 0.2078723, -0.696946, -0.13854134, -0.97810453, -0.15529911, -0.71396846, -0.010031328, 0.700106, -0.00267, 0.04568, -0.26673)
+gizmo_extents = 0.03

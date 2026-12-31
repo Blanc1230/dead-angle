@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/binders_row_office/binders_row_office.res" id="1_pxiff"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ukl31"]
+size = Vector3(0.6284765, 0.32262656, 0.282)
+
+[node name="binders_row_office" type="Node3D" unique_id=1442465729]
+metadata/size = Vector3(0.6284765, 0.32262656, 0.282)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 1302
+metadata/gi = "dynamic"
+metadata/description = "Seven lever-arch files in a row, one missing, one leaning"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 6.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1481369512]
+gi_mode = 2
+mesh = ExtResource("1_pxiff")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=784692233]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1518181392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.029238254, 0.16131328, -0.0009999999)
+shape = SubResource("BoxShape3D_ukl31")

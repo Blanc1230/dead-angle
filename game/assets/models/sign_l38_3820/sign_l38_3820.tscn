@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_l38_3820/sign_l38_3820.res" id="1_u0j7h"]
+
+[node name="sign_l38_3820" type="Node3D" unique_id=1440914320]
+metadata/size = Vector3(0.2, 0.2, 0.004)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 126
+metadata/gi = "dynamic"
+metadata/description = "door plate 3820 Pantry"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=327328374]
+gi_mode = 2
+mesh = ExtResource("1_u0j7h")

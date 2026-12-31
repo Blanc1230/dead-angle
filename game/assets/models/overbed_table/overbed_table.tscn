@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/overbed_table/overbed_table.res" id="1_er05w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5avok"]
+size = Vector3(0.8, 0.03, 0.42)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w074k"]
+size = Vector3(0.05, 0.86, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lc5vl"]
+size = Vector3(0.72, 0.08, 0.42)
+
+[node name="overbed_table" type="Node3D" unique_id=997187071]
+metadata/size = Vector3(0.81, 0.962, 0.454)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 4052
+metadata/gi = "dynamic"
+metadata/description = "overbed table on a C-frame, chipped laminate top"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1331700700]
+gi_mode = 2
+mesh = ExtResource("1_er05w")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2102523172]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1870872414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, -0.00018)
+shape = SubResource("BoxShape3D_5avok")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=156251887]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1564305776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.5, -0.00018)
+shape = SubResource("BoxShape3D_w074k")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body2" unique_id=1927758041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02, 0.06, -0.00018)
+shape = SubResource("BoxShape3D_lc5vl")

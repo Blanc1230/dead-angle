@@ -1,0 +1,34 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_surface.gdshader" id="1_m6wkh"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/m_brush.png" id="2_husus"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/n_brush.png" id="3_j8hfu"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="4_6d8pp"]
+
+[resource]
+resource_name = "alu"
+render_priority = 0
+shader = ExtResource("1_m6wkh")
+shader_parameter/grunge = ExtResource("4_6d8pp")
+shader_parameter/detail_normal = ExtResource("3_j8hfu")
+shader_parameter/detail_mod = ExtResource("2_husus")
+shader_parameter/base_color = Color(0.7058824, 0.70980394, 0.69411767, 1)
+shader_parameter/aged_color = Color(0.5921569, 0.58431375, 0.5529412, 1)
+shader_parameter/under_color = Color(0.3137255, 0.2901961, 0.26666668, 1)
+shader_parameter/rim_color = Color(0.29411766, 0.2, 0.14117648, 1)
+shader_parameter/dust_color = null
+shader_parameter/age = 0.5
+shader_parameter/metal = 0.95
+shader_parameter/rough = 0.42
+shader_parameter/rough_var = 0.4
+shader_parameter/detail_scale = 7.0
+shader_parameter/detail_strength = 0.3
+shader_parameter/lum_mod = 0.6
+shader_parameter/chips = -1.0
+shader_parameter/chip_edge = 0.0
+shader_parameter/under_metal = 0.6
+shader_parameter/under_rough = 0.6
+shader_parameter/scratch = 0.5
+shader_parameter/dirt = 0.6
+shader_parameter/dust = 0.35
+shader_parameter/backlight = 0.0

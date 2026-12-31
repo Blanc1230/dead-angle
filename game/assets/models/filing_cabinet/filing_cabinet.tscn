@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/filing_cabinet/filing_cabinet.res" id="1_jw2ml"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n41y1"]
+size = Vector3(0.46, 1.32, 0.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_agal0"]
+size = Vector3(0.44, 0.31, 0.32)
+
+[node name="filing_cabinet" type="Node3D" unique_id=1978401086]
+metadata/size = Vector3(0.46, 1.32, 0.949)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17", "residence")
+metadata/tris = 1076
+metadata/gi = "static"
+metadata/description = "Four-drawer steel filing cabinet, one drawer pulled out with hanging folders"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=798668920]
+mesh = ExtResource("1_jw2ml")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1722853761]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=943667632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.66, 0)
+shape = SubResource("BoxShape3D_n41y1")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1111211760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.825, -0.47)
+shape = SubResource("BoxShape3D_agal0")

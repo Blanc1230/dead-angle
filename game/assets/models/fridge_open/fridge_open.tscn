@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fridge_open/fridge_open.res" id="1_pbgui"]
+[ext_resource type="ArrayMesh" path="res://assets/models/fridge_open/fridge_open_door.res" id="2_plyf2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e1fwv"]
+size = Vector3(0.6, 2, 0.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ly3kn"]
+size = Vector3(0.09, 1.33, 0.6)
+
+[node name="fridge_open" type="Node3D" unique_id=1484349186]
+metadata/size = Vector3(0.8510842, 2, 1.2004666)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 8328
+metadata/gi = "static"
+metadata/description = "Refrigerator 0.6 x 0.65 x 2.0 m standing open, lit, stocked shelves; the only light in a dark kitchen"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=82905432]
+mesh = ExtResource("1_pbgui")
+
+[node name="Door" type="MeshInstance3D" parent="." unique_id=1537664916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0, -0.314)
+mesh = ExtResource("2_plyf2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1291057369]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2081002659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_e1fwv")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=656877066]
+transform = Transform3D(0.95105654, 0, 0.309017, 0, 1, 0, -0.309017, 0, 0.95105654, -0.46, 1.33, -0.61)
+shape = SubResource("BoxShape3D_ly3kn")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1985311953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, -0.1)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 5200.0,
+"kind": "omni",
+"lumens": 300.0,
+"range": 4.5
+}

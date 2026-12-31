@@ -1,0 +1,61 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/instrument_trolley/instrument_trolley.res" id="1_51yja"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n4625"]
+size = Vector3(0.72, 0.06, 0.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e5vn5"]
+size = Vector3(0.72, 0.04, 0.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nciih"]
+size = Vector3(0.03, 0.8, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bkeaa"]
+size = Vector3(0.03, 0.8, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t5vyl"]
+size = Vector3(0.03, 0.8, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h5fu4"]
+size = Vector3(0.03, 0.8, 0.03)
+
+[node name="instrument_trolley" type="Node3D" unique_id=1555723445]
+metadata/size = Vector3(0.778, 0.951, 0.518)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 6504
+metadata/gi = "dynamic"
+metadata/description = "stainless two-tier instrument trolley with trays, kidney dish and instruments"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1644053465]
+gi_mode = 2
+mesh = ExtResource("1_51yja")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1283234219]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=824761477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01996, 0.85, 0.019953)
+shape = SubResource("BoxShape3D_n4625")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1026285176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01996, 0.22, 0.019953)
+shape = SubResource("BoxShape3D_e5vn5")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1403966154]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35996, 0.42, 0.229953)
+shape = SubResource("BoxShape3D_nciih")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=963422624]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35996, 0.42, -0.190047)
+shape = SubResource("BoxShape3D_bkeaa")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=1110695477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32004, 0.42, 0.229953)
+shape = SubResource("BoxShape3D_t5vyl")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=544114035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32004, 0.42, -0.190047)
+shape = SubResource("BoxShape3D_h5fu4")

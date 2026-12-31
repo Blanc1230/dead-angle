@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_pachira_medium/ph_pachira_medium.res" id="1_75ob4"]
+
+[node name="ph_pachira_medium" type="Node3D" unique_id=981330264]
+metadata/size = Vector3(0.97529864, 1.1490358, 0.923683)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 13999
+metadata/gi = "dynamic"
+metadata/description = "pachira tree, for planters"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1202513894]
+gi_mode = 2
+mesh = ExtResource("1_75ob4")

@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_dining_chair/ph_dining_chair.res" id="1_thljb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_34oa4"]
+size = Vector3(0.4268918, 0.97305816, 0.23191541)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4lm72"]
+size = Vector3(0.43348595, 0.15605786, 0.38023394)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h46b4"]
+size = Vector3(0.3738464, 0.29868928, 0.043554977)
+
+[node name="ph_dining_chair" type="Node3D" unique_id=181839146]
+metadata/size = Vector3(0.43348595, 0.97305816, 0.5766808)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 6499
+metadata/gi = "static"
+metadata/description = "upholstered dining chair, black leather"
+metadata/movable = true
+metadata/mass = 8.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1085421201]
+mesh = ExtResource("1_thljb")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=542311665]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=803599157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4703484e-08, 0.48652908, 0.17238268)
+shape = SubResource("BoxShape3D_34oa4")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1272244685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37518352, -0.09822342)
+shape = SubResource("BoxShape3D_4lm72")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1531617163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.450581e-09, 0.14942168, -0.24258676)
+shape = SubResource("BoxShape3D_h46b4")

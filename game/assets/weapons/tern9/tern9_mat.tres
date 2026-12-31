@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/weapons/tern9/tern9_albedo.res" id="1_cwmhh"]
+[ext_resource type="Texture2D" path="res://assets/weapons/tern9/tern9_orm.res" id="2_nfugv"]
+[ext_resource type="Texture2D" path="res://assets/weapons/tern9/tern9_normal.res" id="3_2wbf5"]
+
+[resource]
+resource_name = "tern9"
+albedo_texture = ExtResource("1_cwmhh")
+metallic = 1.0
+metallic_texture = ExtResource("2_nfugv")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_nfugv")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_2wbf5")
+ao_enabled = true
+ao_light_affect = 0.25
+ao_texture = ExtResource("2_nfugv")
+texture_filter = 5
+use_z_clip_scale = true
+z_clip_scale = 0.35

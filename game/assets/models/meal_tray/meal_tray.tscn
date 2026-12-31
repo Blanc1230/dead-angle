@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/meal_tray/meal_tray.res" id="1_xev1q"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_endb2"]
+size = Vector3(0.42, 0.088, 0.3)
+
+[node name="meal_tray" type="Node3D" unique_id=1911945785]
+metadata/size = Vector3(0.42, 0.088, 0.3)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1512
+metadata/gi = "dynamic"
+metadata/description = "plastic tray with a covered dish, cup and cutlery"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=869692419]
+gi_mode = 2
+mesh = ExtResource("1_xev1q")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1012082867]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=434279535]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.044, 0)
+shape = SubResource("BoxShape3D_endb2")

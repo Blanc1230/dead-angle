@@ -1,0 +1,418 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/desk_bench_4/desk_bench_4.tscn" id="1_m277q"]
+[ext_resource type="PackedScene" path="res://assets/models/monitors_dual_c/monitors_dual_c.tscn" id="2_rqc2q"]
+[ext_resource type="PackedScene" path="res://assets/models/keyboard/keyboard.tscn" id="3_wauw6"]
+[ext_resource type="PackedScene" path="res://assets/models/mouse/mouse.tscn" id="4_r8uog"]
+[ext_resource type="PackedScene" path="res://assets/models/paper_cup_crushed/paper_cup_crushed.tscn" id="5_gvejo"]
+[ext_resource type="PackedScene" path="res://assets/models/papers_scattered/papers_scattered.tscn" id="6_1w5mt"]
+[ext_resource type="PackedScene" path="res://assets/models/telephone_off_hook/telephone_off_hook.tscn" id="7_tm2lx"]
+[ext_resource type="PackedScene" path="res://assets/models/monitors_dual_a/monitors_dual_a.tscn" id="8_ec1j8"]
+[ext_resource type="PackedScene" path="res://assets/models/mug_white/mug_white.tscn" id="9_1ya5o"]
+[ext_resource type="PackedScene" path="res://assets/models/task_chair/task_chair.tscn" id="10_cblhv"]
+[ext_resource type="PackedScene" path="res://assets/models/monitor_27_b/monitor_27_b.tscn" id="11_l7lc2"]
+[ext_resource type="PackedScene" path="res://assets/models/laptop_open/laptop_open.tscn" id="12_gi8v3"]
+[ext_resource type="PackedScene" path="res://assets/models/notebook_open/notebook_open.tscn" id="13_76lm7"]
+[ext_resource type="PackedScene" path="res://assets/models/paper_cup_lid/paper_cup_lid.tscn" id="14_bumpm"]
+[ext_resource type="PackedScene" path="res://assets/models/photo_frame_b/photo_frame_b.tscn" id="15_3ovoo"]
+[ext_resource type="PackedScene" path="res://assets/models/task_chair_jacket/task_chair_jacket.tscn" id="16_y7vnp"]
+[ext_resource type="PackedScene" path="res://assets/models/monitor_ultrawide/monitor_ultrawide.tscn" id="17_r4w77"]
+[ext_resource type="PackedScene" path="res://assets/models/headphones/headphones.tscn" id="18_osqgy"]
+[ext_resource type="PackedScene" path="res://assets/models/mug_red/mug_red.tscn" id="19_vxta3"]
+[ext_resource type="PackedScene" path="res://assets/models/sticky_pad/sticky_pad.tscn" id="20_0jjn5"]
+[ext_resource type="PackedScene" path="res://assets/models/notebook_closed/notebook_closed.tscn" id="21_pcoe7"]
+[ext_resource type="PackedScene" path="res://assets/models/paper_ball/paper_ball.tscn" id="22_1td2y"]
+[ext_resource type="PackedScene" path="res://assets/models/waste_bin/waste_bin.tscn" id="23_31k3a"]
+
+[node name="set_desks_c" type="Node3D" unique_id=1046837968]
+metadata/size = Vector3(3.4825907, 1.3264198, 3.623942)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 83856
+metadata/gi = "static"
+metadata/description = "Four-person bench in disorder: chair overturned, terminal still running, papers on the floor"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="desk_bench_4" type="Node3D" parent="." unique_id=102509097 instance=ExtResource("1_m277q")]
+metadata/size = Vector3(3.194, 1.134, 1.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3164
+metadata/gi = "static"
+metadata/description = "Four-person bench 3.2 x 1.6 m, face to face, fabric screens"
+metadata/source = "office"
+
+[node name="monitors_dual_c" type="Node3D" parent="." unique_id=478684406 instance=ExtResource("2_rqc2q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.7305, -0.12)
+metadata/size = Vector3(1.2262542, 0.6327492, 0.22286578)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 1828
+metadata/gi = "dynamic"
+metadata/description = "Two monitors on a dual arm: terminal, second asleep"
+metadata/source = "office"
+
+[node name="keyboard" type="Node3D" parent="." unique_id=81899119 instance=ExtResource("3_wauw6")]
+transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, -0.8, 0.7305, -0.52)
+metadata/size = Vector3(0.4402708, 0.023583613, 0.13213612)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 4700
+metadata/gi = "dynamic"
+metadata/description = "Full-size keyboard with legends. Front = the user's side"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="mouse" type="Node3D" parent="." unique_id=513654914 instance=ExtResource("4_r8uog")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1, 0.7305, -0.5)
+metadata/size = Vector3(0.062, 0.03888783, 0.1075)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 752
+metadata/gi = "dynamic"
+metadata/description = "Black wireless mouse"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="paper_cup_crushed" type="Node3D" parent="." unique_id=2109311441 instance=ExtResource("5_gvejo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.7305, -0.48)
+metadata/size = Vector3(0.057197586, 0.081306, 0.10748951)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 520
+metadata/gi = "dynamic"
+metadata/description = "Crushed paper cup"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.05
+
+[node name="papers_scattered" type="Node3D" parent="." unique_id=1432303916 instance=ExtResource("6_1w5mt")]
+transform = Transform3D(0.9396926, 0, -0.34202012, 0, 1, 0, 0.34202012, 0, 0.9396926, -0.28, 0.7305, -0.48)
+metadata/size = Vector3(0.49295917, 0.0076087415, 0.4840829)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 200
+metadata/gi = "dynamic"
+metadata/description = "Five printed pages spread out: charts, memo, table"
+metadata/source = "office"
+
+[node name="telephone_off_hook" type="Node3D" parent="." unique_id=669641712 instance=ExtResource("7_tm2lx")]
+transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, -1.3, 0.7305, -0.48)
+metadata/size = Vector3(0.41942224, 0.058955, 0.23584494)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2262
+metadata/gi = "dynamic"
+metadata/description = "Desk telephone, receiver lying beside it, cord stretched"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="monitors_dual_a" type="Node3D" parent="." unique_id=958548428 instance=ExtResource("8_ec1j8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.7305, -0.12)
+metadata/size = Vector3(1.2262542, 0.6327492, 0.22286578)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 1828
+metadata/gi = "dynamic"
+metadata/description = "Two 27-inch monitors on a dual arm: trading and charts. Clamps to the rear desk edge"
+metadata/source = "office"
+
+[node name="keyboard2" type="Node3D" parent="." unique_id=1164651576 instance=ExtResource("3_wauw6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.7305, -0.54)
+metadata/size = Vector3(0.4402708, 0.023583613, 0.13213612)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 4700
+metadata/gi = "dynamic"
+metadata/description = "Full-size keyboard with legends. Front = the user's side"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="mouse2" type="Node3D" parent="." unique_id=1414445616 instance=ExtResource("4_r8uog")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, 0.7305, -0.54)
+metadata/size = Vector3(0.062, 0.03888783, 0.1075)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 752
+metadata/gi = "dynamic"
+metadata/description = "Black wireless mouse"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="mug_white" type="Node3D" parent="." unique_id=2000716388 instance=ExtResource("9_1ya5o")]
+transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, 1.22, 0.7305, -0.48)
+metadata/size = Vector3(0.11786768, 0.095, 0.082)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 900
+metadata/gi = "dynamic"
+metadata/description = "Ceramic mug, coffee two thirds full"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.4
+
+[node name="papers_scattered2" type="Node3D" parent="." unique_id=1158322986 instance=ExtResource("6_1w5mt")]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, 0.28, 0.7305, -0.5)
+metadata/size = Vector3(0.49295917, 0.0076087415, 0.4840829)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 200
+metadata/gi = "dynamic"
+metadata/description = "Five printed pages spread out: charts, memo, table"
+metadata/source = "office"
+
+[node name="task_chair" type="Node3D" parent="." unique_id=271744219 instance=ExtResource("10_cblhv")]
+transform = Transform3D(-0.57357633, 0, -0.8191521, 0, 1, 0, 0.8191521, 0, -0.57357633, 0.8, 0, -1.55)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 10580
+metadata/gi = "dynamic"
+metadata/description = "Mesh-back task chair: five-star aluminium base, twin casters, upholstered seat, lumbar pad, arms. HERO"
+metadata/source = "office"
+
+[node name="monitor_27_b" type="Node3D" parent="." unique_id=1979266470 instance=ExtResource("11_l7lc2")]
+transform = Transform3D(-0.9975641, 0, 0.06975647, 0, 1, 0, -0.06975647, 0, -0.9975641, -0.85, 0.7305, 0.2)
+metadata/size = Vector3(0.614, 0.5175542, 0.19)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 582
+metadata/gi = "dynamic"
+metadata/description = "27-inch monitor on a stand, spreadsheet"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 5.0
+
+[node name="laptop_open" type="Node3D" parent="." unique_id=1792609601 instance=ExtResource("12_gi8v3")]
+transform = Transform3D(-0.9510565, 0, 0.30901703, 0, 1, 0, -0.30901703, 0, -0.9510565, -0.34, 0.7305, 0.42)
+metadata/size = Vector3(0.32500002, 0.21735913, 0.29202697)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence", "ward17")
+metadata/tris = 478
+metadata/gi = "dynamic"
+metadata/description = "Open laptop, report on screen"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5
+
+[node name="keyboard3" type="Node3D" parent="." unique_id=2035268719 instance=ExtResource("3_wauw6")]
+transform = Transform3D(-0.9986295, 0, -0.052335985, 0, 1, 0, 0.052335985, 0, -0.9986295, -0.88, 0.7305, 0.56)
+metadata/size = Vector3(0.4402708, 0.023583613, 0.13213612)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 4700
+metadata/gi = "dynamic"
+metadata/description = "Full-size keyboard with legends. Front = the user's side"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="mouse3" type="Node3D" parent="." unique_id=109120892 instance=ExtResource("4_r8uog")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.56, 0.7305, 0.58)
+metadata/size = Vector3(0.062, 0.03888783, 0.1075)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 752
+metadata/gi = "dynamic"
+metadata/description = "Black wireless mouse"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="notebook_open" type="Node3D" parent="." unique_id=612104387 instance=ExtResource("13_76lm7")]
+transform = Transform3D(-0.9702957, 0, -0.2419218, 0, 1, 0, 0.2419218, 0, -0.9702957, -1.32, 0.7305, 0.54)
+metadata/size = Vector3(0.30200002, 0.017699996, 0.21400003)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 448
+metadata/gi = "dynamic"
+metadata/description = "Open notebook with handwritten notes and a pen"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="paper_cup_lid" type="Node3D" parent="." unique_id=1164424139 instance=ExtResource("14_bumpm")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.2, 0.7305, 0.32)
+metadata/size = Vector3(0.087, 0.117, 0.08636567)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 754
+metadata/gi = "dynamic"
+metadata/description = "Takeaway coffee cup with lid"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="photo_frame_b" type="Node3D" parent="." unique_id=1237157433 instance=ExtResource("15_3ovoo")]
+transform = Transform3D(-0.95105654, 0, -0.30901697, 0, 1, 0, 0.30901697, 0, -0.95105654, -1.46, 0.7305, 0.18)
+metadata/size = Vector3(0.22, 0.16857213, 0.09970143)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 158
+metadata/gi = "dynamic"
+metadata/description = "Standing framed photograph, two people on a pier"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="task_chair_jacket" type="Node3D" parent="." unique_id=1584621280 instance=ExtResource("16_y7vnp")]
+transform = Transform3D(0.96592575, 0, -0.25881928, 0, 1, 0, 0.25881928, 0, 0.96592575, -0.8, 0, 1.12)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 12396
+metadata/gi = "dynamic"
+metadata/description = "Task chair with a charcoal suit jacket over the back"
+metadata/source = "office"
+
+[node name="monitor_ultrawide" type="Node3D" parent="." unique_id=863437999 instance=ExtResource("17_r4w77")]
+transform = Transform3D(-0.99939084, 0, -0.034899388, 0, 1, 0, 0.034899388, 0, -0.99939084, 0.8, 0.7305, 0.2)
+metadata/size = Vector3(0.82, 0.5, 0.19)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 524
+metadata/gi = "dynamic"
+metadata/description = "34-inch curved monitor, charts"
+metadata/source = "office"
+
+[node name="keyboard4" type="Node3D" parent="." unique_id=663484347 instance=ExtResource("3_wauw6")]
+transform = Transform3D(-0.9975641, 0, 0.06975647, 0, 1, 0, -0.06975647, 0, -0.9975641, 0.78, 0.7305, 0.56)
+metadata/size = Vector3(0.4402708, 0.023583613, 0.13213612)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 4700
+metadata/gi = "dynamic"
+metadata/description = "Full-size keyboard with legends. Front = the user's side"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="mouse4" type="Node3D" parent="." unique_id=1442229622 instance=ExtResource("4_r8uog")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.1, 0.7305, 0.56)
+metadata/size = Vector3(0.062, 0.03888783, 0.1075)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 752
+metadata/gi = "dynamic"
+metadata/description = "Black wireless mouse"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="headphones" type="Node3D" parent="." unique_id=253258828 instance=ExtResource("18_osqgy")]
+transform = Transform3D(-0.4999999, 0, -0.86602545, 0, 1, 0, 0.86602545, 0, -0.4999999, 0.32, 0.7305, 0.48)
+metadata/size = Vector3(0.18692821, 0.15676707, 0.08)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 1220
+metadata/gi = "dynamic"
+metadata/description = "Black over-ear headphones"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="mug_red" type="Node3D" parent="." unique_id=1000162650 instance=ExtResource("19_vxta3")]
+transform = Transform3D(0.17364815, 0, -0.9848077, 0, 1, 0, 0.9848077, 0, 0.17364815, 0.42, 0.7305, 0.3)
+metadata/size = Vector3(0.11786768, 0.095, 0.082)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 900
+metadata/gi = "dynamic"
+metadata/description = "Rust-red mug"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.35
+
+[node name="sticky_pad" type="Node3D" parent="." unique_id=2106664276 instance=ExtResource("20_0jjn5")]
+transform = Transform3D(-0.97814757, 0, -0.20791179, 0, 1, 0, 0.20791179, 0, -0.97814757, 1.22, 0.7305, 0.42)
+metadata/size = Vector3(0.076000005, 0.0113, 0.076000005)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 14
+metadata/gi = "dynamic"
+metadata/description = "Pad of sticky notes, written on"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.05
+
+[node name="notebook_closed" type="Node3D" parent="." unique_id=1660617846 instance=ExtResource("21_pcoe7")]
+transform = Transform3D(-0.9848077, 0, 0.1736483, 0, 1, 0, -0.1736483, 0, -0.9848077, 1.38, 0.7305, 0.54)
+metadata/size = Vector3(0.15200001, 0.025999995, 0.21400002)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 538
+metadata/gi = "dynamic"
+metadata/description = "Black notebook with a pen on top"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="task_chair2" type="Node3D" parent="." unique_id=1832579926 instance=ExtResource("10_cblhv")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0.8, 0, 1.12)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 10580
+metadata/gi = "dynamic"
+metadata/description = "Mesh-back task chair: five-star aluminium base, twin casters, upholstered seat, lumbar pad, arms. HERO"
+metadata/source = "office"
+
+[node name="task_chair3" type="Node3D" parent="." unique_id=335060054 instance=ExtResource("10_cblhv")]
+transform = Transform3D(0.026734564, -0.7655778, 0.6427876, 0.99939084, 0.034899496, 0, -0.022432962, 0.64239603, 0.76604444, -0.75, 0.33, -1.62)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 10580
+metadata/gi = "dynamic"
+metadata/description = "Mesh-back task chair: five-star aluminium base, twin casters, upholstered seat, lumbar pad, arms. HERO"
+metadata/source = "office"
+
+[node name="papers_scattered3" type="Node3D" parent="." unique_id=748174174 instance=ExtResource("6_1w5mt")]
+transform = Transform3D(0.64278764, 0, 0.76604444, 0, 1, 0, -0.76604444, 0, 0.64278764, -1, 0, -1.25)
+metadata/size = Vector3(0.49295917, 0.0076087415, 0.4840829)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 200
+metadata/gi = "dynamic"
+metadata/description = "Five printed pages spread out: charts, memo, table"
+metadata/source = "office"
+
+[node name="papers_scattered4" type="Node3D" parent="." unique_id=1565578822 instance=ExtResource("6_1w5mt")]
+transform = Transform3D(-0.9396926, 0, -0.34202015, 0, 1, 0, 0.34202015, 0, -0.9396926, -0.35, 0, -1.55)
+metadata/size = Vector3(0.49295917, 0.0076087415, 0.4840829)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 200
+metadata/gi = "dynamic"
+metadata/description = "Five printed pages spread out: charts, memo, table"
+metadata/source = "office"
+
+[node name="paper_ball" type="Node3D" parent="." unique_id=129013182 instance=ExtResource("22_1td2y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0, -1.1)
+metadata/size = Vector3(0.088095926, 0.08830945, 0.0828082)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any", "level38", "residence")
+metadata/tris = 168
+metadata/gi = "dynamic"
+metadata/description = "Crumpled sheet of paper"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.02
+
+[node name="waste_bin" type="Node3D" parent="." unique_id=418576285 instance=ExtResource("23_31k3a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.45, 0, -0.5)
+metadata/size = Vector3(0.282, 0.326, 0.282)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17", "residence")
+metadata/tris = 826
+metadata/gi = "dynamic"
+metadata/description = "Round office bin with crumpled paper"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.0

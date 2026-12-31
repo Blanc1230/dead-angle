@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/patient_monitor_off/patient_monitor_off.res" id="1_b7k83"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d83s7"]
+size = Vector3(0.46, 0.86, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3fwpw"]
+size = Vector3(0.36, 0.3, 0.3)
+
+[node name="patient_monitor_off" type="Node3D" unique_id=1055351652]
+metadata/size = Vector3(0.614, 1.17, 0.536)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 7164
+metadata/gi = "dynamic"
+metadata/description = "patient monitor on a two-shelf cart, screen dark, leads hanging"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=382075542]
+gi_mode = 2
+mesh = ExtResource("1_b7k83")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=977576392]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1376849963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014309, 0.431194, -0.035727)
+shape = SubResource("BoxShape3D_d83s7")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=755687731]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=140405030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.014309, 1.001194, -0.015727)
+shape = SubResource("BoxShape3D_3fwpw")

@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ceiling_open_120/ceiling_open_120.res" id="1_fb4v6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o7nse"]
+size = Vector3(1.3024272, 0.9127483, 1.2240001)
+
+[node name="ceiling_open_120" type="Node3D" unique_id=37847113]
+metadata/size = Vector3(1.302, 0.913, 1.224)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 3828
+metadata/gi = "static"
+metadata/description = "1.2 x 1.2 m of ceiling grid with tiles missing, cables, duct and one tile hanging; needs an opening and 0.35 m of void"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=738351762]
+mesh = ExtResource("1_fb4v6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1573975240]
+collision_mask = 0
+metadata/surface = &"plaster"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1877374670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.039214, -0.104374, 0)
+shape = SubResource("BoxShape3D_o7nse")

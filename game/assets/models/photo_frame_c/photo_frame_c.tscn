@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/photo_frame_c/photo_frame_c.res" id="1_mnesy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_amd3s"]
+size = Vector3(0.15, 0.19791655, 0.09970143)
+
+[node name="photo_frame_c" type="Node3D" unique_id=604988451]
+metadata/size = Vector3(0.15, 0.19791655, 0.09970143)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 158
+metadata/gi = "dynamic"
+metadata/description = "Standing framed photograph, mountain"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=134805710]
+gi_mode = 2
+mesh = ExtResource("1_mnesy")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2070964992]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=297679751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09781476, 0.04331554)
+shape = SubResource("BoxShape3D_amd3s")

@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_coffee_table_lattice/ph_coffee_table_lattice.res" id="1_kub1s"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4wplk"]
+size = Vector3(1.1991113, 0.36924973, 1.1996567)
+
+[node name="ph_coffee_table_lattice" type="Node3D" unique_id=952008720]
+metadata/size = Vector3(1.1991113, 0.36924973, 1.1996567)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 8997
+metadata/gi = "static"
+metadata/description = "square lounge table with lattice base"
+metadata/movable = true
+metadata/mass = 26.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=99442249]
+mesh = ExtResource("1_kub1s")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1739067383]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1611369703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18462487, 0)
+shape = SubResource("BoxShape3D_4wplk")

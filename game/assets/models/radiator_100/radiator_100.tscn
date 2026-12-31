@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/radiator_100/radiator_100.res" id="1_2mym4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fsmvr"]
+size = Vector3(1, 0.6, 0.13)
+
+[node name="radiator_100" type="Node3D" unique_id=491741841]
+metadata/size = Vector3(1.14, 0.74, 0.135)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 7196
+metadata/gi = "static"
+metadata/description = "two-column steel radiator 1.0 m with valve; origin on the wall at floor level"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=248184730]
+mesh = ExtResource("1_2mym4")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1390923634]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1891475848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, -0.067)
+shape = SubResource("BoxShape3D_fsmvr")

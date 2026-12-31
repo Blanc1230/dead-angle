@@ -1,0 +1,70 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/weapons/lode9/lode9_body.res" id="1_mcl0k"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/lode9/lode9_slide.res" id="2_20i48"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_micro.res" id="3_757oo"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_micro_glass.res" id="4_u54d8"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/lode9/lode9_trigger.res" id="5_hj6ky"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/lode9/lode9_magazine.res" id="6_7xiid"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/lode9/lode9_round.res" id="7_2mxye"]
+
+[node name="Lode9" type="Node3D" unique_id=419825099]
+metadata/bolt_travel = 0.038
+metadata/trigger_deg = 12.0
+metadata/mag_drop = Vector3(0, -0.2, 0.06)
+metadata/hand_pose_r = &"pistol_grip"
+metadata/hand_pose_l = &"pistol_support"
+metadata/colour_scheme = &"slate"
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=2023482359]
+mesh = ExtResource("1_mcl0k")
+
+[node name="Slide" type="MeshInstance3D" parent="." unique_id=759655001]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.069, 0)
+mesh = ExtResource("2_20i48")
+
+[node name="Sight" type="MeshInstance3D" parent="Slide" unique_id=1883405787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012200005, 0.013)
+mesh = ExtResource("3_757oo")
+
+[node name="Glass" type="MeshInstance3D" parent="Slide/Sight" unique_id=1846708335]
+cast_shadow = 0
+mesh = ExtResource("4_u54d8")
+
+[node name="Trigger" type="MeshInstance3D" parent="." unique_id=133116819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.039, -0.05)
+mesh = ExtResource("5_hj6ky")
+
+[node name="Magazine" type="MeshInstance3D" parent="." unique_id=1164406619]
+mesh = ExtResource("6_7xiid")
+
+[node name="Round" type="MeshInstance3D" parent="Magazine" unique_id=994556699]
+mesh = ExtResource("7_2mxye")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=372841607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.069, -0.16)
+gizmo_extents = 0.03
+
+[node name="Eject" type="Marker3D" parent="." unique_id=188586128]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014, 0.076, -0.042)
+gizmo_extents = 0.03
+
+[node name="MagWell" type="Marker3D" parent="." unique_id=1429800563]
+transform = Transform3D(1, 0, 0, 0, 0.95630485, 0.29237172, 0, -0.29237172, 0.95630485, 0, 0, 0)
+gizmo_extents = 0.03
+
+[node name="LightMount" type="Marker3D" parent="." unique_id=2050513231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.028, -0.14)
+gizmo_extents = 0.03
+
+[node name="SightLine" type="Marker3D" parent="." unique_id=725995156]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0924, 0.034)
+gizmo_extents = 0.03
+
+[node name="GripR" type="Marker3D" parent="." unique_id=177933548]
+transform = Transform3D(0.16891314, 0.9436295, -0.2846607, -0.9848708, 0.1502496, -0.08634021, -0.03870301, 0.294938, 0.95473224, 0.00791, -0.0125, 0.0329)
+gizmo_extents = 0.03
+
+[node name="GripL" type="Marker3D" parent="." unique_id=567445937]
+transform = Transform3D(-0.14945552, -0.9265337, -0.3452511, 0.92802745, -0.25194183, 0.27439088, -0.3412156, -0.2793933, 0.89750284, -0.03104, -0.02074, 0.01016)
+gizmo_extents = 0.03

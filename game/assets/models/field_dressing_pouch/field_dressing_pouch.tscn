@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/field_dressing_pouch/field_dressing_pouch.res" id="1_aq1c1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ob7q5"]
+size = Vector3(0.147, 0.026105493, 0.095)
+
+[node name="field_dressing_pouch" type="Node3D" unique_id=283098536]
+metadata/size = Vector3(0.147, 0.026, 0.095)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 648
+metadata/gi = "dynamic"
+metadata/description = "sealed field dressing pouch"
+metadata/movable = true
+metadata/mass = 0.15
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=889327231]
+gi_mode = 2
+mesh = ExtResource("1_aq1c1")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=986635065]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1009363134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.013053, 0)
+shape = SubResource("BoxShape3D_ob7q5")

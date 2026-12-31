@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/log_basket/log_basket.res" id="1_uadie"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_le6j6"]
+size = Vector3(0.62, 0.52813846, 0.37757176)
+
+[node name="log_basket" type="Node3D" unique_id=9195409]
+metadata/size = Vector3(0.62, 0.52813846, 0.37757176)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2600
+metadata/gi = "static"
+metadata/description = "Black steel log holder with split firewood"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=562161958]
+mesh = ExtResource("1_uadie")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=52307852]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1086850673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2459307, -0.0007748181)
+shape = SubResource("BoxShape3D_le6j6")

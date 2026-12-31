@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_bust_marble/ph_bust_marble.res" id="1_yp1do"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l2ymq"]
+size = Vector3(0.27174962, 0.5149071, 0.29980785)
+
+[node name="ph_bust_marble" type="Node3D" unique_id=1477273462]
+metadata/size = Vector3(0.27174962, 0.5149071, 0.29980785)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 9000
+metadata/gi = "static"
+metadata/description = "plaster bust, 0.5 m"
+metadata/movable = true
+metadata/mass = 14.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=720819045]
+mesh = ExtResource("1_yp1do")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=8517627]
+collision_mask = 0
+metadata/surface = &"stone"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=466922098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25745356, 0)
+shape = SubResource("BoxShape3D_l2ymq")

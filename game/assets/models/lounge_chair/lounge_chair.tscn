@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/lounge_chair/lounge_chair.res" id="1_2b2uk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nl35n"]
+size = Vector3(0.7, 0.47, 0.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ubh0b"]
+size = Vector3(0.66, 0.6, 0.2)
+
+[node name="lounge_chair" type="Node3D" unique_id=216949177]
+metadata/size = Vector3(0.71500003, 1.0294044, 0.8429998)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 5148
+metadata/gi = "static"
+metadata/description = "Lounge chair: bent black steel frame, tan leather seat and back, small headrest"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=44228782]
+mesh = ExtResource("1_2b2uk")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2122451133]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1360054592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.235, -0.02)
+shape = SubResource("BoxShape3D_nl35n")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1801740112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0.36)
+shape = SubResource("BoxShape3D_ubh0b")

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "lit_tube_weak"
+albedo_color = Color(0.59568626, 0.5352941, 0.4501961, 0.7)
+emission_enabled = true
+emission = Color(0.8509804, 0.7647059, 0.6431373, 1)
+emission_energy_multiplier = 1.6

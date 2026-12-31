@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_aircon_outdoor/ph_aircon_outdoor.res" id="1_1ol6g"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_140ow"]
+size = Vector3(0.7947179, 0.9279891, 0.37415925)
+
+[node name="ph_aircon_outdoor" type="Node3D" unique_id=731153751]
+metadata/size = Vector3(0.80010855, 0.9279891, 0.37415925)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "residence")
+metadata/tris = 5999
+metadata/gi = "static"
+metadata/description = "outdoor condenser unit"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1236517132]
+mesh = ExtResource("1_1ol6g")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2063780502]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=963491498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0026953667, 0.46399456, 0)
+shape = SubResource("BoxShape3D_140ow")

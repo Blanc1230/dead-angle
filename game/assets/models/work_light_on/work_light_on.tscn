@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/work_light_on/work_light_on.res" id="1_oftwq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gxf7a"]
+size = Vector3(0.1, 1.45, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jajtf"]
+size = Vector3(0.6, 0.24, 0.16)
+
+[node name="work_light_on" type="Node3D" unique_id=1899166942]
+metadata/size = Vector3(0.836, 1.687, 0.787)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 4172
+metadata/gi = "dynamic"
+metadata/description = "twin LED work light on a tripod, 1.68 m, lit"
+metadata/light_state = "on"
+metadata/Light = {
+"angle": 58.0,
+"kelvin": 4000.0,
+"kind": "spot",
+"lumens": 4200.0,
+"range": 14.0
+}
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1859865481]
+gi_mode = 2
+mesh = ExtResource("1_oftwq")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1672116535]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=717702973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0)
+shape = SubResource("BoxShape3D_gxf7a")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1444529212]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.56, -0.02)
+shape = SubResource("BoxShape3D_jajtf")
+
+[node name="Light" type="Marker3D" parent="." unique_id=484309944]
+transform = Transform3D(1, 0, 0, 0, 0.939693, 0.34202, 0, -0.34202, 0.939693, 0, 1.58, -0.08)
+gizmo_extents = 0.05
+metadata/light = {
+"angle": 58.0,
+"kelvin": 4000.0,
+"kind": "spot",
+"lumens": 4200.0,
+"range": 14.0
+}

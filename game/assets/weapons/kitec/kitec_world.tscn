@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_world.res" id="1_dyq6v"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_world_magazine.res" id="2_lk6di"]
+
+[node name="KitecWorld" type="Node3D" unique_id=1023575442]
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=1430619247]
+mesh = ExtResource("1_dyq6v")
+
+[node name="Magazine" type="MeshInstance3D" parent="." unique_id=1091740090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0.1234)
+mesh = ExtResource("2_lk6di")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=1786246473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, -0.332)
+
+[node name="GripL" type="Marker3D" parent="." unique_id=1871509839]
+transform = Transform3D(-0.8951794, 0.060721286, -0.4415505, 0.07410075, -0.9566133, -0.28178033, -0.43950313, -0.28496316, 0.851841, -0.00738, 0.05234, -0.16114)
+
+[node name="GripR" type="Marker3D" parent="." unique_id=1029164377]
+transform = Transform3D(0.12506269, 0.98551846, 0.11451045, -0.98079115, 0.14021863, -0.13560054, -0.14969334, -0.09535226, 0.9841239, 0.01717, -0.01243, 0.0138)
+
+[node name="Eject" type="Marker3D" parent="." unique_id=1735144808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.025, 0.08, 0.104)
+
+[node name="SightLine" type="Marker3D" parent="." unique_id=549248166]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.161, -0.022)
+
+[node name="MagWell" type="Marker3D" parent="." unique_id=1417373862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0.1234)

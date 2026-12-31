@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pallet_boxes_tarp/pallet_boxes_tarp.res" id="1_dsfjy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ta0k"]
+size = Vector3(1.2, 0.54, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i11kx"]
+size = Vector3(0.58, 0.36, 0.74)
+
+[node name="pallet_boxes_tarp" type="Node3D" unique_id=493387314]
+metadata/size = Vector3(1.504, 0.903, 1.198)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 12392
+metadata/gi = "static"
+metadata/description = "pallet of cartons under a tarpaulin"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1407573114]
+mesh = ExtResource("1_dsfjy")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1795847785]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1181408075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.027385, 0.274, -0.016521)
+shape = SubResource("BoxShape3D_0ta0k")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1908236191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.252615, 0.724, -0.016521)
+shape = SubResource("BoxShape3D_i11kx")

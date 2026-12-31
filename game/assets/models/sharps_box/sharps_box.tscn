@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sharps_box/sharps_box.res" id="1_8cbj4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g3nhd"]
+size = Vector3(0.186, 0.252, 0.1345)
+
+[node name="sharps_box" type="Node3D" unique_id=17054725]
+metadata/size = Vector3(0.186, 0.252, 0.134)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 706
+metadata/gi = "dynamic"
+metadata/description = "yellow sharps container with bracket"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1719917267]
+gi_mode = 2
+mesh = ExtResource("1_8cbj4")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2007712996]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2137203360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.016, -0.06725)
+shape = SubResource("BoxShape3D_g3nhd")

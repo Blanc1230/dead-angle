@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/elevator_doors_ajar/elevator_doors_ajar.res" id="1_6ng7s"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qpkdj"]
+size = Vector3(1.34, 2.22, 0.12)
+
+[node name="elevator_doors_ajar" type="Node3D" unique_id=436646318]
+metadata/size = Vector3(1.348, 2.222, 0.381)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 2606
+metadata/gi = "static"
+metadata/description = "lift doors stopped 25 cm apart, dark shaft behind"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=683639831]
+mesh = ExtResource("1_6ng7s")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=610254167]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=437653010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.11, 0.02)
+shape = SubResource("BoxShape3D_qpkdj")

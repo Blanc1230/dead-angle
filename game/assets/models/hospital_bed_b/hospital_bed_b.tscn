@@ -1,0 +1,96 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/hospital_bed_b/hospital_bed_b.res" id="1_8h3ds"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wo0v3"]
+size = Vector3(0.94, 0.2, 2.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qe4n0"]
+size = Vector3(0.1, 0.42, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g8b03"]
+size = Vector3(0.1, 0.42, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lpwiu"]
+size = Vector3(0.1, 0.42, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2vl43"]
+size = Vector3(0.1, 0.42, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ctm6c"]
+size = Vector3(0.03, 0.32, 1.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qfx6m"]
+size = Vector3(0.86, 0.16, 1.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j7ot0"]
+size = Vector3(0.86, 0.16, 0.84)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2b5mo"]
+size = Vector3(0.93, 0.56, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qy14x"]
+size = Vector3(0.93, 0.4, 0.05)
+
+[node name="hospital_bed_b" type="Node3D" unique_id=585654475]
+metadata/size = Vector3(1.024, 0.96, 2.23)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 16740
+metadata/gi = "static"
+metadata/description = "crank ward bed lying flat, rail down on one side, stained mattress with folded blanket and pillow"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1418716354]
+mesh = ExtResource("1_8h3ds")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=250553997]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1225968650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0.04275)
+shape = SubResource("BoxShape3D_wo0v3")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=423720851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.385, 0.21, 0.94775)
+shape = SubResource("BoxShape3D_qe4n0")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=546182146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.385, 0.21, -0.86225)
+shape = SubResource("BoxShape3D_g8b03")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=32954116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.385, 0.21, 0.94775)
+shape = SubResource("BoxShape3D_lpwiu")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=676964365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.385, 0.21, -0.86225)
+shape = SubResource("BoxShape3D_2vl43")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=1445317550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.495, 0.72, 0.23275)
+shape = SubResource("BoxShape3D_ctm6c")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=440548509]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1624781746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -0.37725)
+shape = SubResource("BoxShape3D_qfx6m")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body2" unique_id=1432354636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0.62275)
+shape = SubResource("BoxShape3D_j7ot0")
+
+[node name="Body3" type="StaticBody3D" parent="." unique_id=454548737]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body3" unique_id=1133291766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68, 1.07275)
+shape = SubResource("BoxShape3D_2b5mo")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body3" unique_id=1830659357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -0.98725)
+shape = SubResource("BoxShape3D_qy14x")

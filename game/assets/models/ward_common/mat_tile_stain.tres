@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_print.gdshader" id="1_lbjra"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/atlas_ward.png" id="2_4vnth"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="3_0hfx5"]
+
+[resource]
+resource_name = "tile_stain"
+render_priority = 0
+shader = ExtResource("1_lbjra")
+shader_parameter/atlas = ExtResource("2_4vnth")
+shader_parameter/grunge = ExtResource("3_0hfx5")
+shader_parameter/rough = 0.95
+shader_parameter/dirt = 0.3
+shader_parameter/age = 0.1
+shader_parameter/emit = 0.0

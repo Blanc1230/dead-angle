@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_bottle_champagne/ph_bottle_champagne.res" id="1_maplq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ko4a"]
+size = Vector3(0.0805704, 0.31579137, 0.08037311)
+
+[node name="ph_bottle_champagne" type="Node3D" unique_id=1477336494]
+metadata/size = Vector3(0.0805704, 0.31579137, 0.08037311)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 1700
+metadata/gi = "dynamic"
+metadata/description = "champagne bottle"
+metadata/movable = true
+metadata/mass = 1.6
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1076271605]
+gi_mode = 2
+mesh = ExtResource("1_maplq")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1416209645]
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=302196136]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9802322e-08, 0.15789568, 0)
+shape = SubResource("BoxShape3D_8ko4a")

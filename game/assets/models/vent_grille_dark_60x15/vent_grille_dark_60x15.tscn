@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/vent_grille_dark_60x15/vent_grille_dark_60x15.res" id="1_ptxl7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v0c43"]
+size = Vector3(0.6, 0.15, 0.0135)
+
+[node name="vent_grille_dark_60x15" type="Node3D" unique_id=124797353]
+metadata/size = Vector3(0.6, 0.15, 0.014)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 880
+metadata/gi = "dynamic"
+metadata/description = "slim dark grille 0.6 x 0.15 m"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=179769479]
+gi_mode = 2
+mesh = ExtResource("1_ptxl7")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2071190745]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=959225093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.00675)
+shape = SubResource("BoxShape3D_v0c43")

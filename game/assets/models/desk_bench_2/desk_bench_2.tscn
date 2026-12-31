@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/desk_bench_2/desk_bench_2.res" id="1_reuhu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fkoso"]
+size = Vector3(1.6, 0.05, 1.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xqbyd"]
+size = Vector3(1.54, 0.4, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ouda0"]
+size = Vector3(0.06, 0.68, 1.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fki5p"]
+size = Vector3(0.06, 0.68, 1.5)
+
+[node name="desk_bench_2" type="Node3D" unique_id=531950883]
+metadata/size = Vector3(1.594, 1.134, 1.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 1804
+metadata/gi = "static"
+metadata/description = "Double workstation, two 1.6 m desks face to face, fabric screen, cable tray"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1068393933]
+mesh = ExtResource("1_reuhu")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1288432009]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=645206416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.71, 0)
+shape = SubResource("BoxShape3D_fkoso")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=483050071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.935, 0)
+shape = SubResource("BoxShape3D_xqbyd")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=132772319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.74, 0.34, 0)
+shape = SubResource("BoxShape3D_ouda0")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1459877976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.74, 0.34, 0)
+shape = SubResource("BoxShape3D_fki5p")

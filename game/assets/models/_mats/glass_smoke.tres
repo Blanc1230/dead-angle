@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/prop_glass.gdshader" id="1_s8k43"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="2_20mmf"]
+
+[resource]
+resource_name = "glass_smoke"
+render_priority = 0
+shader = ExtResource("1_s8k43")
+shader_parameter/body = Color(0.02, 0.02, 0.022, 1)
+shader_parameter/density = 0.7
+shader_parameter/edge = 0.95
+shader_parameter/edge_power = null
+shader_parameter/roughness_base = 0.04
+shader_parameter/smear = null
+shader_parameter/mask_macro = ExtResource("2_20mmf")

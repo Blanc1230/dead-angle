@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_plant_succulent/ph_plant_succulent.res" id="1_u66cf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gks2d"]
+size = Vector3(0.1680633, 0.26727846, 0.18488815)
+
+[node name="ph_plant_succulent" type="Node3D" unique_id=1955361475]
+metadata/size = Vector3(0.1680633, 0.26727846, 0.18488815)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 5000
+metadata/gi = "dynamic"
+metadata/description = "small aloe in a white pot"
+metadata/movable = true
+metadata/mass = 0.8
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=832261437]
+gi_mode = 2
+mesh = ExtResource("1_u66cf")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1420993171]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1547640919]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13363923, 0)
+shape = SubResource("BoxShape3D_gks2d")

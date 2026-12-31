@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_ottoman_leather/ph_ottoman_leather.res" id="1_nc85d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_etedv"]
+size = Vector3(0.8845578, 0.6243239, 0.62114847)
+
+[node name="ph_ottoman_leather" type="Node3D" unique_id=1734468663]
+metadata/size = Vector3(0.8845578, 0.6243239, 0.62114847)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 4240
+metadata/gi = "static"
+metadata/description = "leather ottoman with drawers seams"
+metadata/movable = true
+metadata/mass = 12.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1271248578]
+mesh = ExtResource("1_nc85d")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=810449183]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1748009728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.31216195, 0)
+shape = SubResource("BoxShape3D_etedv")

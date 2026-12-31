@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/elevator_doors/elevator_doors.res" id="1_82bja"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rgv58"]
+size = Vector3(1.34, 2.22, 0.12)
+
+[node name="elevator_doors" type="Node3D" unique_id=1396028659]
+metadata/size = Vector3(1.34, 2.222, 0.161)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 2170
+metadata/gi = "static"
+metadata/description = "closed stainless lift doors 1.1 x 2.1 m in a steel surround; origin on the floor in the wall plane"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=585349542]
+mesh = ExtResource("1_82bja")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=474219508]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2028190329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.11, 0.02)
+shape = SubResource("BoxShape3D_rgv58")

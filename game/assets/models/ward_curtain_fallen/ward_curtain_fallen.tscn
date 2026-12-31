@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ward_curtain_fallen/ward_curtain_fallen.res" id="1_qhx1g"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o8g7p"]
+size = Vector3(1, 1.7, 0.08)
+
+[node name="ward_curtain_fallen" type="Node3D" unique_id=677918695]
+metadata/size = Vector3(2, 2.732, 0.357)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 7416
+metadata/gi = "dynamic"
+metadata/description = "curtain torn from half of its hooks, sagging to the floor on one side"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1607029754]
+gi_mode = 2
+mesh = ExtResource("1_qhx1g")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1497392981]
+collision_layer = 512
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1736745196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.186082, -0.027437)
+shape = SubResource("BoxShape3D_o8g7p")

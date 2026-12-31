@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/laptop_keys.png" id="1_7e3qf"]
+
+[resource]
+resource_name = "laptop_keys"
+albedo_texture = ExtResource("1_7e3qf")
+roughness = 0.5
+texture_filter = 5

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "food_cheese"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.86, 0.68, 0.34, 1)
+roughness = 0.5
+texture_filter = 5

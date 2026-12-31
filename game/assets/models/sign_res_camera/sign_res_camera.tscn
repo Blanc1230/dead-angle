@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_res_camera/sign_res_camera.res" id="1_crmgc"]
+
+[node name="sign_res_camera" type="Node3D" unique_id=57857126]
+metadata/size = Vector3(0.16, 0.058, 0.006)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 318
+metadata/gi = "dynamic"
+metadata/description = "small engraved steel label"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=143136527]
+gi_mode = 2
+mesh = ExtResource("1_crmgc")

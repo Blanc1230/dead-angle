@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_art_frame_a/ph_art_frame_a.res" id="1_m5y4d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2ilgb"]
+size = Vector3(0.59386116, 0.8409344, 0.014774702)
+
+[node name="ph_art_frame_a" type="Node3D" unique_id=539192616]
+metadata/size = Vector3(0.59386116, 0.8409344, 0.015749294)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1400
+metadata/gi = "static"
+metadata/description = "slim black frame 0.59 x 0.84, misty coast"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1768023577]
+mesh = ExtResource("1_m5y4d")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=432778430]
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=327624390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.008361943)
+shape = SubResource("BoxShape3D_2ilgb")

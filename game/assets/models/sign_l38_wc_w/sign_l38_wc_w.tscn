@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_l38_wc_w/sign_l38_wc_w.res" id="1_ulyoa"]
+
+[node name="sign_l38_wc_w" type="Node3D" unique_id=16315471]
+metadata/size = Vector3(0.16, 0.2, 0.004)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 126
+metadata/gi = "dynamic"
+metadata/description = "pictogram plate Women"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=606008098]
+gi_mode = 2
+mesh = ExtResource("1_ulyoa")

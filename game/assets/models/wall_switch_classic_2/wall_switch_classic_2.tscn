@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wall_switch_classic_2/wall_switch_classic_2.res" id="1_txxmr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8e07d"]
+size = Vector3(0.086, 0.086, 0.01772545)
+
+[node name="wall_switch_classic_2" type="Node3D" unique_id=1012265031]
+metadata/size = Vector3(0.086, 0.086, 0.018)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 688
+metadata/gi = "dynamic"
+metadata/description = "yellowed rocker switch, two gangs"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=626756462]
+gi_mode = 2
+mesh = ExtResource("1_txxmr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2100275200]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=348028820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.008863)
+shape = SubResource("BoxShape3D_8e07d")

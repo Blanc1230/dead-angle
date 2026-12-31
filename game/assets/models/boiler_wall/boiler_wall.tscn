@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/boiler_wall/boiler_wall.res" id="1_smaej"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b6ait"]
+size = Vector3(0.44, 0.72, 0.34)
+
+[node name="boiler_wall" type="Node3D" unique_id=1878594211]
+metadata/size = Vector3(0.44, 1.49, 0.377)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 1762
+metadata/gi = "static"
+metadata/description = "Wall-hung gas boiler with display, insulated pipes and flue"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1717049181]
+mesh = ExtResource("1_smaej")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=677300056]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=599726420]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.17)
+shape = SubResource("BoxShape3D_b6ait")

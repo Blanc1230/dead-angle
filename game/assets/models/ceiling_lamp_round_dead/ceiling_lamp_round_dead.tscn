@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ceiling_lamp_round_dead/ceiling_lamp_round_dead.res" id="1_2vmy1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ke8k"]
+size = Vector3(0.34, 0.104, 0.34)
+
+[node name="ceiling_lamp_round_dead" type="Node3D" unique_id=1566113450]
+metadata/size = Vector3(0.34, 0.104, 0.34)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 504
+metadata/gi = "dynamic"
+metadata/description = "round opal ceiling lamp, dead"
+metadata/Light = {
+"kelvin": 4600.0,
+"kind": "area",
+"lumens": 0.0,
+"range": 7.0,
+"size": [0.28, 0.28]
+}
+metadata/light_state = "off"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1755015681]
+gi_mode = 2
+mesh = ExtResource("1_2vmy1")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1885895961]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=699492389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.052, 0)
+shape = SubResource("BoxShape3D_8ke8k")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1310015093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13, 0)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 4600.0,
+"kind": "area",
+"lumens": 0.0,
+"range": 7.0,
+"size": [0.28, 0.28]
+}

@@ -1,0 +1,124 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/desk_study/desk_study.tscn" id="1_taa6a"]
+[ext_resource type="PackedScene" path="res://assets/models/chair_executive/chair_executive.tscn" id="2_wi18r"]
+[ext_resource type="PackedScene" path="res://assets/models/desk_lamp/desk_lamp.tscn" id="3_03osn"]
+[ext_resource type="PackedScene" path="res://assets/models/laptop_sleep/laptop_sleep.tscn" id="4_ewayg"]
+[ext_resource type="PackedScene" path="res://assets/models/letters_pile/letters_pile.tscn" id="5_gvuj8"]
+[ext_resource type="PackedScene" path="res://assets/models/notebook_open/notebook_open.tscn" id="6_vq8t2"]
+[ext_resource type="PackedScene" path="res://assets/models/photo_frame_a/photo_frame_a.tscn" id="7_dg6cl"]
+[ext_resource type="PackedScene" path="res://assets/models/whisky_bottle/whisky_bottle.tscn" id="8_kyvgy"]
+[ext_resource type="PackedScene" path="res://assets/models/tumbler/tumbler.tscn" id="9_mjsfa"]
+
+[node name="set_study" type="Node3D" unique_id=1366425785]
+metadata/size = Vector3(1.8, 1.255714, 1.6077315)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 16774
+metadata/gi = "static"
+metadata/description = "Study desk with lamp, laptop, letters, record of a late evening"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="desk_study" type="Node3D" parent="." unique_id=1083871131 instance=ExtResource("1_taa6a")]
+metadata/size = Vector3(1.8, 0.759, 0.8)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1012
+metadata/gi = "static"
+metadata/description = "Study desk 1.8 x 0.8 m, walnut top on black steel, two slim drawers"
+metadata/source = "villa"
+
+[node name="chair_executive" type="Node3D" parent="." unique_id=1327809812 instance=ExtResource("2_wi18r")]
+transform = Transform3D(-0.99026805, 0, 0.13917318, 0, 1, 0, -0.13917318, 0, -0.99026805, 0.1, 0, -0.72)
+metadata/size = Vector3(0.70678335, 1.2467141, 0.8021731)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 13126
+metadata/gi = "dynamic"
+metadata/description = "High-back executive swivel chair, black leather, polished five-star base"
+metadata/source = "office"
+
+[node name="desk_lamp" type="Node3D" parent="." unique_id=476919821 instance=ExtResource("3_03osn")]
+transform = Transform3D(0.88294756, 0, -0.46947157, 0, 1, 0, 0.46947157, 0, 0.88294756, -0.62, 0.75, 0.22)
+metadata/size = Vector3(0.17, 0.437, 0.485)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 508
+metadata/gi = "dynamic"
+metadata/description = "Slim LED desk lamp, black, lit"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="laptop_sleep" type="Node3D" parent="." unique_id=1567409888 instance=ExtResource("4_ewayg")]
+transform = Transform3D(0.9975641, 0, 0.06975647, 0, 1, 0, -0.06975647, 0, 0.9975641, 0, 0.75, -0.04)
+metadata/size = Vector3(0.32500002, 0.22488637, 0.26339594)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence", "ward17")
+metadata/tris = 478
+metadata/gi = "dynamic"
+metadata/description = "Open laptop, asleep"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5
+
+[node name="letters_pile" type="Node3D" parent="." unique_id=1941932316 instance=ExtResource("5_gvuj8")]
+transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, 0.46, 0.75, -0.08)
+metadata/size = Vector3(0.30248716, 0.0072087417, 0.3548071)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 200
+metadata/gi = "dynamic"
+metadata/description = "Small pile of opened letters and envelopes"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.2
+
+[node name="notebook_open" type="Node3D" parent="." unique_id=612104387 instance=ExtResource("6_vq8t2")]
+transform = Transform3D(0.9848077, 0, -0.17364818, 0, 1, 0, 0.17364818, 0, 0.9848077, -0.4, 0.75, -0.16)
+metadata/size = Vector3(0.30200002, 0.017699996, 0.21400003)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 448
+metadata/gi = "dynamic"
+metadata/description = "Open notebook with handwritten notes and a pen"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="photo_frame_a" type="Node3D" parent="." unique_id=561645270 instance=ExtResource("7_dg6cl")]
+transform = Transform3D(0.9396926, 0, -0.34202012, 0, 1, 0, 0.34202012, 0, 0.9396926, 0.68, 0.75, 0.22)
+metadata/size = Vector3(0.17, 0.2174795, 0.09970143)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 158
+metadata/gi = "dynamic"
+metadata/description = "Standing framed photograph, coast"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="whisky_bottle" type="Node3D" parent="." unique_id=1758485083 instance=ExtResource("8_kyvgy")]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, 0.52, 0.75, 0.2)
+metadata/size = Vector3(0.086, 0.26, 0.086)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 564
+metadata/gi = "dynamic"
+metadata/description = "Square whisky decanter with stopper, one third full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.1
+
+[node name="tumbler" type="Node3D" parent="." unique_id=1797562441 instance=ExtResource("9_mjsfa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38, 0.75, 0.16)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 280
+metadata/gi = "dynamic"
+metadata/description = "Water glass, empty"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.2

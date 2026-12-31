@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bath_mat/bath_mat.res" id="1_uijry"]
+
+[node name="bath_mat" type="Node3D" unique_id=591724348]
+metadata/size = Vector3(0.80112576, 0.021454662, 0.50255936)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 236
+metadata/gi = "dynamic"
+metadata/description = "Tufted bath mat, wet footprints"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1106393976]
+gi_mode = 2
+mesh = ExtResource("1_uijry")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cardboard_box_open/cardboard_box_open.res" id="1_8serp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rspv4"]
+size = Vector3(0.74267584, 0.47984657, 0.5002688)
+
+[node name="cardboard_box_open" type="Node3D" unique_id=1080543874]
+metadata/size = Vector3(0.743, 0.48, 0.5)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1694
+metadata/gi = "dynamic"
+metadata/description = "open carton, flaps up, empty"
+metadata/movable = true
+metadata/mass = 0.8
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1839401774]
+gi_mode = 2
+mesh = ExtResource("1_8serp")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=513359632]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=871712518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.239923, 0)
+shape = SubResource("BoxShape3D_rspv4")

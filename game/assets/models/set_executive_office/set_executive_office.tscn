@@ -1,0 +1,145 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/desk_executive/desk_executive.tscn" id="1_mi1j6"]
+[ext_resource type="PackedScene" path="res://assets/models/chair_executive/chair_executive.tscn" id="2_42rea"]
+[ext_resource type="PackedScene" path="res://assets/models/laptop_open/laptop_open.tscn" id="3_x0gce"]
+[ext_resource type="PackedScene" path="res://assets/models/desk_lamp/desk_lamp.tscn" id="4_f5wbu"]
+[ext_resource type="PackedScene" path="res://assets/models/telephone_desk/telephone_desk.tscn" id="5_s41fe"]
+[ext_resource type="PackedScene" path="res://assets/models/photo_frame_a/photo_frame_a.tscn" id="6_kv5k8"]
+[ext_resource type="PackedScene" path="res://assets/models/photo_frame_c/photo_frame_c.tscn" id="7_hw1j8"]
+[ext_resource type="PackedScene" path="res://assets/models/papers_stack_low/papers_stack_low.tscn" id="8_rkiky"]
+[ext_resource type="PackedScene" path="res://assets/models/sculpture_ring/sculpture_ring.tscn" id="9_e5aa3"]
+[ext_resource type="PackedScene" path="res://assets/models/chair_conference/chair_conference.tscn" id="10_dtuli"]
+
+[node name="set_executive_office" type="Node3D" unique_id=748879816]
+metadata/size = Vector3(2.2, 1.2467141, 2.9979482)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 24314
+metadata/gi = "static"
+metadata/description = "Executive desk with laptop, lamp, phone, photographs, high-back chair, two visitors' chairs"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="desk_executive" type="Node3D" parent="." unique_id=762905050 instance=ExtResource("1_mi1j6")]
+metadata/size = Vector3(2.2, 0.751, 0.952)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 528
+metadata/gi = "static"
+metadata/description = "Executive desk 2.2 x 0.95 m, walnut slab with marble inlay, side pedestal, black panel legs"
+metadata/source = "office"
+
+[node name="chair_executive" type="Node3D" parent="." unique_id=1327809812 instance=ExtResource("2_42rea")]
+transform = Transform3D(-0.99026805, 0, -0.1391731, 0, 1, 0, 0.1391731, 0, -0.99026805, 0.15, 0, -0.92)
+metadata/size = Vector3(0.70678335, 1.2467141, 0.8021731)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 13126
+metadata/gi = "dynamic"
+metadata/description = "High-back executive swivel chair, black leather, polished five-star base"
+metadata/source = "office"
+
+[node name="laptop_open" type="Node3D" parent="." unique_id=1792609601 instance=ExtResource("3_x0gce")]
+transform = Transform3D(0.9975641, 0, 0.06975647, 0, 1, 0, -0.06975647, 0, 0.9975641, 0.15, 0.75, -0.14)
+metadata/size = Vector3(0.32500002, 0.21735913, 0.29202697)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence", "ward17")
+metadata/tris = 478
+metadata/gi = "dynamic"
+metadata/description = "Open laptop, report on screen"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5
+
+[node name="desk_lamp" type="Node3D" parent="." unique_id=476919821 instance=ExtResource("4_f5wbu")]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, -0.82, 0.752, 0.22)
+metadata/size = Vector3(0.17, 0.437, 0.485)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 508
+metadata/gi = "dynamic"
+metadata/description = "Slim LED desk lamp, black, lit"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="telephone_desk" type="Node3D" parent="." unique_id=712091175 instance=ExtResource("5_s41fe")]
+transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, -0.45, 0.752, -0.08)
+metadata/size = Vector3(0.21297391, 0.09292111, 0.2668314)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2174
+metadata/gi = "dynamic"
+metadata/description = "Cordless-free black desk telephone with coiled cord, receiver on the hook"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="photo_frame_a" type="Node3D" parent="." unique_id=561645270 instance=ExtResource("6_kv5k8")]
+transform = Transform3D(0.9135454, 0, -0.40673664, 0, 1, 0, 0.40673664, 0, 0.9135454, 0.78, 0.75, 0.26)
+metadata/size = Vector3(0.17, 0.2174795, 0.09970143)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 158
+metadata/gi = "dynamic"
+metadata/description = "Standing framed photograph, coast"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="photo_frame_c" type="Node3D" parent="." unique_id=604988451 instance=ExtResource("7_hw1j8")]
+transform = Transform3D(0.8290376, 0, -0.5591929, 0, 1, 0, 0.5591929, 0, 0.8290376, 0.94, 0.75, 0.16)
+metadata/size = Vector3(0.15, 0.19791655, 0.09970143)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 158
+metadata/gi = "dynamic"
+metadata/description = "Standing framed photograph, mountain"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="papers_stack_low" type="Node3D" parent="." unique_id=191731630 instance=ExtResource("8_rkiky")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, 0.62, 0.75, -0.2)
+metadata/size = Vector3(0.22524065, 0.031649776, 0.30436054)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 100
+metadata/gi = "dynamic"
+metadata/description = "Loose stack of printouts, 3 cm"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5
+
+[node name="sculpture_ring" type="Node3D" parent="." unique_id=345955719 instance=ExtResource("9_e5aa3")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, -0.6, 0.752, 0.3)
+metadata/size = Vector3(0.34044936, 0.4, 0.14)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1068
+metadata/gi = "dynamic"
+metadata/description = "Brass ring sculpture on a black marble block"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 4.0
+
+[node name="chair_conference" type="Node3D" parent="." unique_id=401670720 instance=ExtResource("10_dtuli")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, -0.35, 0, 1.12)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference2" type="Node3D" parent="." unique_id=1386081848 instance=ExtResource("10_dtuli")]
+transform = Transform3D(0.9702957, 0, -0.2419219, 0, 1, 0, 0.2419219, 0, 0.9702957, 0.55, 0, 1.18)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"

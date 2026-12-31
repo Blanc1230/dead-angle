@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_wall_clock/ph_wall_clock.res" id="1_5hhpg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_032r3"]
+size = Vector3(0.32049102, 0.32049102, 0.035407722)
+
+[node name="ph_wall_clock" type="Node3D" unique_id=1543760183]
+metadata/size = Vector3(0.32049102, 0.32049102, 0.035407722)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 2400
+metadata/gi = "dynamic"
+metadata/description = "round wall clock, stopped at 4:17"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1328829842]
+gi_mode = 2
+mesh = ExtResource("1_5hhpg")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=433338947]
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1616655009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.450581e-09, 7.450581e-09, -0.017703835)
+shape = SubResource("BoxShape3D_032r3")

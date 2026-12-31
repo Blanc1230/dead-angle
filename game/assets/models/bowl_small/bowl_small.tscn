@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bowl_small/bowl_small.res" id="1_aprx6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y6g00"]
+size = Vector3(0.15, 0.056, 0.15)
+
+[node name="bowl_small" type="Node3D" unique_id=334571000]
+metadata/size = Vector3(0.15, 0.056, 0.15)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 720
+metadata/gi = "dynamic"
+metadata/description = "Small bowl 15 cm"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.4
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1798565424]
+gi_mode = 2
+mesh = ExtResource("1_aprx6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=564628436]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=869789543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.028, 0)
+shape = SubResource("BoxShape3D_y6g00")

@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_duct_bend_02/ph_duct_bend_02.res" id="1_3krmy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nlb4a"]
+size = Vector3(0.8316035, 0.512259, 0.8315953)
+
+[node name="ph_duct_bend_02" type="Node3D" unique_id=1716562485]
+metadata/size = Vector3(0.8316035, 0.512259, 0.8315953)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "ward17")
+metadata/tris = 1200
+metadata/gi = "static"
+metadata/description = "rectangular air duct, elbow sideways, 0.66 x 0.51 flange"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1091796618]
+mesh = ExtResource("1_3krmy")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1495763283]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1201349827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2561295, 1.4901161e-08)
+shape = SubResource("BoxShape3D_nlb4a")

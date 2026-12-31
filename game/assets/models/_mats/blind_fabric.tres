@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linen_c.webp" id="1_ncw3b"]
+
+[resource]
+resource_name = "blind_fabric"
+cull_mode = 2
+albedo_color = Color(0.6, 0.6, 0.6, 1)
+albedo_texture = ExtResource("1_ncw3b")
+roughness = 0.9
+backlight_enabled = true
+backlight = Color(0.42, 0.36, 0.28, 1)
+uv1_scale = Vector3(3.7, 3.7, 1)
+texture_filter = 5

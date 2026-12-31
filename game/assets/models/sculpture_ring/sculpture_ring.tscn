@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sculpture_ring/sculpture_ring.res" id="1_6t6mc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ar2tv"]
+size = Vector3(0.34044936, 0.4, 0.14)
+
+[node name="sculpture_ring" type="Node3D" unique_id=345955719]
+metadata/size = Vector3(0.34044936, 0.4, 0.14)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1068
+metadata/gi = "dynamic"
+metadata/description = "Brass ring sculpture on a black marble block"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 4.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1263417956]
+gi_mode = 2
+mesh = ExtResource("1_6t6mc")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1805114323]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=507069341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5281162e-08, 0.2, 0)
+shape = SubResource("BoxShape3D_ar2tv")

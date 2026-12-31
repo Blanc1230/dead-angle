@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_w17_room_07/sign_w17_room_07.res" id="1_acl1k"]
+
+[node name="sign_w17_room_07" type="Node3D" unique_id=343001019]
+metadata/size = Vector3(0.26, 0.13, 0.006)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 318
+metadata/gi = "dynamic"
+metadata/description = "door plate 1707"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1375954793]
+gi_mode = 2
+mesh = ExtResource("1_acl1k")

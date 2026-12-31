@@ -1,0 +1,107 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/dining_table_260/dining_table_260.tscn" id="1_utsfk"]
+[ext_resource type="PackedScene" path="res://assets/models/vase_tall/vase_tall.tscn" id="2_5535k"]
+[ext_resource type="PackedScene" path="res://assets/models/fruit_bowl/fruit_bowl.tscn" id="3_ya72x"]
+[ext_resource type="PackedScene" path="res://assets/models/dining_chair/dining_chair.tscn" id="4_ldpo1"]
+
+[node name="set_dining_clean" type="Node3D" unique_id=137156330]
+metadata/size = Vector3(2.6, 1.873957, 1.9120533)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 28776
+metadata/gi = "static"
+metadata/description = "Dining table with six chairs, vase and fruit, nobody has eaten here"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="dining_table_260" type="Node3D" parent="." unique_id=380004243 instance=ExtResource("1_utsfk")]
+metadata/size = Vector3(2.6, 0.742, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1008
+metadata/gi = "static"
+metadata/description = "Walnut dining table 2.6 x 1.0 m, undercut top, two folded black steel legs"
+metadata/source = "villa"
+
+[node name="vase_tall" type="Node3D" parent="." unique_id=493141191 instance=ExtResource("2_5535k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0.7405, 0)
+metadata/size = Vector3(0.40239078, 1.1308786, 0.45043257)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 5180
+metadata/gi = "dynamic"
+metadata/description = "Tall matt black vase with three bare branches"
+metadata/source = "villa"
+
+[node name="fruit_bowl" type="Node3D" parent="." unique_id=1314725266 instance=ExtResource("3_ya72x")]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 0.28, 0.7405, 0.04)
+metadata/size = Vector3(0.31, 0.13777491, 0.31)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2512
+metadata/gi = "dynamic"
+metadata/description = "Turned walnut bowl with apples, pears and lemons"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="dining_chair" type="Node3D" parent="." unique_id=765118403 instance=ExtResource("4_ldpo1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.8, 0, -0.66)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="dining_chair2" type="Node3D" parent="." unique_id=595646731 instance=ExtResource("4_ldpo1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0, 0.66)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="dining_chair3" type="Node3D" parent="." unique_id=1812098661 instance=ExtResource("4_ldpo1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -0.66)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="dining_chair4" type="Node3D" parent="." unique_id=891196895 instance=ExtResource("4_ldpo1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.66)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="dining_chair5" type="Node3D" parent="." unique_id=925993206 instance=ExtResource("4_ldpo1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.8, 0, -0.66)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="dining_chair6" type="Node3D" parent="." unique_id=1357342003 instance=ExtResource("4_ldpo1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0, 0.66)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"

@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_calathea_b/ph_calathea_b.res" id="1_0i377"]
+
+[node name="ph_calathea_b" type="Node3D" unique_id=1951469808]
+metadata/size = Vector3(0.3474238, 0.30320275, 0.44028184)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 3446
+metadata/gi = "dynamic"
+metadata/description = "calathea, 0.3 m, for planters and beds"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1506363125]
+gi_mode = 2
+mesh = ExtResource("1_0i377")

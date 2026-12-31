@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/rubbish_bags_pile/rubbish_bags_pile.res" id="1_lqk3h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fkgt7"]
+size = Vector3(1.0780268, 0.6245378, 0.8714192)
+
+[node name="rubbish_bags_pile" type="Node3D" unique_id=1981065114]
+metadata/size = Vector3(1.078, 0.625, 0.871)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 6384
+metadata/gi = "dynamic"
+metadata/description = "heap of three sacks"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=948936847]
+gi_mode = 2
+mesh = ExtResource("1_lqk3h")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1758788240]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1953407424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.312269, 0)
+shape = SubResource("BoxShape3D_fkgt7")

@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/vase_tall/vase_tall.res" id="1_7ym2w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6bgyd"]
+size = Vector3(0.17, 0.385, 0.17)
+
+[node name="vase_tall" type="Node3D" unique_id=493141191]
+metadata/size = Vector3(0.40239078, 1.1308786, 0.45043257)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 5180
+metadata/gi = "dynamic"
+metadata/description = "Tall matt black vase with three bare branches"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1042036737]
+gi_mode = 2
+mesh = ExtResource("1_7ym2w")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=591650413]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1708861042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1925, 0)
+shape = SubResource("BoxShape3D_6bgyd")

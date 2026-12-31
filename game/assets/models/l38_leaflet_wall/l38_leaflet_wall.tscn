@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_leaflet_wall/l38_leaflet_wall.res" id="1_t7wy7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_85evu"]
+size = Vector3(0.168, 0.23, 0.01)
+
+[node name="l38_leaflet_wall" type="Node3D" unique_id=1106832341]
+metadata/size = Vector3(0.168, 0.23, 0.0056)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 46
+metadata/gi = "dynamic"
+metadata/description = "the same leaflet in an acrylic frame"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1482372671]
+gi_mode = 2
+mesh = ExtResource("1_t7wy7")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1066479981]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2000847950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0861626e-09, -0.0028000001)
+shape = SubResource("BoxShape3D_85evu")

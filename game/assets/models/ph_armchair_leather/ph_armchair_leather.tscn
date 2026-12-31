@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_armchair_leather/ph_armchair_leather.res" id="1_nyeuu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4ke3p"]
+size = Vector3(0.6771403, 0.66399866, 0.37783208)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_egxt6"]
+size = Vector3(0.7136456, 0.24482927, 0.73170125)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l2hfv"]
+size = Vector3(0.10295266, 0.7388566, 0.9714949)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gq134"]
+size = Vector3(0.05080849, 0.67166406, 0.29690844)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y845g"]
+size = Vector3(0.09244591, 0.7388566, 0.76292753)
+
+[node name="ph_armchair_leather" type="Node3D" unique_id=1685405248]
+metadata/size = Vector3(0.82034445, 1.0228521, 0.9865617)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 8916
+metadata/gi = "static"
+metadata/description = "low armchair, black leather on a dark wooden frame"
+metadata/movable = true
+metadata/mass = 14.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1409787633]
+mesh = ExtResource("1_nyeuu")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1851699330]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=715420823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0009869635, 0.69085276, 0.3043648)
+shape = SubResource("BoxShape3D_4ke3p")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1255860243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0014758706, 0.44417715, -0.100493476)
+shape = SubResource("BoxShape3D_egxt6")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1534509465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3586959, 0.3694283, -0.0075334013)
+shape = SubResource("BoxShape3D_l2hfv")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=436659844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.33262363, 0.33583245, 0.3297599)
+shape = SubResource("BoxShape3D_gq134")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=1061563118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36394927, 0.3694283, -0.11181702)
+shape = SubResource("BoxShape3D_y845g")

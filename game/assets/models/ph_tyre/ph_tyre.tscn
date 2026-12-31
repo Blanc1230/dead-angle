@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_tyre/ph_tyre.res" id="1_2axwc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_djq7v"]
+size = Vector3(0.6, 0.6, 0.16500004)
+
+[node name="ph_tyre" type="Node3D" unique_id=77506989]
+metadata/size = Vector3(0.6, 0.6, 0.16500004)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 2880
+metadata/gi = "static"
+metadata/description = "loose tyre"
+metadata/movable = true
+metadata/mass = 9.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1455419930]
+mesh = ExtResource("1_2axwc")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=112780699]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=210882248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+shape = SubResource("BoxShape3D_djq7v")

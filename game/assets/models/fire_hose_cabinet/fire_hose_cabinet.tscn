@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fire_hose_cabinet/fire_hose_cabinet.res" id="1_sulvw"]
+[ext_resource type="ArrayMesh" path="res://assets/models/fire_hose_cabinet/fire_hose_cabinet_glass.res" id="2_120bv"]
+[ext_resource type="ArrayMesh" path="res://assets/models/fire_hose_cabinet/fire_hose_cabinet_label.res" id="3_hssck"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mqr5v"]
+size = Vector3(0.7, 0.9, 0.26)
+
+[node name="fire_hose_cabinet" type="Node3D" unique_id=919160172]
+metadata/size = Vector3(0.7, 0.9, 0.265)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 8026
+metadata/gi = "static"
+metadata/description = "Red fire hose cabinet 0.7 x 0.9 m with glass door, hose reel and extinguisher visible"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=171796927]
+mesh = ExtResource("1_sulvw")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=2104013763]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("2_120bv")
+
+[node name="Label" type="MeshInstance3D" parent="." unique_id=452134792]
+gi_mode = 2
+mesh = ExtResource("3_hssck")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1647940225]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=850667379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.12)
+shape = SubResource("BoxShape3D_mqr5v")

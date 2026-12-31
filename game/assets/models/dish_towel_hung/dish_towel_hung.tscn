@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/dish_towel_hung/dish_towel_hung.res" id="1_whwwp"]
+
+[node name="dish_towel_hung" type="Node3D" unique_id=365789270]
+metadata/size = Vector3(0.512, 0.47135937, 0.08562963)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3124
+metadata/gi = "dynamic"
+metadata/description = "Linen kitchen towel over a rail"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=429846578]
+gi_mode = 2
+mesh = ExtResource("1_whwwp")

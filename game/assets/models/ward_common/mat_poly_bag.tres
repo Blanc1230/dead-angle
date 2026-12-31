@@ -1,0 +1,35 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_cloth.gdshader" id="1_hc3vm"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/m_peel.png" id="2_c6prn"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/n_peel.png" id="3_ka7ml"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="4_mqadt"]
+
+[resource]
+resource_name = "poly_bag"
+render_priority = 0
+shader = ExtResource("1_hc3vm")
+shader_parameter/grunge = ExtResource("4_mqadt")
+shader_parameter/detail_normal = ExtResource("3_ka7ml")
+shader_parameter/detail_mod = ExtResource("2_c6prn")
+shader_parameter/base_color = Color(0.09019608, 0.09803922, 0.101960786, 1)
+shader_parameter/aged_color = Color(0.12156863, 0.1254902, 0.1254902, 1)
+shader_parameter/under_color = Color(0.3137255, 0.2901961, 0.26666668, 1)
+shader_parameter/rim_color = Color(0.29411766, 0.2, 0.14117648, 1)
+shader_parameter/dust_color = null
+shader_parameter/age = 0.5
+shader_parameter/metal = 0.0
+shader_parameter/rough = 0.3
+shader_parameter/rough_var = 0.4
+shader_parameter/detail_scale = 5.0
+shader_parameter/detail_strength = 0.35
+shader_parameter/lum_mod = 0.3
+shader_parameter/chips = -1.0
+shader_parameter/chip_edge = 0.0
+shader_parameter/under_metal = 0.6
+shader_parameter/under_rough = 0.6
+shader_parameter/scratch = 0.0
+shader_parameter/dirt = 0.1
+shader_parameter/dust = 0.45
+shader_parameter/backlight = 0.0
+shader_parameter/mesh_open = 0.0

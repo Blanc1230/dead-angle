@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/weapons/halden6/halden6_world_albedo.res" id="1_61hpc"]
+[ext_resource type="Texture2D" path="res://assets/weapons/halden6/halden6_world_orm.res" id="2_mjb8b"]
+[ext_resource type="Texture2D" path="res://assets/weapons/halden6/halden6_world_normal.res" id="3_036qc"]
+
+[resource]
+resource_name = "halden6_world"
+albedo_texture = ExtResource("1_61hpc")
+metallic = 1.0
+metallic_texture = ExtResource("2_mjb8b")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_mjb8b")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_036qc")
+ao_enabled = true
+ao_light_affect = 0.15
+ao_texture = ExtResource("2_mjb8b")
+texture_filter = 5

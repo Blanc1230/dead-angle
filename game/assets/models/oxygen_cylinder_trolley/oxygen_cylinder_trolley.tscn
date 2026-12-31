@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/oxygen_cylinder_trolley/oxygen_cylinder_trolley.res" id="1_k6g3a"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_36u45"]
+size = Vector3(0.3, 1.35, 0.32)
+
+[node name="oxygen_cylinder_trolley" type="Node3D" unique_id=493422589]
+metadata/size = Vector3(0.38, 1.367, 0.53)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 4100
+metadata/gi = "dynamic"
+metadata/description = "oxygen cylinder strapped to a two-wheel trolley"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1524938211]
+gi_mode = 2
+mesh = ExtResource("1_k6g3a")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1124285681]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=714824975]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68, -0.091474)
+shape = SubResource("BoxShape3D_36u45")

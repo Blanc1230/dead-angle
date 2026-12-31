@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/patch_cabinet/patch_cabinet.res" id="1_n5mc1"]
+[ext_resource type="ArrayMesh" path="res://assets/models/patch_cabinet/patch_cabinet_units.res" id="2_y0aod"]
+[ext_resource type="ArrayMesh" path="res://assets/models/patch_cabinet/patch_cabinet_glass.res" id="3_e73le"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ld5c8"]
+size = Vector3(0.6, 0.62, 0.43)
+
+[node name="patch_cabinet" type="Node3D" unique_id=1621965053]
+metadata/size = Vector3(0.6, 1.01, 0.4355)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 6214
+metadata/gi = "static"
+metadata/description = "Wall network cabinet 0.6 x 0.6 m, glass door, patch panel and switch, lit LEDs"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1817929648]
+mesh = ExtResource("1_n5mc1")
+
+[node name="Units" type="MeshInstance3D" parent="." unique_id=50111771]
+gi_mode = 2
+mesh = ExtResource("2_y0aod")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=68223809]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("3_e73le")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1097407718]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=723895306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.215)
+shape = SubResource("BoxShape3D_ld5c8")

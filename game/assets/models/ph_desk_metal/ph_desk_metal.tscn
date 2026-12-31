@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_desk_metal/ph_desk_metal.res" id="1_tbv6w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_we2p8"]
+size = Vector3(1.9677963, 0.7397297, 0.8722532)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tb2dj"]
+size = Vector3(2.0000002, 0.059823453, 0.9170823)
+
+[node name="ph_desk_metal" type="Node3D" unique_id=1144233146]
+metadata/size = Vector3(2.0000002, 0.7875, 0.94721353)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 6898
+metadata/gi = "static"
+metadata/description = "2 m steel pedestal desk"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1324608894]
+mesh = ExtResource("1_tbv6w")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1715990033]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=107331565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3833972, 0.004545331)
+shape = SubResource("BoxShape3D_we2p8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1828498113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75758827, 0.01506561)
+shape = SubResource("BoxShape3D_tb2dj")

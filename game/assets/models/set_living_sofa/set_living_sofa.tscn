@@ -1,0 +1,118 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/rug_wool/rug_wool.tscn" id="1_uifwa"]
+[ext_resource type="PackedScene" path="res://assets/models/sofa_low_corner/sofa_low_corner.tscn" id="2_aeqnv"]
+[ext_resource type="PackedScene" path="res://assets/models/coffee_table_stone/coffee_table_stone.tscn" id="3_gabbl"]
+[ext_resource type="PackedScene" path="res://assets/models/lounge_chair/lounge_chair.tscn" id="4_6i6f4"]
+[ext_resource type="PackedScene" path="res://assets/models/floor_lamp_arc/floor_lamp_arc.tscn" id="5_xfu7a"]
+[ext_resource type="PackedScene" path="res://assets/models/coffee_table_books/coffee_table_books.tscn" id="6_01jue"]
+[ext_resource type="PackedScene" path="res://assets/models/whisky_bottle/whisky_bottle.tscn" id="7_o2d6l"]
+[ext_resource type="PackedScene" path="res://assets/models/tumbler_water/tumbler_water.tscn" id="8_wbo1l"]
+[ext_resource type="PackedScene" path="res://assets/models/magazines_fan/magazines_fan.tscn" id="9_6fdvh"]
+
+[node name="set_living_sofa" type="Node3D" unique_id=119019878]
+metadata/size = Vector3(4.0987415, 1.54, 3.8755555)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 37756
+metadata/gi = "static"
+metadata/description = "Corner sofa, stone table with books and a glass, lounge chair, rug, floor lamp"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="rug_wool" type="Node3D" parent="." unique_id=1096688321 instance=ExtResource("1_uifwa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, -1.35)
+metadata/size = Vector3(3.0037484, 0.0135017745, 2.0035415)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2640
+metadata/gi = "static"
+metadata/description = "Hand-tufted wool rug 3.0 x 2.0 m with softly waved edge"
+metadata/source = "villa"
+
+[node name="sofa_low_corner" type="Node3D" parent="." unique_id=143818726 instance=ExtResource("2_aeqnv")]
+metadata/size = Vector3(2.9967296, 0.8958217, 1.730425)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 24962
+metadata/gi = "static"
+metadata/description = "Low modular sofa with chaise on its left, blanket slipping off the chaise"
+metadata/source = "villa"
+
+[node name="coffee_table_stone" type="Node3D" parent="." unique_id=958373795 instance=ExtResource("3_gabbl")]
+transform = Transform3D(0.9975641, 0, 0.06975647, 0, 1, 0, -0.06975647, 0, 0.9975641, 0.42, 0.012, -1.62)
+metadata/size = Vector3(1.68, 0.335, 0.88000005)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 496
+metadata/gi = "static"
+metadata/description = "Coffee table, two overlapping slabs of black marble on recessed plinths"
+metadata/source = "villa"
+
+[node name="lounge_chair" type="Node3D" parent="." unique_id=216949177 instance=ExtResource("4_6i6f4")]
+transform = Transform3D(-0.61566144, 0, 0.7880108, 0, 1, 0, -0.7880108, 0, -0.61566144, 2, 0.012, -2.3)
+metadata/size = Vector3(0.71500003, 1.0294044, 0.8429998)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 5148
+metadata/gi = "static"
+metadata/description = "Lounge chair: bent black steel frame, tan leather seat and back, small headrest"
+metadata/source = "villa"
+
+[node name="floor_lamp_arc" type="Node3D" parent="." unique_id=1098849122 instance=ExtResource("5_xfu7a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.95, 0, 0.1)
+metadata/size = Vector3(0.4034283, 1.54, 1.1011711)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2180
+metadata/gi = "dynamic"
+metadata/description = "Slim floor lamp, black stem, linen drum shade, lit"
+metadata/source = "villa"
+
+[node name="coffee_table_books" type="Node3D" parent="." unique_id=67045602 instance=ExtResource("6_01jue")]
+transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, 0.22, 0.347, -1.6)
+metadata/size = Vector3(0.30259758, 0.0942, 0.348395)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1032
+metadata/gi = "dynamic"
+metadata/description = "Two large picture books, reading glasses on top"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 3.0
+
+[node name="whisky_bottle" type="Node3D" parent="." unique_id=1758485083 instance=ExtResource("7_o2d6l")]
+transform = Transform3D(0.9396926, 0, 0.34202012, 0, 1, 0, -0.34202012, 0, 0.9396926, 0.75, 0.347, -1.55)
+metadata/size = Vector3(0.086, 0.26, 0.086)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 564
+metadata/gi = "dynamic"
+metadata/description = "Square whisky decanter with stopper, one third full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.1
+
+[node name="tumbler_water" type="Node3D" parent="." unique_id=760559515 instance=ExtResource("8_wbo1l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0.347, -1.8)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 392
+metadata/gi = "dynamic"
+metadata/description = "Water glass, half full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="magazines_fan" type="Node3D" parent="." unique_id=282379987 instance=ExtResource("9_6fdvh")]
+transform = Transform3D(-0.9396926, 0, -0.34202015, 0, 1, 0, 0.34202015, 0, -0.9396926, 1, 0.257, -1.42)
+metadata/size = Vector3(0.36324742, 0.0182, 0.35573447)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 342
+metadata/gi = "dynamic"
+metadata/description = "Three magazines fanned out"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0

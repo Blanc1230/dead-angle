@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/radiator_60/radiator_60.res" id="1_ewam7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m763q"]
+size = Vector3(0.6, 0.6, 0.13)
+
+[node name="radiator_60" type="Node3D" unique_id=1057534170]
+metadata/size = Vector3(0.74, 0.74, 0.135)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 4956
+metadata/gi = "static"
+metadata/description = "two-column steel radiator 0.6 m"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1172467385]
+mesh = ExtResource("1_ewam7")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1956677168]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1417189551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, -0.067)
+shape = SubResource("BoxShape3D_m763q")

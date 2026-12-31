@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ottoman_low/ottoman_low.res" id="1_l36rj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a3s34"]
+size = Vector3(0.9323455, 0.43200177, 0.9310679)
+
+[node name="ottoman_low" type="Node3D" unique_id=1620916240]
+metadata/size = Vector3(0.9323455, 0.43200177, 0.9310679)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3130
+metadata/gi = "static"
+metadata/description = "Square upholstered ottoman matching the modular sofa"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=719537864]
+mesh = ExtResource("1_l36rj")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1022049096]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=240063537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000144678, 0.21600088, 8.739629e-05)
+shape = SubResource("BoxShape3D_a3s34")

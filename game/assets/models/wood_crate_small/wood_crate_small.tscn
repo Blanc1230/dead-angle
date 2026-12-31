@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wood_crate_small/wood_crate_small.res" id="1_r0xk2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xg4gf"]
+size = Vector3(0.52, 0.348, 0.436)
+
+[node name="wood_crate_small" type="Node3D" unique_id=342650793]
+metadata/size = Vector3(0.52, 0.348, 0.44)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 2620
+metadata/gi = "static"
+metadata/description = "softwood crate 0.5 x 0.4 x 0.35 m"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=883469007]
+mesh = ExtResource("1_r0xk2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1671782382]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1329931913]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.174, 0)
+shape = SubResource("BoxShape3D_xg4gf")

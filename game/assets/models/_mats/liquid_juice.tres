@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "liquid_juice"
+albedo_color = Color(0.72, 0.36, 0.05, 1)
+roughness = 0.15
+texture_filter = 5

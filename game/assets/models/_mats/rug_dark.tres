@@ -1,0 +1,54 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/prop_layered.gdshader" id="1_760ta"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_ypn3h"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_1appc"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_ebckv"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/wool_rug_c.webp" id="5_jyle3"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/wool_rug_n.webp" id="6_8hrx2"]
+
+[resource]
+resource_name = "rug_dark"
+render_priority = 0
+shader = ExtResource("1_760ta")
+shader_parameter/tex_c = ExtResource("5_jyle3")
+shader_parameter/tex_n = ExtResource("6_8hrx2")
+shader_parameter/mask_macro = ExtResource("3_1appc")
+shader_parameter/mask_wear = ExtResource("4_ebckv")
+shader_parameter/mask_detail = ExtResource("2_ypn3h")
+shader_parameter/tile = Vector2(1.1, 1.1)
+shader_parameter/tint = Color(0.42, 0.4, 0.4, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = null
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = null
+shader_parameter/metallic = null
+shader_parameter/specular = 0.2
+shader_parameter/shift_tiling = true
+shader_parameter/turn = null
+shader_parameter/anisotropy = null
+shader_parameter/sheen = 0.2
+shader_parameter/clearcoat = null
+shader_parameter/crease = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.05
+shader_parameter/macro_rough = null
+shader_parameter/macro_tint = Color(0.7354, 0.7354, 0.7354, 1)
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.0
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.0
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.0
+shader_parameter/dust_color = null
+shader_parameter/hands = null
+shader_parameter/streaks = null
+shader_parameter/scratches = null
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+metadata/surface = &"carpet"

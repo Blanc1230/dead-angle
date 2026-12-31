@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/meeting_table_glass/meeting_table_glass.res" id="1_e6bh3"]
+[ext_resource type="ArrayMesh" path="res://assets/models/meeting_table_glass/meeting_table_glass_glass.res" id="2_25xqa"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_tiw1j"]
+size = Vector3(2.4, 0.03, 1.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g2gh4"]
+size = Vector3(0.05, 0.7, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yyj0m"]
+size = Vector3(0.05, 0.7, 1)
+
+[node name="meeting_table_glass" type="Node3D" unique_id=1847989027]
+metadata/size = Vector3(2.4, 0.7693004, 1.2)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 1060
+metadata/gi = "static"
+metadata/description = "Glass meeting table 2.4 x 1.2 m on a black frame, for six"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=609996848]
+mesh = ExtResource("1_e6bh3")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=453912332]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("2_25xqa")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=945565213]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=681148035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.73, 0)
+shape = SubResource("BoxShape3D_tiw1j")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=314555385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 0.35, 0)
+shape = SubResource("BoxShape3D_g2gh4")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=2050346869]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0.35, 0)
+shape = SubResource("BoxShape3D_yyj0m")

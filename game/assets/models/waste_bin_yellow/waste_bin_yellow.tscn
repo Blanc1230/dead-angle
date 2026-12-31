@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/waste_bin_yellow/waste_bin_yellow.res" id="1_g0pr8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ncvit"]
+size = Vector3(0.46, 0.74, 0.42)
+
+[node name="waste_bin_yellow" type="Node3D" unique_id=1503189245]
+metadata/size = Vector3(0.479, 0.745, 0.45)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 582
+metadata/gi = "static"
+metadata/description = "clinical waste bin with a flap lid and yellow liner"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1253161730]
+mesh = ExtResource("1_g0pr8")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=662368099]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=727330390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37, 0.00525)
+shape = SubResource("BoxShape3D_ncvit")

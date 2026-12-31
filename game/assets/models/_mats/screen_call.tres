@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://maps/level38/tex/l38_call.png" id="1_qcoj3"]
+
+[resource]
+resource_name = "screen_call"
+albedo_color = Color(0.02, 0.02, 0.02, 1)
+albedo_texture = ExtResource("1_qcoj3")
+roughness = 0.2
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 1.25
+emission_operator = 1
+emission_texture = ExtResource("1_qcoj3")
+texture_filter = 5

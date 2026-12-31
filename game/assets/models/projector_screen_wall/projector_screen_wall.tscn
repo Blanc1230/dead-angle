@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/projector_screen_wall/projector_screen_wall.res" id="1_x0dtg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2i3ta"]
+size = Vector3(2.5, 1.7, 0.03)
+
+[node name="projector_screen_wall" type="Node3D" unique_id=1758980187]
+metadata/size = Vector3(2.6, 1.73, 0.09)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 102
+metadata/gi = "dynamic"
+metadata/description = "Pull-down projection screen 2.4 x 1.4 m showing a dim slide, black housing. Origin at the housing centre"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=749963262]
+gi_mode = 2
+mesh = ExtResource("1_x0dtg")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=915423911]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=440877269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.83, -0.05)
+shape = SubResource("BoxShape3D_2i3ta")
+
+[node name="Light" type="Marker3D" parent="." unique_id=517615226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.85, -0.3)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 6000.0,
+"kind": "omni",
+"lumens": 180.0,
+"range": 4.0
+}

@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pharmacy_shelf_empty/pharmacy_shelf_empty.res" id="1_kssrd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5mw70"]
+size = Vector3(0.95, 1.968, 0.38)
+
+[node name="pharmacy_shelf_empty" type="Node3D" unique_id=136212045]
+metadata/size = Vector3(0.971, 2.05, 0.401)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 4536
+metadata/gi = "static"
+metadata/description = "empty steel rack, dusty, one carton left"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=921114070]
+mesh = ExtResource("1_kssrd")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2110393603]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=595180750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.984, 0)
+shape = SubResource("BoxShape3D_5mw70")

@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/elevator_cabin_panel/elevator_cabin_panel.res" id="1_p6mkn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fw6il"]
+size = Vector3(0.24, 0.62, 0.0146)
+
+[node name="elevator_cabin_panel" type="Node3D" unique_id=421055565]
+metadata/size = Vector3(0.24, 0.62, 0.015)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 256
+metadata/gi = "dynamic"
+metadata/description = "car operating panel with floor buttons"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1542418216]
+gi_mode = 2
+mesh = ExtResource("1_p6mkn")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=656685678]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=457413608]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0073)
+shape = SubResource("BoxShape3D_fw6il")

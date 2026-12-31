@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/whiteboard_mobile_rota/whiteboard_mobile_rota.res" id="1_r60kw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bncju"]
+size = Vector3(1.9, 1.05, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h6uvs"]
+size = Vector3(0.05, 0.1, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wgidk"]
+size = Vector3(0.05, 0.1, 0.6)
+
+[node name="whiteboard_mobile_rota" type="Node3D" unique_id=188311997]
+metadata/size = Vector3(1.911, 1.85, 0.5965)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 2892
+metadata/gi = "dynamic"
+metadata/description = "Mobile whiteboard 1.8 x 1.0 m: late shifts and a birthday"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=711130398]
+gi_mode = 2
+mesh = ExtResource("1_r60kw")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1076174349]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1596806673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.345, 0)
+shape = SubResource("BoxShape3D_bncju")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1437680566]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.93, 0.05, 0)
+shape = SubResource("BoxShape3D_h6uvs")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=162815098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.93, 0.05, 0)
+shape = SubResource("BoxShape3D_wgidk")

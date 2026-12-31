@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_l38_3822/sign_l38_3822.res" id="1_t2t37"]
+
+[node name="sign_l38_3822" type="Node3D" unique_id=1879347990]
+metadata/size = Vector3(0.2, 0.2, 0.004)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 126
+metadata/gi = "dynamic"
+metadata/description = "door plate 3822 Print Room"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1869126303]
+gi_mode = 2
+mesh = ExtResource("1_t2t37")

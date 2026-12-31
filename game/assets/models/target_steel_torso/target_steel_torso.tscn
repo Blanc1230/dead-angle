@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/target_steel_torso/target_steel_torso.res" id="1_in1cv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f2olw"]
+size = Vector3(0.62, 1.58, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dptge"]
+size = Vector3(0.4, 0.98, 0.03)
+
+[node name="target_steel_torso" type="Node3D" unique_id=1509542771]
+metadata/size = Vector3(0.7, 1.577, 0.74)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("training")
+metadata/tris = 2312
+metadata/gi = "static"
+metadata/description = "hanging steel torso target on an A-frame, splash marks"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=814258968]
+mesh = ExtResource("1_in1cv")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=134235709]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1449003706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.79, 0)
+shape = SubResource("BoxShape3D_f2olw")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=613946291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, -0.05)
+shape = SubResource("BoxShape3D_dptge")

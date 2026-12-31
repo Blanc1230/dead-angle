@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "accent"
+albedo_color = Color(0.62, 0.28, 0.05, 1)
+metallic = 1.0
+roughness = 0.4
+use_z_clip_scale = true
+z_clip_scale = 0.35

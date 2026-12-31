@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_camera_housing/ph_camera_housing.res" id="1_f8vkn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fph3g"]
+size = Vector3(0.16954534, 0.2860665, 0.5536699)
+
+[node name="ph_camera_housing" type="Node3D" unique_id=724106339]
+metadata/size = Vector3(0.16954534, 0.2860665, 0.5536699)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 4999
+metadata/gi = "static"
+metadata/description = "weatherproof camera housing with bracket"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1820850509]
+mesh = ExtResource("1_f8vkn")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1174676536]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1987722253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.27683496)
+shape = SubResource("BoxShape3D_fph3g")

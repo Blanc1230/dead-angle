@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/encrypted_drive_case/encrypted_drive_case.res" id="1_7pty6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o3f0g"]
+size = Vector3(0.26, 0.06, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_giwwc"]
+size = Vector3(0.26, 0.19, 0.1)
+
+[node name="encrypted_drive_case" type="Node3D" unique_id=175905883]
+metadata/size = Vector3(0.26, 0.246, 0.239)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1828
+metadata/gi = "dynamic"
+metadata/description = "mission item: encrypted drive in a small rugged case, lid open"
+metadata/movable = true
+metadata/mass = 1.8
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=967028789]
+gi_mode = 2
+mesh = ExtResource("1_7pty6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=409414632]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=765886321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, -0.007409)
+shape = SubResource("BoxShape3D_o3f0g")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=432360491]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0.132591)
+shape = SubResource("BoxShape3D_giwwc")

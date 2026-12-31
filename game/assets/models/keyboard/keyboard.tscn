@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/keyboard/keyboard.res" id="1_ebths"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6tb1g"]
+size = Vector3(0.4402708, 0.023583613, 0.13213612)
+
+[node name="keyboard" type="Node3D" unique_id=81899119]
+metadata/size = Vector3(0.4402708, 0.023583613, 0.13213612)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 4700
+metadata/gi = "dynamic"
+metadata/description = "Full-size keyboard with legends. Front = the user's side"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=670324242]
+gi_mode = 2
+mesh = ExtResource("1_ebths")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1788330784]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1551395957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00013539712, 0.012000166, -0.0003053357)
+shape = SubResource("BoxShape3D_6tb1g")

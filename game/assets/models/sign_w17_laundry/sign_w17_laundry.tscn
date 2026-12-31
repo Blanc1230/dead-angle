@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_w17_laundry/sign_w17_laundry.res" id="1_j6r1n"]
+
+[node name="sign_w17_laundry" type="Node3D" unique_id=761908662]
+metadata/size = Vector3(0.26, 0.13, 0.006)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 318
+metadata/gi = "dynamic"
+metadata/description = "door plate Soiled Linen"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1791074477]
+gi_mode = 2
+mesh = ExtResource("1_j6r1n")

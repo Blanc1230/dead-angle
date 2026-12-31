@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/dining_table_260/dining_table_260.res" id="1_3qwe8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5gugj"]
+size = Vector3(2.6, 0.05, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lix3p"]
+size = Vector3(0.1, 0.69, 0.82)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0vr6j"]
+size = Vector3(0.1, 0.69, 0.82)
+
+[node name="dining_table_260" type="Node3D" unique_id=380004243]
+metadata/size = Vector3(2.6, 0.742, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1008
+metadata/gi = "static"
+metadata/description = "Walnut dining table 2.6 x 1.0 m, undercut top, two folded black steel legs"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=735922590]
+mesh = ExtResource("1_3qwe8")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=101345950]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=986083403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.715, 0)
+shape = SubResource("BoxShape3D_5gugj")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=427636937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.92, 0.345, 0)
+shape = SubResource("BoxShape3D_lix3p")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=2081780937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.92, 0.345, 0)
+shape = SubResource("BoxShape3D_0vr6j")

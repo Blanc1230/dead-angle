@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/wine_label.png" id="1_jr6qh"]
+
+[resource]
+resource_name = "wine_label"
+albedo_texture = ExtResource("1_jr6qh")
+roughness = 0.7
+texture_filter = 5

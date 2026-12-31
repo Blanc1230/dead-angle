@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/mirror_standing/mirror_standing.res" id="1_lpu3c"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k2c5t"]
+size = Vector3(0.62, 1.7897516, 0.2496639)
+
+[node name="mirror_standing" type="Node3D" unique_id=1431482517]
+metadata/size = Vector3(0.62, 1.7897516, 0.2496639)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 110
+metadata/gi = "dynamic"
+metadata/description = "Full-length mirror 0.6 x 1.8 m leaning, black frame"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=786626714]
+gi_mode = 2
+mesh = ExtResource("1_lpu3c")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=568105625]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=530290696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.89329153, 0.21018746)
+shape = SubResource("BoxShape3D_k2c5t")

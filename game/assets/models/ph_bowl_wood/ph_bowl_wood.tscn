@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_bowl_wood/ph_bowl_wood.res" id="1_321al"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4xuuo"]
+size = Vector3(0.30101436, 0.1681887, 0.2865086)
+
+[node name="ph_bowl_wood" type="Node3D" unique_id=2072993070]
+metadata/size = Vector3(0.30101436, 0.1681887, 0.2865086)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 2200
+metadata/gi = "dynamic"
+metadata/description = "carved wooden bowl, 0.3 m"
+metadata/movable = true
+metadata/mass = 0.8
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1964412365]
+gi_mode = 2
+mesh = ExtResource("1_321al")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1151413256]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1055472088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08409435, 0)
+shape = SubResource("BoxShape3D_4xuuo")

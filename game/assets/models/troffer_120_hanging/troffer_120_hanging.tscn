@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/troffer_120_hanging/troffer_120_hanging.res" id="1_wvscm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qkl3y"]
+size = Vector3(1.239818, 1.192244, 0.38918936)
+
+[node name="troffer_120_hanging" type="Node3D" unique_id=1988737873]
+metadata/size = Vector3(1.24, 1.192, 0.389)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 2076
+metadata/gi = "dynamic"
+metadata/description = "troffer torn from the ceiling, hanging by one side and its cable, louvre gone"
+metadata/light_state = "off"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=831516976]
+gi_mode = 2
+mesh = ExtResource("1_wvscm")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=132546221]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=100714762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.022035, -0.02446, -0.162085)
+shape = SubResource("BoxShape3D_qkl3y")

@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/toilet_wall_hung/toilet_wall_hung.res" id="1_fmf5q"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4sws0"]
+size = Vector3(0.37, 0.42, 0.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jqff5"]
+size = Vector3(0.25, 0.165, 0.02)
+
+[node name="toilet_wall_hung" type="Node3D" unique_id=306102303]
+metadata/size = Vector3(0.372, 1.055, 0.544)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1264
+metadata/gi = "static"
+metadata/description = "Wall-hung toilet with soft-close lid and black flush plate. Origin on the wall at floor level"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1060336028]
+mesh = ExtResource("1_fmf5q")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1961674279]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=644702719]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, -0.27)
+shape = SubResource("BoxShape3D_4sws0")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=780972514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0625, -0.01)
+shape = SubResource("BoxShape3D_jqff5")

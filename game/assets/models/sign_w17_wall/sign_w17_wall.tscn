@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_w17_wall/sign_w17_wall.res" id="1_0rh3r"]
+
+[node name="sign_w17_wall" type="Node3D" unique_id=333445057]
+metadata/size = Vector3(2.2, 0.434, 0)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 2
+metadata/gi = "dynamic"
+metadata/description = "large wall lettering"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=703167115]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("1_0rh3r")

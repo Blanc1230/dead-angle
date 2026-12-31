@@ -1,0 +1,103 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/hospital_bed_frame/hospital_bed_frame.res" id="1_5pxjk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5kgrr"]
+size = Vector3(0.94, 0.2, 2.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v2mx2"]
+size = Vector3(0.03, 0.32, 1.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nphyj"]
+size = Vector3(0.03, 0.32, 1.24)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qeg57"]
+size = Vector3(0.1, 0.42, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2p6cx"]
+size = Vector3(0.1, 0.42, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nwoeu"]
+size = Vector3(0.1, 0.42, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f3agd"]
+size = Vector3(0.1, 0.42, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ubgyt"]
+size = Vector3(0.86, 0.16, 1.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_73ych"]
+size = Vector3(0.86, 0.16, 0.84)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ciawd"]
+size = Vector3(0.93, 0.56, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qhp48"]
+size = Vector3(0.93, 0.4, 0.05)
+
+[node name="hospital_bed_frame" type="Node3D" unique_id=1232334481]
+metadata/size = Vector3(1.024, 0.96, 2.23)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 13088
+metadata/gi = "static"
+metadata/description = "bare bed frame without mattress, for storage rooms"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1811572979]
+mesh = ExtResource("1_5pxjk")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1943356763]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=346786275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0.04275)
+shape = SubResource("BoxShape3D_5kgrr")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1046735057]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.495, 0.72, 0.23275)
+shape = SubResource("BoxShape3D_v2mx2")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1691701785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.495, 0.72, 0.23275)
+shape = SubResource("BoxShape3D_nphyj")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=460042737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.385, 0.21, 0.94775)
+shape = SubResource("BoxShape3D_qeg57")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=2006289924]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.385, 0.21, -0.86225)
+shape = SubResource("BoxShape3D_2p6cx")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=1665055936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.385, 0.21, 0.94775)
+shape = SubResource("BoxShape3D_nwoeu")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="Body" unique_id=107947986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.385, 0.21, -0.86225)
+shape = SubResource("BoxShape3D_f3agd")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1595925854]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1977257553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -0.37725)
+shape = SubResource("BoxShape3D_ubgyt")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body2" unique_id=296104174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0.62275)
+shape = SubResource("BoxShape3D_73ych")
+
+[node name="Body3" type="StaticBody3D" parent="." unique_id=216582462]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body3" unique_id=1559206915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.68, 1.07275)
+shape = SubResource("BoxShape3D_ciawd")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body3" unique_id=238672613]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -0.98725)
+shape = SubResource("BoxShape3D_qhp48")

@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_extinguisher/sign_extinguisher.res" id="1_3gfx6"]
+
+[node name="sign_extinguisher" type="Node3D" unique_id=1721365826]
+metadata/size = Vector3(0.18, 0.22, 0.006)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 366
+metadata/gi = "dynamic"
+metadata/description = "fire extinguisher sign"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1693131288]
+gi_mode = 2
+mesh = ExtResource("1_3gfx6")

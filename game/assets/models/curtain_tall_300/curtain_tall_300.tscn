@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/curtain_tall_300/curtain_tall_300.res" id="1_2jsmr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q7uf6"]
+size = Vector3(3, 5.6, 0.08)
+
+[node name="curtain_tall_300" type="Node3D" unique_id=747098002]
+metadata/size = Vector3(3.0003078, 5.6024027, 0.13038571)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 6912
+metadata/gi = "static"
+metadata/description = "Double-height drape 3.0 x 5.6 m"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=904196068]
+mesh = ExtResource("1_2jsmr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1287651793]
+collision_layer = 512
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1769214007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.8, 0)
+shape = SubResource("BoxShape3D_q7uf6")

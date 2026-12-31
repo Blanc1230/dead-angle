@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/books_row_35/books_row_35.res" id="1_2r43m"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3vhud"]
+size = Vector3(0.30323142, 0.288, 0.20317261)
+
+[node name="books_row_35" type="Node3D" unique_id=2041599057]
+metadata/size = Vector3(0.30323142, 0.288, 0.20317261)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 954
+metadata/gi = "dynamic"
+metadata/description = "Short row of books, last one leaning"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 3.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1645786934]
+gi_mode = 2
+mesh = ExtResource("1_2r43m")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1299605455]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=994630391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018862171, 0.144, 0.009957131)
+shape = SubResource("BoxShape3D_3vhud")

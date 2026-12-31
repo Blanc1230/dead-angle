@@ -1,0 +1,83 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wardrobe_open/wardrobe_open.res" id="1_qstog"]
+[ext_resource type="ArrayMesh" path="res://assets/models/wardrobe_open/wardrobe_open_clothes.res" id="2_cunpw"]
+[ext_resource type="ArrayMesh" path="res://assets/models/wardrobe_open/wardrobe_open_strip.res" id="3_f24e3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q33a2"]
+size = Vector3(2.4, 2.5, 0.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dvq0u"]
+size = Vector3(2.4, 0.5, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc1hi"]
+size = Vector3(0.72, 2, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_78xag"]
+size = Vector3(2.4, 0.06, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_33qbl"]
+size = Vector3(0.03, 2.5, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xcxqe"]
+size = Vector3(0.03, 2.5, 0.6)
+
+[node name="wardrobe_open" type="Node3D" unique_id=1847083159]
+metadata/size = Vector3(2.4, 2.5, 0.6)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 27184
+metadata/gi = "static"
+metadata/description = "Wardrobe system 2.4 x 2.5 m, open: hanging clothes, folded knitwear, shoes, drawers, light strip"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=856442690]
+mesh = ExtResource("1_qstog")
+
+[node name="Clothes" type="MeshInstance3D" parent="." unique_id=2035487552]
+gi_mode = 2
+mesh = ExtResource("2_cunpw")
+
+[node name="Strip" type="MeshInstance3D" parent="." unique_id=1691226687]
+gi_mode = 2
+mesh = ExtResource("3_f24e3")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=674328090]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=949018097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 0.29)
+shape = SubResource("BoxShape3D_q33a2")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=796152340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+shape = SubResource("BoxShape3D_dvq0u")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=221137058]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_jc1hi")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=423333759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.47, 0)
+shape = SubResource("BoxShape3D_78xag")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=151731915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.19, 1.25, 0)
+shape = SubResource("BoxShape3D_33qbl")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=153929134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.19, 1.25, 0)
+shape = SubResource("BoxShape3D_xcxqe")
+
+[node name="Light" type="Marker3D" parent="." unique_id=401768823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.45, -0.2)
+gizmo_extents = 0.05
+metadata/light = {
+"down": true,
+"kelvin": 2900.0,
+"kind": "area",
+"lumens": 500.0,
+"range": 3.0,
+"size": [2.2, 0.04]
+}

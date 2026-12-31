@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_cutting_board/ph_cutting_board.res" id="1_bl82h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8rm25"]
+size = Vector3(0.44995397, 0.04124188, 0.24666002)
+
+[node name="ph_cutting_board" type="Node3D" unique_id=1764577532]
+metadata/size = Vector3(0.44995397, 0.04124188, 0.24666002)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 700
+metadata/gi = "dynamic"
+metadata/description = "end-grain cutting board"
+metadata/movable = true
+metadata/mass = 1.5
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2015321203]
+gi_mode = 2
+mesh = ExtResource("1_bl82h")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=43616906]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1781042991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02062094, 0)
+shape = SubResource("BoxShape3D_8rm25")

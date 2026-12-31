@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/weapons/orsk12/orsk12_albedo.res" id="1_vsl4d"]
+[ext_resource type="Texture2D" path="res://assets/weapons/orsk12/orsk12_orm.res" id="2_ats7g"]
+[ext_resource type="Texture2D" path="res://assets/weapons/orsk12/orsk12_normal.res" id="3_ld7xt"]
+
+[resource]
+resource_name = "orsk12"
+albedo_texture = ExtResource("1_vsl4d")
+metallic = 1.0
+metallic_texture = ExtResource("2_ats7g")
+metallic_texture_channel = 2
+roughness_texture = ExtResource("2_ats7g")
+roughness_texture_channel = 1
+normal_enabled = true
+normal_texture = ExtResource("3_ld7xt")
+ao_enabled = true
+ao_light_affect = 0.25
+ao_texture = ExtResource("2_ats7g")
+texture_filter = 5
+use_z_clip_scale = true
+z_clip_scale = 0.35

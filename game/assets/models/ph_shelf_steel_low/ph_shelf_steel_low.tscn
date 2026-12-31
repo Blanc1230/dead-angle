@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_shelf_steel_low/ph_shelf_steel_low.res" id="1_qd82h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jh5qx"]
+size = Vector3(0.88685286, 0.037808143, 0.4238974)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3841e"]
+size = Vector3(0.88685286, 0.03789544, 0.4238974)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pieov"]
+size = Vector3(0.88685286, 0.037807345, 0.4238974)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q8ivx"]
+size = Vector3(0.8839545, 0.016486526, 0.4238974)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j5bab"]
+size = Vector3(0.933973, 0.046507716, 0.42675966)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5mpc0"]
+size = Vector3(0.023773015, 1.8191713, 0.42830625)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6on3n"]
+size = Vector3(0.023772985, 1.8191713, 0.42830625)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4yiwl"]
+size = Vector3(0.88685286, 0.021132946, 0.4184629)
+
+[node name="ph_shelf_steel_low" type="Node3D" unique_id=1832417747]
+metadata/size = Vector3(0.93609464, 1.8258469, 0.42830634)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 4348
+metadata/gi = "static"
+metadata/description = "steel frame shelf with five boards"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1580548169]
+mesh = ExtResource("1_qd82h")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1565415986]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1458097979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00030334294, 0.09536432, 0)
+shape = SubResource("BoxShape3D_jh5qx")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=497376037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00030334294, 0.5266972, 0)
+shape = SubResource("BoxShape3D_3841e")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=492064627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00030334294, 0.95866257, 0)
+shape = SubResource("BoxShape3D_pieov")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=700981360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7896295e-05, 1.4011233, 0)
+shape = SubResource("BoxShape3D_q8ivx")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=450816527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7940998e-05, 1.802593, 0)
+shape = SubResource("BoxShape3D_j5bab")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=900403892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45511794, 0.91548795, 4.4703484e-08)
+shape = SubResource("BoxShape3D_5mpc0")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="Body" unique_id=1144385008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45508206, 0.91548795, -4.4703484e-08)
+shape = SubResource("BoxShape3D_6on3n")
+
+[node name="CollisionShape3D8" type="CollisionShape3D" parent="Body" unique_id=1764614145]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00030334294, 1.3820463, -4.4703484e-08)
+shape = SubResource("BoxShape3D_4yiwl")

@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/oxygen_cylinders_rack/oxygen_cylinders_rack.res" id="1_kga1l"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dhejc"]
+size = Vector3(1.16, 1.3, 0.28)
+
+[node name="oxygen_cylinders_rack" type="Node3D" unique_id=1963886078]
+metadata/size = Vector3(1.16, 1.319, 0.304)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 8380
+metadata/gi = "static"
+metadata/description = "wall rack with four cylinders behind a chain, two full, one capped"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=109748883]
+mesh = ExtResource("1_kga1l")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=482377444]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1526684364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0.011896)
+shape = SubResource("BoxShape3D_dhejc")

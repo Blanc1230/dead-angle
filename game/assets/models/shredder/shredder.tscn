@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/shredder/shredder.res" id="1_m6dko"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lef8g"]
+size = Vector3(0.4, 0.59, 0.31)
+
+[node name="shredder" type="Node3D" unique_id=2088925872]
+metadata/size = Vector3(0.43669426, 0.77987486, 0.4547528)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 1168
+metadata/gi = "dynamic"
+metadata/description = "Office shredder, bin window full of strips, a half-eaten page stuck in the slot"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2126125931]
+gi_mode = 2
+mesh = ExtResource("1_m6dko")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1304718138]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2144231079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.295, 0)
+shape = SubResource("BoxShape3D_lef8g")

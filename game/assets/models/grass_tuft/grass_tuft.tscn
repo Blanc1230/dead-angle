@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/grass_tuft/grass_tuft.res" id="1_f5q3f"]
+
+[node name="grass_tuft" type="Node3D" unique_id=1713772552]
+metadata/size = Vector3(0.6924758, 0.55344605, 0.57053983)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 112
+metadata/gi = "dynamic"
+metadata/description = "Ornamental grass tuft 0.5 m, wind"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1570149223]
+gi_mode = 2
+mesh = ExtResource("1_f5q3f")

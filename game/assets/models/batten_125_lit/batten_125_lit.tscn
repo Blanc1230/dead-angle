@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/batten_125_lit/batten_125_lit.res" id="1_ib5qb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_25qck"]
+size = Vector3(1.24, 0.0775, 0.144)
+
+[node name="batten_125_lit" type="Node3D" unique_id=1037889139]
+metadata/size = Vector3(1.24, 0.078, 0.144)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 892
+metadata/gi = "dynamic"
+metadata/description = "surface-mounted twin fluorescent batten 1.25 m, lit"
+metadata/Light = {
+"kelvin": 4600.0,
+"kind": "area",
+"lumens": 2600.0,
+"range": 7.0,
+"size": [1.2, 0.16]
+}
+metadata/light_state = "on"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=407724289]
+gi_mode = 2
+mesh = ExtResource("1_ib5qb")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1744769352]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1522674957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03875, 0)
+shape = SubResource("BoxShape3D_25qck")
+
+[node name="Light" type="Marker3D" parent="." unique_id=475233978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 4600.0,
+"kind": "area",
+"lumens": 2600.0,
+"range": 7.0,
+"size": [1.2, 0.16]
+}

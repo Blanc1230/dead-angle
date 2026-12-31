@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ward_curtain_closed_300/ward_curtain_closed_300.res" id="1_4y6a4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0t0tf"]
+size = Vector3(2.94, 1.78, 0.06)
+
+[node name="ward_curtain_closed_300" type="Node3D" unique_id=359102085]
+metadata/size = Vector3(3, 2.433, 0.155)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 11646
+metadata/gi = "dynamic"
+metadata/description = "3.0 m ceiling track, curtain drawn across"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=565723169]
+gi_mode = 2
+mesh = ExtResource("1_4y6a4")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=721289481]
+collision_layer = 512
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1037531708]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7e-05, 1.21, -0.00032)
+shape = SubResource("BoxShape3D_0t0tf")

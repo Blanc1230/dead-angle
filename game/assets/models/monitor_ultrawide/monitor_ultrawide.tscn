@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/monitor_ultrawide/monitor_ultrawide.res" id="1_f3n0l"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ni6xa"]
+size = Vector3(0.82, 0.5, 0.19)
+
+[node name="monitor_ultrawide" type="Node3D" unique_id=863437999]
+metadata/size = Vector3(0.82, 0.5, 0.19)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 524
+metadata/gi = "dynamic"
+metadata/description = "34-inch curved monitor, charts"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1742903361]
+gi_mode = 2
+mesh = ExtResource("1_f3n0l")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1250864201]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=644845801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+shape = SubResource("BoxShape3D_ni6xa")

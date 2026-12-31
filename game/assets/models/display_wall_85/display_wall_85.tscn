@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/display_wall_85/display_wall_85.res" id="1_4bh6p"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gru1j"]
+size = Vector3(1.9, 1.09, 0.0458)
+
+[node name="display_wall_85" type="Node3D" unique_id=533359494]
+metadata/size = Vector3(1.9, 1.09, 0.0458)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 110
+metadata/gi = "dynamic"
+metadata/description = "85-inch wall display with the Lantern presentation"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=94458222]
+gi_mode = 2
+mesh = ExtResource("1_4bh6p")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1564846842]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=908720182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.66893e-08, -0.030399999)
+shape = SubResource("BoxShape3D_gru1j")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1618200687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.3)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 6500.0,
+"kind": "omni",
+"lumens": 250.0,
+"range": 3.5
+}

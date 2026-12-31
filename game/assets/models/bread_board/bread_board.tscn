@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bread_board/bread_board.res" id="1_aqvwd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v512s"]
+size = Vector3(0.42, 0.09089909, 0.24560685)
+
+[node name="bread_board" type="Node3D" unique_id=376912182]
+metadata/size = Vector3(0.42, 0.09089909, 0.24560685)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1384
+metadata/gi = "dynamic"
+metadata/description = "Bread board with a cut loaf, slices, crumbs and a bread knife"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=494430764]
+gi_mode = 2
+mesh = ExtResource("1_aqvwd")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1542484872]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=418141219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.045449544, 0.0028034274)
+shape = SubResource("BoxShape3D_v512s")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/towels_folded/towels_folded.res" id="1_00wlp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wx4d2"]
+size = Vector3(0.3330171, 0.17105117, 0.24647817)
+
+[node name="towels_folded" type="Node3D" unique_id=1643525844]
+metadata/size = Vector3(0.3330171, 0.17105117, 0.24647817)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2844
+metadata/gi = "dynamic"
+metadata/description = "Stack of three folded towels"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1879311529]
+gi_mode = 2
+mesh = ExtResource("1_00wlp")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=109850690]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=230309683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00044384782, 0.08464333, 0.00021315788)
+shape = SubResource("BoxShape3D_wx4d2")

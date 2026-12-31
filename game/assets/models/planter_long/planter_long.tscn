@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/planter_long/planter_long.res" id="1_yct23"]
+[ext_resource type="ArrayMesh" path="res://assets/models/planter_long/planter_long_leaves.res" id="2_utio3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ch2c2"]
+size = Vector3(1.6, 0.55, 0.4)
+
+[node name="planter_long" type="Node3D" unique_id=2132048186]
+metadata/size = Vector3(2.0243974, 1.1437829, 0.85799474)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1188
+metadata/gi = "static"
+metadata/description = "Long black steel planter 1.6 x 0.4 m with ferns and grasses, a low room divider"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1129551826]
+mesh = ExtResource("1_yct23")
+
+[node name="Leaves" type="MeshInstance3D" parent="." unique_id=1643103322]
+gi_mode = 2
+mesh = ExtResource("2_utio3")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1613311606]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1142309208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.275, 0)
+shape = SubResource("BoxShape3D_ch2c2")

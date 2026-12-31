@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/curtain_rail_300/curtain_rail_300.res" id="1_jpv2b"]
+
+[node name="curtain_rail_300" type="Node3D" unique_id=561358852]
+metadata/size = Vector3(3, 0.03, 0.024)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 44
+metadata/gi = "dynamic"
+metadata/description = "Recessed-look black curtain rail 3.0 m"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1813741969]
+gi_mode = 2
+mesh = ExtResource("1_jpv2b")

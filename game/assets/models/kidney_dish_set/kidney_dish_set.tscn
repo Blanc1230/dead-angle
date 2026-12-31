@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/kidney_dish_set/kidney_dish_set.res" id="1_he1iq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yjbrl"]
+size = Vector3(0.4363252, 0.04895557, 0.28320044)
+
+[node name="kidney_dish_set" type="Node3D" unique_id=1793050979]
+metadata/size = Vector3(0.436, 0.049, 0.283)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1864
+metadata/gi = "dynamic"
+metadata/description = "kidney dish with syringe, ampoules, gauze and forceps"
+metadata/movable = true
+metadata/mass = 0.6
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1940608251]
+gi_mode = 2
+mesh = ExtResource("1_he1iq")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=855346326]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=607047623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.024478, 0)
+shape = SubResource("BoxShape3D_yjbrl")

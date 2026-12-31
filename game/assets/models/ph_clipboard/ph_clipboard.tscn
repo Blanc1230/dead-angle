@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_clipboard/ph_clipboard.res" id="1_xev7w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o48qg"]
+size = Vector3(0.22833763, 0.04186857, 0.33633214)
+
+[node name="ph_clipboard" type="Node3D" unique_id=196464581]
+metadata/size = Vector3(0.22833763, 0.04186857, 0.33633214)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 1298
+metadata/gi = "dynamic"
+metadata/description = "clipboard, blank sheet"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=425723048]
+gi_mode = 2
+mesh = ExtResource("1_xev7w")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=215428847]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=138293577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.020934286, 0)
+shape = SubResource("BoxShape3D_o48qg")

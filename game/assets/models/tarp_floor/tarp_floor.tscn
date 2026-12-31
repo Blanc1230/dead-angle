@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/tarp_floor/tarp_floor.res" id="1_oe6vs"]
+
+[node name="tarp_floor" type="Node3D" unique_id=2096342076]
+metadata/size = Vector3(1.486, 0.243, 1.197)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 2816
+metadata/gi = "dynamic"
+metadata/description = "tarpaulin lying in folds on the floor"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=232041083]
+gi_mode = 2
+mesh = ExtResource("1_oe6vs")

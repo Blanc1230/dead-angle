@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/emergency_light_dead/emergency_light_dead.res" id="1_5jflu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f515q"]
+size = Vector3(0.3, 0.22837988, 0.09924586)
+
+[node name="emergency_light_dead" type="Node3D" unique_id=287993874]
+metadata/size = Vector3(0.3, 0.228, 0.099)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1068
+metadata/gi = "dynamic"
+metadata/description = "twin-head battery emergency light, flat battery, one head drooping"
+metadata/light_state = "off"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=881172053]
+gi_mode = 2
+mesh = ExtResource("1_5jflu")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1628866988]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=559389360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04919, -0.047218)
+shape = SubResource("BoxShape3D_f515q")

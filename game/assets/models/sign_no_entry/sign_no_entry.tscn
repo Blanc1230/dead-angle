@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_no_entry/sign_no_entry.res" id="1_3vanu"]
+
+[node name="sign_no_entry" type="Node3D" unique_id=1849312414]
+metadata/size = Vector3(0.18, 0.22, 0.006)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 366
+metadata/gi = "dynamic"
+metadata/description = "no entry sign"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=263780399]
+gi_mode = 2
+mesh = ExtResource("1_3vanu")

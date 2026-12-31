@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_w17_wc_m/sign_w17_wc_m.res" id="1_cufx1"]
+
+[node name="sign_w17_wc_m" type="Node3D" unique_id=1693775729]
+metadata/size = Vector3(0.2, 0.25, 0.006)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 366
+metadata/gi = "dynamic"
+metadata/description = "pictogram plate Men"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1574485448]
+gi_mode = 2
+mesh = ExtResource("1_cufx1")

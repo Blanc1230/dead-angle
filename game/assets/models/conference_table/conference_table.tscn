@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/conference_table/conference_table.res" id="1_uvee4"]
+[ext_resource type="ArrayMesh" path="res://assets/models/conference_table/conference_table_mics.res" id="2_snwid"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l7ll2"]
+size = Vector3(5.1, 0.06, 1.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_20u0i"]
+size = Vector3(0.5, 0.7, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_npqsi"]
+size = Vector3(0.5, 0.7, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3aiwy"]
+size = Vector3(2.6, 0.3, 0.06)
+
+[node name="conference_table" type="Node3D" unique_id=783484186]
+metadata/size = Vector3(5.2, 1.10392, 1.5)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3892
+metadata/gi = "static"
+metadata/description = "Boardroom table 5.2 x 1.5 m, boat-shaped walnut top with black inlay, eight gooseneck microphones, cable ports"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=746246929]
+mesh = ExtResource("1_uvee4")
+
+[node name="Mics" type="MeshInstance3D" parent="." unique_id=1948575551]
+gi_mode = 2
+mesh = ExtResource("2_snwid")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=171754168]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1572874217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0)
+shape = SubResource("BoxShape3D_l7ll2")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=223207284]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0.35, 0)
+shape = SubResource("BoxShape3D_20u0i")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=653555326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0.35, 0)
+shape = SubResource("BoxShape3D_npqsi")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=225554464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_3aiwy")

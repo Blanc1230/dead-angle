@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sofa_low_3/sofa_low_3.res" id="1_3rxor"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h7m8p"]
+size = Vector3(2.86, 0.4, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3ddbq"]
+size = Vector3(2.86, 0.34, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_grhbl"]
+size = Vector3(0.2, 0.17, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_67t14"]
+size = Vector3(0.2, 0.17, 1)
+
+[node name="sofa_low_3" type="Node3D" unique_id=842782996]
+metadata/size = Vector3(2.9430177, 0.8705901, 1.0633235)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 20240
+metadata/gi = "static"
+metadata/description = "Low three-seat modular sofa, wool weave, three loose back cushions, two throw pillows, sat-in seats"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1620313224]
+mesh = ExtResource("1_3rxor")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1543764362]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=667272037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+shape = SubResource("BoxShape3D_h7m8p")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=808464830]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57, 0.35)
+shape = SubResource("BoxShape3D_3ddbq")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1278083274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.33, 0.485, 0)
+shape = SubResource("BoxShape3D_grhbl")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1108707248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.33, 0.485, 0)
+shape = SubResource("BoxShape3D_67t14")

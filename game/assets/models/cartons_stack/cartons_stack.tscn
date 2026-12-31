@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cartons_stack/cartons_stack.res" id="1_l10dt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x46wx"]
+size = Vector3(0.28708968, 0.22500001, 0.09196517)
+
+[node name="cartons_stack" type="Node3D" unique_id=1342810498]
+metadata/size = Vector3(0.287, 0.225, 0.092)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 336
+metadata/gi = "dynamic"
+metadata/description = "short stack of medicine cartons for counters"
+metadata/movable = true
+metadata/mass = 0.6
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1669202422]
+gi_mode = 2
+mesh = ExtResource("1_l10dt")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=677899805]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=973612165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1125, 0)
+shape = SubResource("BoxShape3D_x46wx")

@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_spill/l38_spill.res" id="1_003wt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_otcmr"]
+size = Vector3(0.3641589, 0.09505625, 0.16703932)
+
+[node name="l38_spill" type="Node3D" unique_id=776463558]
+metadata/size = Vector3(0.3641589, 0.09505625, 0.16703932)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 1920
+metadata/gi = "dynamic"
+metadata/description = "paper cup lying on its side, coffee over the desk edge"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1838403394]
+gi_mode = 2
+mesh = ExtResource("1_003wt")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=751983031]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1619817081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10637186, 0.047528125, -0.032197468)
+shape = SubResource("BoxShape3D_otcmr")

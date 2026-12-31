@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bookshelf_240/bookshelf_240.res" id="1_ybgnm"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bookshelf_240/bookshelf_240_books.res" id="2_3pso8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qahnh"]
+size = Vector3(2.4, 2.45, 0.33)
+
+[node name="bookshelf_240" type="Node3D" unique_id=1351084141]
+metadata/size = Vector3(2.4, 2.45, 0.33)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 17646
+metadata/gi = "static"
+metadata/description = "Wall-high bookshelf 2.4 x 2.45 m, walnut shelves in a black steel frame, about 150 books, ceramics, boxes, gaps"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=764623205]
+mesh = ExtResource("1_ybgnm")
+
+[node name="Books" type="MeshInstance3D" parent="." unique_id=1915419364]
+gi_mode = 2
+mesh = ExtResource("2_3pso8")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1697328600]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1065729268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.225, 0)
+shape = SubResource("BoxShape3D_qahnh")

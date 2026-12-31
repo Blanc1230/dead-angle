@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/handrail_200/handrail_200.res" id="1_i37ni"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4k4y2"]
+size = Vector3(2, 0.15, 0.08)
+
+[node name="handrail_200" type="Node3D" unique_id=116307946]
+metadata/size = Vector3(2, 0.144, 0.08)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 164
+metadata/gi = "static"
+metadata/description = "vinyl corridor handrail 2 m, tiles end to end; origin on the wall"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1229445596]
+mesh = ExtResource("1_i37ni")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=619744382]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=649234064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.04)
+shape = SubResource("BoxShape3D_4k4y2")

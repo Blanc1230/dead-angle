@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_l38_wc_m/sign_l38_wc_m.res" id="1_05kff"]
+
+[node name="sign_l38_wc_m" type="Node3D" unique_id=232081383]
+metadata/size = Vector3(0.16, 0.2, 0.004)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 126
+metadata/gi = "dynamic"
+metadata/description = "pictogram plate Men"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1408838870]
+gi_mode = 2
+mesh = ExtResource("1_05kff")

@@ -1,0 +1,34 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_surface.gdshader" id="1_mxt75"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/m_peel.png" id="2_ht0b6"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/n_peel.png" id="3_dvljr"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="4_7vyxb"]
+
+[resource]
+resource_name = "enamel_green"
+render_priority = 0
+shader = ExtResource("1_mxt75")
+shader_parameter/grunge = ExtResource("4_7vyxb")
+shader_parameter/detail_normal = ExtResource("3_dvljr")
+shader_parameter/detail_mod = ExtResource("2_ht0b6")
+shader_parameter/base_color = Color(0.49019608, 0.5411765, 0.49411765, 1)
+shader_parameter/aged_color = Color(0.42745098, 0.4627451, 0.3882353, 1)
+shader_parameter/under_color = Color(0.3529412, 0.3372549, 0.3137255, 1)
+shader_parameter/rim_color = Color(0.42745098, 0.3137255, 0.21960784, 1)
+shader_parameter/dust_color = null
+shader_parameter/age = 0.6
+shader_parameter/metal = 0.0
+shader_parameter/rough = 0.46
+shader_parameter/rough_var = 0.5
+shader_parameter/detail_scale = 8.0
+shader_parameter/detail_strength = 0.3
+shader_parameter/lum_mod = 0.6
+shader_parameter/chips = 0.02
+shader_parameter/chip_edge = 0.52
+shader_parameter/under_metal = 0.65
+shader_parameter/under_rough = 0.6
+shader_parameter/scratch = 0.35
+shader_parameter/dirt = 0.9
+shader_parameter/dust = 0.45
+shader_parameter/backlight = 0.0

@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/training_wall_window_240/training_wall_window_240.res" id="1_5xhib"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6rdmo"]
+size = Vector3(0.7, 2.4, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_64yf8"]
+size = Vector3(0.7, 2.4, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a8wuy"]
+size = Vector3(1, 0.5, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8k7xv"]
+size = Vector3(1, 1, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ikjqv"]
+size = Vector3(0.045, 0.06, 0.76)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4q1bq"]
+size = Vector3(0.045, 0.06, 0.76)
+
+[node name="training_wall_window_240" type="Node3D" unique_id=1563783330]
+metadata/size = Vector3(2.4, 2.4, 0.78)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("training", "any")
+metadata/tris = 5042
+metadata/gi = "static"
+metadata/description = "plywood wall 2.4 x 2.4 m with a window opening 1.0 x 0.9 m"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1490188814]
+mesh = ExtResource("1_5xhib")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1734284197]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=397298085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 1.2, 0)
+shape = SubResource("BoxShape3D_6rdmo")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1783651319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 1.2, 0)
+shape = SubResource("BoxShape3D_64yf8")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1585224619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.15, 0)
+shape = SubResource("BoxShape3D_a8wuy")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1023066241]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_8k7xv")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=231708350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.08, 0.03, 0)
+shape = SubResource("BoxShape3D_ikjqv")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=1662447337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08, 0.03, 0)
+shape = SubResource("BoxShape3D_4q1bq")

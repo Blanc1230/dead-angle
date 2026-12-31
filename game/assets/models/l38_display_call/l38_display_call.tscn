@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_display_call/l38_display_call.res" id="1_up2dh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ax0ao"]
+size = Vector3(1.9, 1.09, 0.0456)
+
+[node name="l38_display_call" type="Node3D" unique_id=1175698442]
+metadata/size = Vector3(1.9, 1.09, 0.0456)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 110
+metadata/gi = "dynamic"
+metadata/description = "85-inch wall display, video call still running"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2077064681]
+gi_mode = 2
+mesh = ExtResource("1_up2dh")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1727303062]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1096770741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.66893e-08, -0.024799999)
+shape = SubResource("BoxShape3D_ax0ao")

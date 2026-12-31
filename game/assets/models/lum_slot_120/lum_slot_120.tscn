@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/lum_slot_120/lum_slot_120.res" id="1_3rnv8"]
+
+[node name="lum_slot_120" type="Node3D" unique_id=903231380]
+metadata/size = Vector3(1.2, 0.0575, 0.07)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 68
+metadata/gi = "dynamic"
+metadata/description = "Recessed linear slot 1.2 m, lit"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=326430431]
+gi_mode = 2
+mesh = ExtResource("1_3rnv8")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1257156798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.01, 0)
+gizmo_extents = 0.05
+metadata/light = {
+"down": true,
+"kelvin": 3500.0,
+"kind": "area",
+"lumens": 1800.0,
+"range": 5.0,
+"size": [1.18, 0.045]
+}

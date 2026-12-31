@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_cake_plate/l38_cake_plate.res" id="1_xoxn2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_inyjx"]
+size = Vector3(0.1724, 0.052, 0.1724)
+
+[node name="l38_cake_plate" type="Node3D" unique_id=1163999103]
+metadata/size = Vector3(0.1724, 0.052, 0.1724)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 780
+metadata/gi = "dynamic"
+metadata/description = "paper plate with a slice of cake, two bites gone, plastic fork"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=522639657]
+gi_mode = 2
+mesh = ExtResource("1_xoxn2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1410943548]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1392397445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.028, 0)
+shape = SubResource("BoxShape3D_inyjx")

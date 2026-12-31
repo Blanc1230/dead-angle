@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_print.gdshader" id="1_b2kt7"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/atlas_signs.png" id="2_w28bu"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="3_26uck"]
+
+[resource]
+resource_name = "signs"
+render_priority = 0
+shader = ExtResource("1_b2kt7")
+shader_parameter/atlas = ExtResource("2_w28bu")
+shader_parameter/grunge = ExtResource("3_26uck")
+shader_parameter/rough = 0.4
+shader_parameter/dirt = 0.35
+shader_parameter/age = 0.12
+shader_parameter/emit = 0.0

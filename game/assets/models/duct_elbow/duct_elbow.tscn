@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/duct_elbow/duct_elbow.res" id="1_nt22e"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x8byq"]
+size = Vector3(1, 0.35, 1)
+
+[node name="duct_elbow" type="Node3D" unique_id=1799009028]
+metadata/size = Vector3(1.087, 0.4, 1.075)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 464
+metadata/gi = "static"
+metadata/description = "Duct elbow 90 degrees matching the straight piece (opens to +Z and +X)"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=109678778]
+mesh = ExtResource("1_nt22e")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1772875827]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1540664965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.425, 0.2)
+shape = SubResource("BoxShape3D_x8byq")

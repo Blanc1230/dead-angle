@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/shelving_garage/shelving_garage.res" id="1_x1jlq"]
+[ext_resource type="ArrayMesh" path="res://assets/models/shelving_garage/shelving_garage_load.res" id="2_vy57i"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l7tky"]
+size = Vector3(1.84, 2, 0.45)
+
+[node name="shelving_garage" type="Node3D" unique_id=866129980]
+metadata/size = Vector3(1.8349999, 2, 0.48499998)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 9944
+metadata/gi = "static"
+metadata/description = "Steel garage shelving 1.8 x 2.0 m loaded with totes, cartons, paint cans and tools"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=428032788]
+mesh = ExtResource("1_x1jlq")
+
+[node name="Load" type="MeshInstance3D" parent="." unique_id=1368830596]
+gi_mode = 2
+mesh = ExtResource("2_vy57i")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1768610280]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=89893841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("BoxShape3D_l7tky")

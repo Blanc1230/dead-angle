@@ -1,0 +1,66 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/server_rack/server_rack.tscn" id="1_xma8o"]
+[ext_resource type="PackedScene" path="res://assets/models/server_rack_open/server_rack_open.tscn" id="2_avx5c"]
+[ext_resource type="PackedScene" path="res://assets/models/server_rack_b/server_rack_b.tscn" id="3_y7su7"]
+[ext_resource type="PackedScene" path="res://assets/models/floor_cables/floor_cables.tscn" id="4_chhvm"]
+
+[node name="set_server_row" type="Node3D" unique_id=2100131965]
+metadata/size = Vector3(2.5047817, 2.0757709, 1.8204502)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 83702
+metadata/gi = "static"
+metadata/description = "Row of four racks, one open with cables on the floor"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="server_rack" type="Node3D" parent="." unique_id=1234692163 instance=ExtResource("1_xma8o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.915, 0, 0)
+metadata/size = Vector3(0.6, 2.05, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 18700
+metadata/gi = "static"
+metadata/description = "42U server rack, closed perforated door, status lights glowing behind it, patch cables. HERO"
+metadata/source = "office"
+
+[node name="server_rack_open" type="Node3D" parent="." unique_id=448390168 instance=ExtResource("2_avx5c")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.305, 0, 0)
+metadata/size = Vector3(0.6, 2.05, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 25660
+metadata/gi = "static"
+metadata/description = "Server rack with the door open and a tangle of cables pulled out onto the floor"
+metadata/source = "office"
+
+[node name="server_rack_b" type="Node3D" parent="." unique_id=1663898825 instance=ExtResource("3_y7su7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.305, 0, 0)
+metadata/size = Vector3(0.6, 2.05, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 18640
+metadata/gi = "static"
+metadata/description = "Server rack, second arrangement of machines"
+metadata/source = "office"
+
+[node name="server_rack2" type="Node3D" parent="." unique_id=1193214807 instance=ExtResource("1_xma8o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.915, 0, 0)
+metadata/size = Vector3(0.6, 2.05, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 18700
+metadata/gi = "static"
+metadata/description = "42U server rack, closed perforated door, status lights glowing behind it, patch cables. HERO"
+metadata/source = "office"
+
+[node name="floor_cables" type="Node3D" parent="." unique_id=1940048394 instance=ExtResource("4_chhvm")]
+transform = Transform3D(0.9781476, 0, 0.2079117, 0, 1, 0, -0.2079117, 0, 0.9781476, -0.4, 0, -1)
+metadata/size = Vector3(1.7461591, 0.014064956, 0.33636656)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 2002
+metadata/gi = "dynamic"
+metadata/description = "Loose bundle of cables across the floor, 1.6 m"
+metadata/source = "office"

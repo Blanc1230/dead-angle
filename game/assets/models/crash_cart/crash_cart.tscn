@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/crash_cart/crash_cart.res" id="1_n7ed3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3liti"]
+size = Vector3(0.69, 0.84, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_apkgr"]
+size = Vector3(0.34, 0.18, 0.3)
+
+[node name="crash_cart" type="Node3D" unique_id=875474363]
+metadata/size = Vector3(0.873, 1.886, 0.6)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 10346
+metadata/gi = "static"
+metadata/description = "emergency crash cart with five labelled drawers, defibrillator, oxygen cylinder and an IV pole"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1054036177]
+mesh = ExtResource("1_n7ed3")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1404202021]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1157790458]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.018514, 0.54, 0.05)
+shape = SubResource("BoxShape3D_3liti")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=19246359]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1675067112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.101486, 1.03, 0.05)
+shape = SubResource("BoxShape3D_apkgr")

@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_chair_plastic/ph_chair_plastic.res" id="1_exhl2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qbpsg"]
+size = Vector3(0.48543173, 0.54320484, 0.58639634)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rsmai"]
+size = Vector3(0.560835, 0.45853186, 0.33228636)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jc7dt"]
+size = Vector3(0.56084, 0.45470145, 0.23280221)
+
+[node name="ph_chair_plastic" type="Node3D" unique_id=1589914937]
+metadata/size = Vector3(0.5658533, 1.0060356, 0.67525494)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 5072
+metadata/gi = "static"
+metadata/description = "stacking chair, plastic shell on steel legs"
+metadata/movable = true
+metadata/mass = 4.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1763600698]
+mesh = ExtResource("1_exhl2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1265453175]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1058668289]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9604645e-08, 0.7344332, -0.044429302)
+shape = SubResource("BoxShape3D_qbpsg")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1113533323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9802322e-08, 0.24264446, 0.1610688)
+shape = SubResource("BoxShape3D_rsmai")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=150643112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9604645e-08, 0.24345557, -0.19953576)
+shape = SubResource("BoxShape3D_jc7dt")

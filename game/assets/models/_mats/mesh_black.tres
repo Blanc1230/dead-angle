@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/chair_mesh.png" id="1_1ki2p"]
+
+[resource]
+resource_name = "mesh_black"
+transparency = 2
+alpha_scissor_threshold = 0.45
+alpha_antialiasing_mode = 1
+alpha_antialiasing_edge = 0.3
+cull_mode = 2
+albedo_texture = ExtResource("1_1ki2p")
+roughness = 0.8
+uv1_scale = Vector3(9, 9, 1)
+texture_filter = 5

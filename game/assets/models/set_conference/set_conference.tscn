@@ -1,0 +1,236 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/conference_table/conference_table.tscn" id="1_s3uca"]
+[ext_resource type="PackedScene" path="res://assets/models/conference_phone/conference_phone.tscn" id="2_nmv72"]
+[ext_resource type="PackedScene" path="res://assets/models/chair_conference/chair_conference.tscn" id="3_dsvyl"]
+[ext_resource type="PackedScene" path="res://assets/models/papers_scattered/papers_scattered.tscn" id="4_t4nmn"]
+[ext_resource type="PackedScene" path="res://assets/models/laptop_open/laptop_open.tscn" id="5_gbrov"]
+[ext_resource type="PackedScene" path="res://assets/models/notebook_open/notebook_open.tscn" id="6_a8p8a"]
+[ext_resource type="PackedScene" path="res://assets/models/tumbler_water/tumbler_water.tscn" id="7_r4dye"]
+[ext_resource type="PackedScene" path="res://assets/models/mug_white/mug_white.tscn" id="8_182ff"]
+[ext_resource type="PackedScene" path="res://assets/models/papers_stack_low/papers_stack_low.tscn" id="9_7e4tq"]
+
+[node name="set_conference" type="Node3D" unique_id=1260928134]
+metadata/size = Vector3(5.2, 1.10392, 3.47796)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 37944
+metadata/gi = "static"
+metadata/description = "Boardroom table, ten chairs in slight disorder, water, papers, laptop, conference phone"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="conference_table" type="Node3D" parent="." unique_id=783484186 instance=ExtResource("1_s3uca")]
+metadata/size = Vector3(5.2, 1.10392, 1.5)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3892
+metadata/gi = "static"
+metadata/description = "Boardroom table 5.2 x 1.5 m, boat-shaped walnut top with black inlay, eight gooseneck microphones, cable ports"
+metadata/source = "office"
+
+[node name="conference_phone" type="Node3D" parent="." unique_id=1498992594 instance=ExtResource("2_nmv72")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.749, 0)
+metadata/size = Vector3(0.27881742, 0.0412, 0.3063832)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 670
+metadata/gi = "dynamic"
+metadata/description = "Three-armed conference phone"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="chair_conference" type="Node3D" parent="." unique_id=401670720 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(-0.9986295, 0, -0.052335985, 0, 1, 0, 0.052335985, 0, -0.9986295, -1.8, 0, -0.98)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference2" type="Node3D" parent="." unique_id=1451885653 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(0.9986295, 0, 0.05233596, 0, 1, 0, -0.05233596, 0, 0.9986295, -1.8, 0, 0.98)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference3" type="Node3D" parent="." unique_id=2080969247 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(-0.9271838, 0, 0.3746067, 0, 1, 0, -0.3746067, 0, -0.9271838, -0.86, 0, -1.14)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference4" type="Node3D" parent="." unique_id=1569914347 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(0.92718387, 0, -0.37460658, 0, 1, 0, 0.37460658, 0, 0.92718387, -0.86, 0, 1.14)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference5" type="Node3D" parent="." unique_id=470968014 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -0.98)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference6" type="Node3D" parent="." unique_id=1093614977 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.98)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference7" type="Node3D" parent="." unique_id=1977541553 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(-0.99026805, 0, -0.1391731, 0, 1, 0, 0.1391731, 0, -0.99026805, 0.87, 0, -1.03)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference8" type="Node3D" parent="." unique_id=1493907319 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, 0.87, 0, 1.03)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference9" type="Node3D" parent="." unique_id=884160870 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(-0.82903755, 0, -0.55919296, 0, 1, 0, 0.55919296, 0, -0.82903755, 1.8, 0, -1.28)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="chair_conference10" type="Node3D" parent="." unique_id=859686708 instance=ExtResource("3_dsvyl")]
+transform = Transform3D(0.8290376, 0, 0.5591929, 0, 1, 0, -0.5591929, 0, 0.8290376, 1.8, 0, 1.28)
+metadata/size = Vector3(0.615, 0.91313976, 0.61182773)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3008
+metadata/gi = "dynamic"
+metadata/description = "Conference chair: slim black leather sling, polished four-star base, arms"
+metadata/source = "office"
+
+[node name="papers_scattered" type="Node3D" parent="." unique_id=1432303916 instance=ExtResource("4_t4nmn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.749, -0.44)
+metadata/size = Vector3(0.49295917, 0.0076087415, 0.4840829)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 200
+metadata/gi = "dynamic"
+metadata/description = "Five printed pages spread out: charts, memo, table"
+metadata/source = "office"
+
+[node name="laptop_open" type="Node3D" parent="." unique_id=1792609601 instance=ExtResource("5_gbrov")]
+transform = Transform3D(0.99939084, 0, 0.034899496, 0, 1, 0, -0.034899496, 0, 0.99939084, 0.85, 0.749, -0.44)
+metadata/size = Vector3(0.32500002, 0.21735913, 0.29202697)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence", "ward17")
+metadata/tris = 478
+metadata/gi = "dynamic"
+metadata/description = "Open laptop, report on screen"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5
+
+[node name="notebook_open" type="Node3D" parent="." unique_id=612104387 instance=ExtResource("6_a8p8a")]
+transform = Transform3D(-0.9975641, 0, -0.0697564, 0, 1, 0, 0.0697564, 0, -0.9975641, 1.75, 0.749, 0.42)
+metadata/size = Vector3(0.30200002, 0.017699996, 0.21400003)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 448
+metadata/gi = "dynamic"
+metadata/description = "Open notebook with handwritten notes and a pen"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="tumbler_water" type="Node3D" parent="." unique_id=760559515 instance=ExtResource("7_r4dye")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0.749, -0.3)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 392
+metadata/gi = "dynamic"
+metadata/description = "Water glass, half full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="tumbler_water2" type="Node3D" parent="." unique_id=688496234 instance=ExtResource("7_r4dye")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0.749, -0.28)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 392
+metadata/gi = "dynamic"
+metadata/description = "Water glass, half full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="tumbler_water3" type="Node3D" parent="." unique_id=1824786020 instance=ExtResource("7_r4dye")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0.749, 0.3)
+metadata/size = Vector3(0.072, 0.09, 0.072)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any", "level38")
+metadata/tris = 392
+metadata/gi = "dynamic"
+metadata/description = "Water glass, half full"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="mug_white" type="Node3D" parent="." unique_id=2000716388 instance=ExtResource("8_182ff")]
+transform = Transform3D(0.34202015, 0, 0.9396926, 0, 1, 0, -0.9396926, 0, 0.34202015, -0.4, 0.749, 0.42)
+metadata/size = Vector3(0.11786768, 0.095, 0.082)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 900
+metadata/gi = "dynamic"
+metadata/description = "Ceramic mug, coffee two thirds full"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.4
+
+[node name="papers_stack_low" type="Node3D" parent="." unique_id=191731630 instance=ExtResource("9_7e4tq")]
+transform = Transform3D(-0.9975641, 0, 0.06975647, 0, 1, 0, -0.06975647, 0, -0.9975641, -1.75, 0.749, 0.4)
+metadata/size = Vector3(0.22524065, 0.031649776, 0.30436054)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 100
+metadata/gi = "dynamic"
+metadata/description = "Loose stack of printouts, 3 cm"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5

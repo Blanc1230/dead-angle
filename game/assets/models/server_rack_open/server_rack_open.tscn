@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/server_rack_open/server_rack_open.res" id="1_mwqqq"]
+[ext_resource type="ArrayMesh" path="res://assets/models/server_rack_open/server_rack_open_units.res" id="2_ow714"]
+[ext_resource type="ArrayMesh" path="res://assets/models/server_rack_open/server_rack_open_door.res" id="3_26hnr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_57ofc"]
+size = Vector3(0.6, 2.05, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mhdly"]
+size = Vector3(0.04, 1.95, 0.6)
+
+[node name="server_rack_open" type="Node3D" unique_id=448390168]
+metadata/size = Vector3(0.6, 2.05, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 25660
+metadata/gi = "static"
+metadata/description = "Server rack with the door open and a tangle of cables pulled out onto the floor"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=399351061]
+mesh = ExtResource("1_mwqqq")
+
+[node name="Units" type="MeshInstance3D" parent="." unique_id=1025617150]
+gi_mode = 2
+mesh = ExtResource("2_ow714")
+
+[node name="Door" type="MeshInstance3D" parent="." unique_id=1830053031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29, 0, -0.512)
+gi_mode = 2
+mesh = ExtResource("3_26hnr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1647579522]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=647845684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.025, 0)
+shape = SubResource("BoxShape3D_57ofc")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1495371]
+transform = Transform3D(0.9702957, 0, 0.2419219, 0, 1, 0, -0.2419219, 0, 0.9702957, -0.37, 1.035, -0.8)
+shape = SubResource("BoxShape3D_mhdly")

@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_body.res" id="1_h7nsv"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_bolt.res" id="2_df6q2"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_charginghandle.res" id="3_wgbx1"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_trigger.res" id="4_q7f7f"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_selector.res" id="5_ghyhw"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_magazine.res" id="6_natqp"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/kitec/kitec_round.res" id="7_0gfxb"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_enclosed.res" id="8_4ym2i"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_enclosed_glassfront.res" id="9_yncj8"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_enclosed_glassrear.res" id="10_rs3ul"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/optics/optics_light.res" id="11_b58wf"]
+
+[node name="Kitec" type="Node3D" unique_id=1721540360]
+metadata/bolt_travel = 0.066
+metadata/trigger_deg = 14.0
+metadata/mag_drop = Vector3(0, -0.24, 0.02)
+metadata/hand_pose_r = &"bullpup_grip"
+metadata/hand_pose_l = &"handguard_kitec"
+metadata/colour_scheme = &"moss"
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=1745311537]
+mesh = ExtResource("1_h7nsv")
+
+[node name="Bolt" type="MeshInstance3D" parent="." unique_id=390460169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0.112)
+mesh = ExtResource("2_df6q2")
+
+[node name="ChargingHandle" type="MeshInstance3D" parent="." unique_id=1231801645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02, 0.084, -0.132)
+mesh = ExtResource("3_wgbx1")
+
+[node name="Trigger" type="MeshInstance3D" parent="." unique_id=1065692612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.046, -0.058)
+mesh = ExtResource("4_q7f7f")
+
+[node name="Selector" type="MeshInstance3D" parent="." unique_id=118559983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.058, -0.002)
+mesh = ExtResource("5_ghyhw")
+
+[node name="Magazine" type="MeshInstance3D" parent="." unique_id=926878806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0.1234)
+mesh = ExtResource("6_natqp")
+
+[node name="Round" type="MeshInstance3D" parent="Magazine" unique_id=515045715]
+mesh = ExtResource("7_0gfxb")
+
+[node name="Sight" type="MeshInstance3D" parent="." unique_id=1911276256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.126, -0.05)
+mesh = ExtResource("8_4ym2i")
+
+[node name="GlassFront" type="MeshInstance3D" parent="Sight" unique_id=1430673034]
+cast_shadow = 0
+mesh = ExtResource("9_yncj8")
+
+[node name="GlassRear" type="MeshInstance3D" parent="Sight" unique_id=1951173296]
+cast_shadow = 0
+mesh = ExtResource("10_rs3ul")
+
+[node name="Light" type="MeshInstance3D" parent="." unique_id=2044330748]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.013, 0.1145, -0.128)
+mesh = ExtResource("11_b58wf")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=819187883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, -0.332)
+gizmo_extents = 0.03
+
+[node name="Eject" type="Marker3D" parent="." unique_id=1906137895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.025, 0.08, 0.104)
+gizmo_extents = 0.03
+
+[node name="MagWell" type="Marker3D" parent="." unique_id=376774747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0.1234)
+gizmo_extents = 0.03
+
+[node name="LightMount" type="Marker3D" parent="." unique_id=756179423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0265, 0.1145, -0.174)
+gizmo_extents = 0.03
+
+[node name="SightLine" type="Marker3D" parent="." unique_id=1900575659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.161, -0.022)
+gizmo_extents = 0.03
+
+[node name="GripR" type="Marker3D" parent="." unique_id=1737101077]
+transform = Transform3D(0.12506269, 0.98551846, 0.11451045, -0.98079115, 0.14021863, -0.13560054, -0.14969334, -0.09535226, 0.9841239, 0.01717, -0.01243, 0.0138)
+gizmo_extents = 0.03
+
+[node name="GripL" type="Marker3D" parent="." unique_id=1922303671]
+transform = Transform3D(-0.8951794, 0.060721286, -0.4415505, 0.07410075, -0.9566133, -0.28178033, -0.43950313, -0.28496316, 0.851841, -0.00738, 0.05234, -0.16114)
+gizmo_extents = 0.03

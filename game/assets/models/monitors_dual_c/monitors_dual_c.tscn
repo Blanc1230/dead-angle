@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/monitors_dual_c/monitors_dual_c.res" id="1_42bsr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hpy6e"]
+size = Vector3(1.24, 0.37, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_731p5"]
+size = Vector3(0.1, 0.4, 0.1)
+
+[node name="monitors_dual_c" type="Node3D" unique_id=478684406]
+metadata/size = Vector3(1.2262542, 0.6327492, 0.22286578)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 1828
+metadata/gi = "dynamic"
+metadata/description = "Two monitors on a dual arm: terminal, second asleep"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=615804470]
+gi_mode = 2
+mesh = ExtResource("1_42bsr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1299645670]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2062075259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, -0.06)
+shape = SubResource("BoxShape3D_hpy6e")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=346543022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+shape = SubResource("BoxShape3D_731p5")

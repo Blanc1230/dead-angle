@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/linen_shelf/linen_shelf.res" id="1_rbv6k"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y5brq"]
+size = Vector3(1.1, 1.95, 0.48)
+
+[node name="linen_shelf" type="Node3D" unique_id=1216849236]
+metadata/size = Vector3(1.136, 1.95, 0.501)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 18372
+metadata/gi = "static"
+metadata/description = "linen rack, folded sheets, blankets and pillows on five shelves"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1381526174]
+mesh = ExtResource("1_rbv6k")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=247792426]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1179378277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.007256, 0.975, 0)
+shape = SubResource("BoxShape3D_y5brq")

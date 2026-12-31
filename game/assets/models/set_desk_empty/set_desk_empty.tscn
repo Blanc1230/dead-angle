@@ -1,0 +1,104 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/desk_bench_4/desk_bench_4.tscn" id="1_dsuhb"]
+[ext_resource type="PackedScene" path="res://assets/models/docking_station/docking_station.tscn" id="2_gswo1"]
+[ext_resource type="PackedScene" path="res://assets/models/task_chair_noarms/task_chair_noarms.tscn" id="3_kj5ah"]
+
+[node name="set_desk_empty" type="Node3D" unique_id=1721630429]
+metadata/size = Vector3(3.194, 1.1709964, 2.6585388)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 45164
+metadata/gi = "static"
+metadata/description = "Cleared bench for four, nobody hired yet: docking stations and chairs only"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="desk_bench_4" type="Node3D" parent="." unique_id=102509097 instance=ExtResource("1_dsuhb")]
+metadata/size = Vector3(3.194, 1.134, 1.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 3164
+metadata/gi = "static"
+metadata/description = "Four-person bench 3.2 x 1.6 m, face to face, fabric screens"
+metadata/source = "office"
+
+[node name="docking_station" type="Node3D" parent="." unique_id=536183894 instance=ExtResource("2_gswo1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.7305, -0.16)
+metadata/size = Vector3(0.2, 0.03, 0.28022945)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 672
+metadata/gi = "dynamic"
+metadata/description = "Docking station with cables"
+metadata/source = "office"
+
+[node name="task_chair_noarms" type="Node3D" parent="." unique_id=623971819 instance=ExtResource("3_kj5ah")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.8, 0, -0.95)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 9828
+metadata/gi = "dynamic"
+metadata/description = "Task chair without arms, blue-grey seat, black base"
+metadata/source = "office"
+
+[node name="docking_station2" type="Node3D" parent="." unique_id=1186769872 instance=ExtResource("2_gswo1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.2, 0.7305, 0.16)
+metadata/size = Vector3(0.2, 0.03, 0.28022945)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 672
+metadata/gi = "dynamic"
+metadata/description = "Docking station with cables"
+metadata/source = "office"
+
+[node name="task_chair_noarms2" type="Node3D" parent="." unique_id=1635373437 instance=ExtResource("3_kj5ah")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -0.8, 0, 0.95)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 9828
+metadata/gi = "dynamic"
+metadata/description = "Task chair without arms, blue-grey seat, black base"
+metadata/source = "office"
+
+[node name="docking_station3" type="Node3D" parent="." unique_id=322081728 instance=ExtResource("2_gswo1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0.7305, -0.16)
+metadata/size = Vector3(0.2, 0.03, 0.28022945)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 672
+metadata/gi = "dynamic"
+metadata/description = "Docking station with cables"
+metadata/source = "office"
+
+[node name="task_chair_noarms3" type="Node3D" parent="." unique_id=814784458 instance=ExtResource("3_kj5ah")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.8, 0, -0.95)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 9828
+metadata/gi = "dynamic"
+metadata/description = "Task chair without arms, blue-grey seat, black base"
+metadata/source = "office"
+
+[node name="docking_station4" type="Node3D" parent="." unique_id=587300263 instance=ExtResource("2_gswo1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.4, 0.7305, 0.16)
+metadata/size = Vector3(0.2, 0.03, 0.28022945)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 672
+metadata/gi = "dynamic"
+metadata/description = "Docking station with cables"
+metadata/source = "office"
+
+[node name="task_chair_noarms4" type="Node3D" parent="." unique_id=1820101232 instance=ExtResource("3_kj5ah")]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, 0.8, 0, 0.95)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 9828
+metadata/gi = "dynamic"
+metadata/description = "Task chair without arms, blue-grey seat, black base"
+metadata/source = "office"

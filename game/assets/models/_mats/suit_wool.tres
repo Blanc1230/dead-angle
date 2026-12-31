@@ -1,0 +1,21 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/surf/wool_weave_c.webp" id="1_sp40e"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/wool_weave_n.webp" id="2_kdero"]
+
+[resource]
+resource_name = "suit_wool"
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.69, 0.7, 0.74, 1)
+albedo_texture = ExtResource("1_sp40e")
+metallic_specular = 0.3
+roughness = 0.88
+normal_enabled = true
+normal_scale = 0.5
+normal_texture = ExtResource("2_kdero")
+rim_enabled = true
+rim = 0.12
+rim_tint = 0.6
+uv1_scale = Vector3(7, 7, 1)
+texture_filter = 5

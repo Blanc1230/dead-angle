@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ward_desk_office/ward_desk_office.res" id="1_renoq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l71rf"]
+size = Vector3(1.4, 0.03, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mb1pu"]
+size = Vector3(0.4, 0.74, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bgfkm"]
+size = Vector3(1, 0.36, 0.02)
+
+[node name="ward_desk_office" type="Node3D" unique_id=130410347]
+metadata/size = Vector3(1.404, 1.1, 0.923)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 8600
+metadata/gi = "static"
+metadata/description = "clerical desk with old computer, phone, files and papers, drawer open"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1114699484]
+mesh = ExtResource("1_renoq")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=396888492]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=52602287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.726, -0.10945)
+shape = SubResource("BoxShape3D_l71rf")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1804836600]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=846574689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.48, 0.37, -0.10945)
+shape = SubResource("BoxShape3D_mb1pu")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body2" unique_id=73838959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.53, -0.39945)
+shape = SubResource("BoxShape3D_bgfkm")

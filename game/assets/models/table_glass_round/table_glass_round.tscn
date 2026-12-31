@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/table_glass_round/table_glass_round.res" id="1_x6pug"]
+[ext_resource type="ArrayMesh" path="res://assets/models/table_glass_round/table_glass_round_glass.res" id="2_x4un0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vllca"]
+size = Vector3(0.85, 0.02, 0.85)
+
+[node name="table_glass_round" type="Node3D" unique_id=1342873821]
+metadata/size = Vector3(0.9, 0.398, 0.9)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 1968
+metadata/gi = "static"
+metadata/description = "Low round glass table 0.9 m, black steel ring base"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1968048755]
+mesh = ExtResource("1_x6pug")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=567786876]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("2_x4un0")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=51450955]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1713006338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39, 0)
+shape = SubResource("BoxShape3D_vllca")

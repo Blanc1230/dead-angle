@@ -1,0 +1,54 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/prop_layered.gdshader" id="1_vbl83"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_imcmc"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_e4bi2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_trn8x"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/paint_metal_c.webp" id="5_bwxwu"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/paint_metal_n.webp" id="6_k2qqk"]
+
+[resource]
+resource_name = "enamel_white"
+render_priority = 0
+shader = ExtResource("1_vbl83")
+shader_parameter/tex_c = ExtResource("5_bwxwu")
+shader_parameter/tex_n = ExtResource("6_k2qqk")
+shader_parameter/mask_macro = ExtResource("3_e4bi2")
+shader_parameter/mask_wear = ExtResource("4_trn8x")
+shader_parameter/mask_detail = ExtResource("2_imcmc")
+shader_parameter/tile = Vector2(0.5, 0.5)
+shader_parameter/tint = Color(1.1, 1.095, 1.07, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = null
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = null
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/shift_tiling = true
+shader_parameter/turn = null
+shader_parameter/anisotropy = null
+shader_parameter/sheen = null
+shader_parameter/clearcoat = null
+shader_parameter/crease = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.05
+shader_parameter/macro_rough = 0.1
+shader_parameter/macro_tint = Color(0.7354, 0.7354, 0.7354, 1)
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.08
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.0
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.0
+shader_parameter/dust_color = null
+shader_parameter/hands = 0.0
+shader_parameter/streaks = null
+shader_parameter/scratches = 0.0
+shader_parameter/edge_wear = 0.0
+shader_parameter/edge_color = Color(0.5529, 0.5412, 0.5176, 1)
+shader_parameter/edge_metal = 1.0
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+metadata/surface = &"metal"

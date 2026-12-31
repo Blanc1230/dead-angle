@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/tub_filler/tub_filler.res" id="1_xkrkw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sn2j1"]
+size = Vector3(0.08, 0.98, 0.1)
+
+[node name="tub_filler" type="Node3D" unique_id=948376166]
+metadata/size = Vector3(0.22, 0.9977086, 0.313649)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1620
+metadata/gi = "static"
+metadata/description = "Floor-standing black tub mixer with hand shower"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1750083148]
+mesh = ExtResource("1_xkrkw")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1275117341]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=497463950]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49, 0)
+shape = SubResource("BoxShape3D_sn2j1")

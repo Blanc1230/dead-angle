@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/task_chair_noarms/task_chair_noarms.res" id="1_a2xn2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0hq4x"]
+size = Vector3(0.5, 0.1, 0.48)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5k8pt"]
+size = Vector3(0.46, 0.56, 0.08)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ukm23"]
+size = Vector3(0.12, 0.4, 0.12)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gij37"]
+size = Vector3(0.6, 0.09, 0.6)
+
+[node name="task_chair_noarms" type="Node3D" unique_id=623971819]
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 9828
+metadata/gi = "dynamic"
+metadata/description = "Task chair without arms, blue-grey seat, black base"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1356455109]
+gi_mode = 2
+mesh = ExtResource("1_a2xn2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=578687768]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1750983467]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0)
+shape = SubResource("BoxShape3D_0hq4x")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=2064014445]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.88, 0.29)
+shape = SubResource("BoxShape3D_5k8pt")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=311588324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+shape = SubResource("BoxShape3D_ukm23")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1338236930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.045, 0)
+shape = SubResource("BoxShape3D_gij37")

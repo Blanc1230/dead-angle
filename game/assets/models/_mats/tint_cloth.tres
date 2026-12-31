@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linen_n.webp" id="1_wb666"]
+
+[resource]
+resource_name = "tint_cloth"
+vertex_color_use_as_albedo = true
+roughness = 0.85
+normal_enabled = true
+normal_scale = 0.5
+normal_texture = ExtResource("1_wb666")
+uv1_scale = Vector3(6, 6, 1)
+texture_filter = 5

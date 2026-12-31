@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/docking_station/docking_station.res" id="1_b6a30"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v5kf8"]
+size = Vector3(0.2, 0.03, 0.28022945)
+
+[node name="docking_station" type="Node3D" unique_id=536183894]
+metadata/size = Vector3(0.2, 0.03, 0.28022945)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 672
+metadata/gi = "dynamic"
+metadata/description = "Docking station with cables"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=807400843]
+gi_mode = 2
+mesh = ExtResource("1_b6a30")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1128063970]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1972665645]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.015, 0.10131472)
+shape = SubResource("BoxShape3D_v5kf8")

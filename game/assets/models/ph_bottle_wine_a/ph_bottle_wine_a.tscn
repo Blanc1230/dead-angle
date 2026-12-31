@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_bottle_wine_a/ph_bottle_wine_a.res" id="1_e812n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s48l0"]
+size = Vector3(0.07449463, 0.29802713, 0.07450631)
+
+[node name="ph_bottle_wine_a" type="Node3D" unique_id=383321265]
+metadata/size = Vector3(0.07449463, 0.29802713, 0.07450631)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 1297
+metadata/gi = "dynamic"
+metadata/description = "wine bottle, bordeaux shape"
+metadata/movable = true
+metadata/mass = 1.2
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=250406129]
+gi_mode = 2
+mesh = ExtResource("1_e812n")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1831967475]
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=107294543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14901356, 0)
+shape = SubResource("BoxShape3D_s48l0")

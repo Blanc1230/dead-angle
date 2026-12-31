@@ -1,0 +1,233 @@
+{
+ "leak_a": {
+  "size": [
+   0.7,
+   1.4
+  ],
+  "note": "dirty water run from a pipe or joint"
+ },
+ "leak_b": {
+  "size": [
+   0.7,
+   1.4
+  ],
+  "note": "thin grey run"
+ },
+ "leak_rust": {
+  "size": [
+   0.7,
+   1.4
+  ],
+  "note": "rust run below metal"
+ },
+ "drips_wide": {
+  "size": [
+   1.6,
+   1.6
+  ],
+  "note": "fine drips over a wide area, wet concrete, windows"
+ },
+ "damp_base": {
+  "size": [
+   2.4,
+   0.6
+  ],
+  "note": "rising damp and algae at the foot of a wall, tiles along x"
+ },
+ "stain_ceiling_a": {
+  "size": [
+   1.1,
+   1.1
+  ],
+  "note": "old water ring on a ceiling"
+ },
+ "stain_ceiling_b": {
+  "size": [
+   1.1,
+   1.1
+  ],
+  "note": "old water ring on a ceiling"
+ },
+ "puddle": {
+  "size": [
+   0.9,
+   0.9
+  ],
+  "note": "thin puddle on a floor"
+ },
+ "crack_a": {
+  "size": [
+   1.2,
+   1.2
+  ],
+  "note": "branching wall crack"
+ },
+ "crack_b": {
+  "size": [
+   0.6,
+   1.8
+  ],
+  "note": "long vertical crack from a corner of an opening"
+ },
+ "crack_c": {
+  "size": [
+   1.6,
+   0.8
+  ],
+  "note": "stepped crack"
+ },
+ "chipped_plaster_a": {
+  "size": [
+   0.7,
+   0.7
+  ],
+  "note": "paint and finish coat fallen off, grey render below"
+ },
+ "chipped_plaster_b": {
+  "size": [
+   0.45,
+   0.45
+  ],
+  "note": "smaller loss"
+ },
+ "peeling_paint": {
+  "size": [
+   1.0,
+   1.0
+  ],
+  "note": "peeling paint flakes over an older coat"
+ },
+ "mould_a": {
+  "size": [
+   1.2,
+   1.2
+  ],
+  "note": "black mould spots"
+ },
+ "scuff_heels": {
+  "size": [
+   1.0,
+   1.0
+  ],
+  "note": "black heel marks on vinyl"
+ },
+ "scuff_trolley": {
+  "size": [
+   1.6,
+   0.5
+  ],
+  "note": "scrapes from beds and trolleys at bumper height, wall"
+ },
+ "tracks_trolley": {
+  "size": [
+   2.4,
+   0.35
+  ],
+  "note": "wheel tracks of trolleys on vinyl"
+ },
+ "tyre_marks": {
+  "size": [
+   3.0,
+   0.5
+  ],
+  "note": "tyre marks, one wheel path"
+ },
+ "footprints_wet": {
+  "size": [
+   0.55,
+   1.76
+  ],
+  "note": "wet footprints, walking towards the top edge"
+ },
+ "footprints_dusty": {
+  "size": [
+   0.55,
+   1.76
+  ],
+  "note": "dusty boot prints, walking towards the top edge"
+ },
+ "footprints_mud": {
+  "size": [
+   0.55,
+   1.76
+  ],
+  "note": "muddy boot prints"
+ },
+ "tape_marks": {
+  "size": [
+   0.5,
+   0.5
+  ],
+  "note": "adhesive left by tape and torn posters, wall"
+ },
+ "tape_cross": {
+  "size": [
+   0.4,
+   0.4
+  ],
+  "note": "silver tape cross on glass or crates"
+ },
+ "grime_edge": {
+  "size": [
+   1.4,
+   0.5
+  ],
+  "note": "dirt gathered along a skirting, x along the wall, dense at the lower edge"
+ },
+ "dust_corner": {
+  "size": [
+   0.9,
+   0.9
+  ],
+  "note": "dust and lint drifted into a corner; corner = top left"
+ },
+ "dust_film": {
+  "size": [
+   1.6,
+   1.6
+  ],
+  "note": "thin even dust film with wiped patches, floors and tables"
+ },
+ "hand_smear": {
+  "size": [
+   0.35,
+   0.35
+  ],
+  "note": "greasy hand smears round a switch or handle"
+ },
+ "coffee_ring": {
+  "size": [
+   0.12,
+   0.12
+  ],
+  "note": "coffee ring"
+ },
+ "line_floor": {
+  "size": [
+   2.0,
+   0.1
+  ],
+  "note": "painted guide line for floors, repeats along x; white, tint with modulate"
+ },
+ "arrow_floor": {
+  "size": [
+   1.0,
+   2.0
+  ],
+  "note": "worn floor arrow, white, tint with modulate"
+ },
+ "hazard_strip": {
+  "size": [
+   2.0,
+   0.12
+  ],
+  "note": "yellow and black hazard strip, repeats along x"
+ },
+ "papers_scattered": {
+  "size": [
+   1.2,
+   1.2
+  ],
+  "note": "scattered documents lying flat"
+ }
+}

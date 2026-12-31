@@ -1,0 +1,39 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/boiler/boiler.res" id="1_5rh74"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bm5yt"]
+size = Vector3(1.1, 1.4, 1.57)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_42n7t"]
+size = Vector3(0.4, 0.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_140p5"]
+size = Vector3(0.8, 0.9, 0.3)
+
+[node name="boiler" type="Node3D" unique_id=931489303]
+metadata/size = Vector3(1.1, 2.449, 2.27)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 8158
+metadata/gi = "static"
+metadata/description = "cast heating boiler with burner, flue, gauges and pipework"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=236669376]
+mesh = ExtResource("1_5rh74")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=68172188]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=673609182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0.049805)
+shape = SubResource("BoxShape3D_bm5yt")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1348605388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 0.5, -0.935195)
+shape = SubResource("BoxShape3D_42n7t")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1335835197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0.429805)
+shape = SubResource("BoxShape3D_140p5")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/saucepan/saucepan.res" id="1_m6y4a"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aipfd"]
+size = Vector3(0.4133163, 0.15891649, 0.215)
+
+[node name="saucepan" type="Node3D" unique_id=902374067]
+metadata/size = Vector3(0.4133163, 0.15891649, 0.215)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1304
+metadata/gi = "dynamic"
+metadata/description = "Steel saucepan with lid askew"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.6
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1102445726]
+gi_mode = 2
+mesh = ExtResource("1_m6y4a")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1772042647]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=414897316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08387578, 0.079458244, -0.0075)
+shape = SubResource("BoxShape3D_aipfd")

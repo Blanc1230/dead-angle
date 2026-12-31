@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_w17_archive/sign_w17_archive.res" id="1_q2rfb"]
+
+[node name="sign_w17_archive" type="Node3D" unique_id=561102896]
+metadata/size = Vector3(0.26, 0.13, 0.006)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 318
+metadata/gi = "dynamic"
+metadata/description = "door plate Medical Records"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=408970147]
+gi_mode = 2
+mesh = ExtResource("1_q2rfb")

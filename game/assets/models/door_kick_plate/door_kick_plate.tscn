@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/door_kick_plate/door_kick_plate.res" id="1_vbl7c"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7vh0l"]
+size = Vector3(0.85, 0.25, 0.004)
+
+[node name="door_kick_plate" type="Node3D" unique_id=331339787]
+metadata/size = Vector3(0.85, 0.25, 0.003)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 556
+metadata/gi = "dynamic"
+metadata/description = "stainless kick plate 0.85 x 0.25 m, scuffed"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=779536375]
+gi_mode = 2
+mesh = ExtResource("1_vbl7c")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=541442072]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=973791681]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0015)
+shape = SubResource("BoxShape3D_7vh0l")

@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_cart_steel/ph_cart_steel.res" id="1_2p2sx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d6xkl"]
+size = Vector3(1.1344223, 0.07492161, 0.7139677)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fdvij"]
+size = Vector3(1.2726943, 0.25390422, 0.74761426)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1kfg8"]
+size = Vector3(0.111717105, 0.9651594, 0.17690007)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ikd3y"]
+size = Vector3(1.1823583, 0.9604127, 0.09332824)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o5meu"]
+size = Vector3(0.111733794, 0.9604126, 0.1819563)
+
+[node name="ph_cart_steel" type="Node3D" unique_id=1458741088]
+metadata/size = Vector3(1.2726943, 0.9652, 0.75359654)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 9499
+metadata/gi = "static"
+metadata/description = "drawer trolley, repainted hospital white"
+metadata/movable = true
+metadata/mass = 24.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=7403693]
+mesh = ExtResource("1_2p2sx")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1394756928]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=272247254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2319298e-05, 0.22563612, 0.014215231)
+shape = SubResource("BoxShape3D_d6xkl")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=309615651]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8382479, -0.00299114)
+shape = SubResource("BoxShape3D_fdvij")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=879916349]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.51143044, 0.4825797, 0.28286883)
+shape = SubResource("BoxShape3D_1kfg8")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1798870125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023890138, 0.48495302, -0.2964937)
+shape = SubResource("BoxShape3D_ikd3y")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=2052017086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5115065, 0.484953, 0.28034073)
+shape = SubResource("BoxShape3D_o5meu")

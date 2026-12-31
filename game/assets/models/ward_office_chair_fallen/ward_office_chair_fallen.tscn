@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ward_office_chair_fallen/ward_office_chair_fallen.res" id="1_riond"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lehbs"]
+size = Vector3(0.46, 0.1, 0.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lxvyo"]
+size = Vector3(0.42, 0.36, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_d8jp6"]
+size = Vector3(0.5, 0.12, 0.5)
+
+[node name="ward_office_chair_fallen" type="Node3D" unique_id=52964029]
+metadata/size = Vector3(0.68, 0.589, 0.974)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 6128
+metadata/gi = "dynamic"
+metadata/description = "swivel chair tipped over"
+metadata/movable = true
+metadata/mass = 9.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=261558150]
+gi_mode = 2
+mesh = ExtResource("1_riond")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1915539341]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1710637378]
+transform = Transform3D(0.978148, -0.206362, -0.025338, 0, -0.121869, 0.992546, -0.207912, -0.970857, -0.119206, -0.063708, 0.24086, -0.029344)
+shape = SubResource("BoxShape3D_lehbs")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1989106555]
+transform = Transform3D(0.978148, -0.206362, -0.025338, 0, -0.121869, 0.992546, -0.207912, -0.970857, -0.119206, -0.124203, 0.477161, -0.313953)
+shape = SubResource("BoxShape3D_lxvyo")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=694250984]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=993254219]
+transform = Transform3D(0.978148, -0.206362, -0.025338, 0, -0.121869, 0.992546, -0.207912, -0.970857, -0.119206, 0.016267, 0.30824, 0.346906)
+shape = SubResource("BoxShape3D_d8jp6")

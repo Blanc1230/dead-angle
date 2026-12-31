@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bed_platform_made/bed_platform_made.res" id="1_dvw7k"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bs816"]
+size = Vector3(1.76, 0.5, 2.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xa0kh"]
+size = Vector3(1.9, 0.97, 0.12)
+
+[node name="bed_platform_made" type="Node3D" unique_id=256389675]
+metadata/size = Vector3(1.9, 0.98075086, 2.2675307)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 15196
+metadata/gi = "static"
+metadata/description = "Platform bed 1.6 x 2.0 m, made: duvet, four pillows, throw across the foot"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=146493471]
+mesh = ExtResource("1_dvw7k")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=466845650]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=414982585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -0.03)
+shape = SubResource("BoxShape3D_bs816")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=389943846]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.485, 1.08)
+shape = SubResource("BoxShape3D_xa0kh")

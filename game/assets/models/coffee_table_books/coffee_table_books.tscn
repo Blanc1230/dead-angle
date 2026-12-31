@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/coffee_table_books/coffee_table_books.res" id="1_tcsjx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gon8w"]
+size = Vector3(0.30259758, 0.0942, 0.348395)
+
+[node name="coffee_table_books" type="Node3D" unique_id=67045602]
+metadata/size = Vector3(0.30259758, 0.0942, 0.348395)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1032
+metadata/gi = "dynamic"
+metadata/description = "Two large picture books, reading glasses on top"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 3.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1039068770]
+gi_mode = 2
+mesh = ExtResource("1_tcsjx")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=295196098]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2075725686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0051178327, 0.0471, -0.00018230132)
+shape = SubResource("BoxShape3D_gon8w")

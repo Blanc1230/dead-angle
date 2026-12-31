@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "poly2"
+albedo_color = Color(0.1, 0.105, 0.085, 1)
+roughness = 0.6
+use_z_clip_scale = true
+z_clip_scale = 0.35

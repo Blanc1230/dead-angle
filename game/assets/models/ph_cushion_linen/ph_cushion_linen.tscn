@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_cushion_linen/ph_cushion_linen.res" id="1_ntn7o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kdyiy"]
+size = Vector3(0.50088835, 0.44200268, 0.3307211)
+
+[node name="ph_cushion_linen" type="Node3D" unique_id=793953485]
+metadata/size = Vector3(0.50088835, 0.44200268, 0.3307211)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 1600
+metadata/gi = "dynamic"
+metadata/description = "sofa cushion, linen"
+metadata/movable = true
+metadata/mass = 0.6
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=148957180]
+gi_mode = 2
+mesh = ExtResource("1_ntn7o")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1821302265]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=673204867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4901161e-08, 0.22100134, 0)
+shape = SubResource("BoxShape3D_kdyiy")

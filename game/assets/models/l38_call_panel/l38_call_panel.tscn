@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_call_panel/l38_call_panel.res" id="1_5qni8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cojo7"]
+size = Vector3(0.11, 0.24, 0.016)
+
+[node name="l38_call_panel" type="Node3D" unique_id=563498691]
+metadata/size = Vector3(0.11, 0.24, 0.016)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 1182
+metadata/gi = "dynamic"
+metadata/description = "lift call plate of the tower, display showing 38, both buttons, down lit"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1738664395]
+gi_mode = 2
+mesh = ExtResource("1_5qni8")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=546087059]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1447709737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.6822091e-09, -0.008)
+shape = SubResource("BoxShape3D_cojo7")

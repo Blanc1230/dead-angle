@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_fern_b/ph_fern_b.res" id="1_oudw3"]
+
+[node name="ph_fern_b" type="Node3D" unique_id=2096035041]
+metadata/size = Vector3(0.9897474, 0.4276947, 0.89368975)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 2384
+metadata/gi = "dynamic"
+metadata/description = "fern, 0.43 m"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=340194263]
+gi_mode = 2
+mesh = ExtResource("1_oudw3")

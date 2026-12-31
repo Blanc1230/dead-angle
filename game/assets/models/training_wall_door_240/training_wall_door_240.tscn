@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/training_wall_door_240/training_wall_door_240.res" id="1_h5fbi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y30aw"]
+size = Vector3(0.725, 2.4, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s7jhq"]
+size = Vector3(0.725, 2.4, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e0c71"]
+size = Vector3(0.95, 0.3, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_chxwg"]
+size = Vector3(0.045, 0.06, 0.76)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3l3of"]
+size = Vector3(0.045, 0.06, 0.76)
+
+[node name="training_wall_door_240" type="Node3D" unique_id=64941011]
+metadata/size = Vector3(2.4, 2.4, 0.78)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("training", "any")
+metadata/tris = 4358
+metadata/gi = "static"
+metadata/description = "plywood wall 2.4 x 2.4 m with a 0.95 x 2.1 m doorway"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=94528956]
+mesh = ExtResource("1_h5fbi")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2082936849]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1663394636]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8375, 1.2, 0)
+shape = SubResource("BoxShape3D_y30aw")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=136573904]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8375, 1.2, 0)
+shape = SubResource("BoxShape3D_s7jhq")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=155409047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.25, 0)
+shape = SubResource("BoxShape3D_e0c71")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=790612941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.08, 0.03, 0)
+shape = SubResource("BoxShape3D_chxwg")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=1583973928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08, 0.03, 0)
+shape = SubResource("BoxShape3D_3l3of")

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/notebook_page.png" id="1_l7lwu"]
+
+[resource]
+resource_name = "notebook_page"
+albedo_texture = ExtResource("1_l7lwu")
+roughness = 0.92
+texture_filter = 5

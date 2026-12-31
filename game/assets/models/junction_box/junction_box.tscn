@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/junction_box/junction_box.res" id="1_dohqs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_01er8"]
+size = Vector3(0.542, 0.542, 0.0365)
+
+[node name="junction_box" type="Node3D" unique_id=971859523]
+metadata/size = Vector3(0.542, 0.542, 0.037)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 504
+metadata/gi = "dynamic"
+metadata/description = "round junction box with conduits"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1936361443]
+gi_mode = 2
+mesh = ExtResource("1_dohqs")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1969012946]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1443932176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.229, 0.229, -0.01825)
+shape = SubResource("BoxShape3D_01er8")

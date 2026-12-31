@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ward_vending_machine/ward_vending_machine.res" id="1_u50gg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pdj4r"]
+size = Vector3(0.86, 1.83, 0.74)
+
+[node name="ward_vending_machine" type="Node3D" unique_id=548470072]
+metadata/size = Vector3(0.953, 1.83, 0.809)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 2286
+metadata/gi = "static"
+metadata/description = "drinks vending machine, dark, out of order"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=295141893]
+mesh = ExtResource("1_u50gg")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1279733623]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1882359135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.046556, 0.915, -0.020416)
+shape = SubResource("BoxShape3D_pdj4r")

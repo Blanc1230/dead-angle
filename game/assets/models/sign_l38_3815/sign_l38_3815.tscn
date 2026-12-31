@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_l38_3815/sign_l38_3815.res" id="1_8rocj"]
+
+[node name="sign_l38_3815" type="Node3D" unique_id=2142096303]
+metadata/size = Vector3(0.2, 0.2, 0.004)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 126
+metadata/gi = "dynamic"
+metadata/description = "door plate 3815 Server Room"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=348191980]
+gi_mode = 2
+mesh = ExtResource("1_8rocj")

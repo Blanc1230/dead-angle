@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_vase_white_round/ph_vase_white_round.res" id="1_8vj7d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m74if"]
+size = Vector3(0.20337044, 0.40017688, 0.20337228)
+
+[node name="ph_vase_white_round" type="Node3D" unique_id=241511350]
+metadata/size = Vector3(0.20337044, 0.40017688, 0.20337228)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 2598
+metadata/gi = "dynamic"
+metadata/description = "white glazed vase, narrow neck, 0.4 m"
+metadata/movable = true
+metadata/mass = 1.4
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=291833046]
+gi_mode = 2
+mesh = ExtResource("1_8vj7d")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=552657215]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1160373657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20008844, 0)
+shape = SubResource("BoxShape3D_m74if")

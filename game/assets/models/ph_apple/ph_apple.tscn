@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_apple/ph_apple.res" id="1_ad4yr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nls5v"]
+size = Vector3(0.09747538, 0.08524789, 0.09588084)
+
+[node name="ph_apple" type="Node3D" unique_id=1438142220]
+metadata/size = Vector3(0.09747538, 0.08524789, 0.09588084)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 700
+metadata/gi = "dynamic"
+metadata/description = "apple"
+metadata/movable = true
+metadata/mass = 0.2
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2037650840]
+gi_mode = 2
+mesh = ExtResource("1_ad4yr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=480062044]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1627890609]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.042623945, 0)
+shape = SubResource("BoxShape3D_nls5v")

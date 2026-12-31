@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/filing_cabinet_2/filing_cabinet_2.res" id="1_g2wf4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hwhdj"]
+size = Vector3(0.47, 0.72, 0.62)
+
+[node name="filing_cabinet_2" type="Node3D" unique_id=52461282]
+metadata/size = Vector3(0.47, 0.72, 0.644)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 1500
+metadata/gi = "static"
+metadata/description = "two-drawer filing cabinet"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1586403357]
+mesh = ExtResource("1_g2wf4")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1495699547]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=330867478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36, 0.002)
+shape = SubResource("BoxShape3D_hwhdj")

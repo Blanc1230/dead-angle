@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fern_small/fern_small.res" id="1_y4lih"]
+
+[node name="fern_small" type="Node3D" unique_id=22027695]
+metadata/size = Vector3(0.5329582, 0.34904137, 0.52391595)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 264
+metadata/gi = "dynamic"
+metadata/description = "Fern, 0.5 m across, wind"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1720594198]
+gi_mode = 2
+mesh = ExtResource("1_y4lih")

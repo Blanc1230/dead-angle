@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/water_dispenser/water_dispenser.res" id="1_4cmom"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bjher"]
+size = Vector3(0.31, 0.95, 0.32)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_41bpt"]
+size = Vector3(0.26, 0.4, 0.26)
+
+[node name="water_dispenser" type="Node3D" unique_id=2006571148]
+metadata/size = Vector3(0.31, 1.346, 0.365)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "level38", "any")
+metadata/tris = 2196
+metadata/gi = "dynamic"
+metadata/description = "bottled-water dispenser, bottle a quarter full"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1376738493]
+gi_mode = 2
+mesh = ExtResource("1_4cmom")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=687489907]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=433929045]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.465, 0.0225)
+shape = SubResource("BoxShape3D_bjher")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=875997393]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.14, 0.0225)
+shape = SubResource("BoxShape3D_41bpt")

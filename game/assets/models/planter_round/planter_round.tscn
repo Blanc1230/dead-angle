@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/planter_round/planter_round.res" id="1_4fpj2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ydj7"]
+size = Vector3(0.56, 0.5, 0.56)
+
+[node name="planter_round" type="Node3D" unique_id=1302451701]
+metadata/size = Vector3(1.1905146, 1.1039448, 1.3198518)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2320
+metadata/gi = "dynamic"
+metadata/description = "Round fibre-concrete planter 0.6 m with a broad-leaf plant, 1.3 m tall"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=965727422]
+gi_mode = 2
+mesh = ExtResource("1_4fpj2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=195600935]
+collision_mask = 0
+metadata/surface = &"concrete"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=512310090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+shape = SubResource("BoxShape3D_0ydj7")

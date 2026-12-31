@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wall_bumper_200/wall_bumper_200.res" id="1_n67gf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b5b8g"]
+size = Vector3(2, 0.2, 0.03)
+
+[node name="wall_bumper_200" type="Node3D" unique_id=1708397624]
+metadata/size = Vector3(2, 0.2, 0.03)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 108
+metadata/gi = "static"
+metadata/description = "wall protection rail, 0.2 m high, 2 m, tiles"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=570751092]
+mesh = ExtResource("1_n67gf")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=977674053]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1986969998]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.015)
+shape = SubResource("BoxShape3D_b5b8g")

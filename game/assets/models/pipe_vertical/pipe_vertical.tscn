@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pipe_vertical/pipe_vertical.res" id="1_aqlj3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o1h6g"]
+size = Vector3(0.34, 2.8, 0.16)
+
+[node name="pipe_vertical" type="Node3D" unique_id=897096112]
+metadata/size = Vector3(0.36, 2.8, 0.129)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 1408
+metadata/gi = "static"
+metadata/description = "floor-to-ceiling riser pair 2.8 m with clamps"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1087743512]
+mesh = ExtResource("1_aqlj3")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=868847731]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=967661429]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, -0.0005)
+shape = SubResource("BoxShape3D_o1h6g")

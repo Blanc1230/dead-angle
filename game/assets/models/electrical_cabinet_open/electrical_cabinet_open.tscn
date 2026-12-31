@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/electrical_cabinet_open/electrical_cabinet_open.res" id="1_2lfdb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u8dil"]
+size = Vector3(0.8, 1.9, 0.32)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kanfm"]
+size = Vector3(0.02, 1.78, 0.4)
+
+[node name="electrical_cabinet_open" type="Node3D" unique_id=1772359065]
+metadata/size = Vector3(0.908, 1.9, 0.706)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 8798
+metadata/gi = "static"
+metadata/description = "switch cabinet with one door open, breakers and wiring"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1417179769]
+mesh = ExtResource("1_2lfdb")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2028562025]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1331684888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+shape = SubResource("BoxShape3D_u8dil")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1228165555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 0.95, -0.36)
+shape = SubResource("BoxShape3D_kanfm")

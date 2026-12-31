@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_print.gdshader" id="1_gfcj1"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/atlas_ward.png" id="2_6kpsd"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="3_3ya2l"]
+
+[resource]
+resource_name = "film_lit"
+render_priority = 0
+shader = ExtResource("1_gfcj1")
+shader_parameter/atlas = ExtResource("2_6kpsd")
+shader_parameter/grunge = ExtResource("3_3ya2l")
+shader_parameter/rough = 0.3
+shader_parameter/dirt = 0.0
+shader_parameter/age = 0.0
+shader_parameter/emit = 2.6

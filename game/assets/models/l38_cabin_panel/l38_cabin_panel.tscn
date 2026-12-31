@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_cabin_panel/l38_cabin_panel.res" id="1_42ak7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pnqir"]
+size = Vector3(0.24, 0.62, 0.0157)
+
+[node name="l38_cabin_panel" type="Node3D" unique_id=2101870767]
+metadata/size = Vector3(0.24, 0.62, 0.0157)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 92
+metadata/gi = "dynamic"
+metadata/description = "operating panel of a lift for the upper third of the tower, 38 lit"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1975427960]
+gi_mode = 2
+mesh = ExtResource("1_42ak7")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1298361951]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=970213799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3841857e-09, -0.00785)
+shape = SubResource("BoxShape3D_pnqir")

@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/xray_films_scattered/xray_films_scattered.res" id="1_xt6jd"]
+
+[node name="xray_films_scattered" type="Node3D" unique_id=200464195]
+metadata/size = Vector3(1.128, 0.036, 1.198)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 728
+metadata/gi = "dynamic"
+metadata/description = "X-ray films and envelopes on the floor"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2083155442]
+gi_mode = 2
+mesh = ExtResource("1_xt6jd")

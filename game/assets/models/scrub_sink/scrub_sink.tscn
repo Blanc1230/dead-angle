@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/scrub_sink/scrub_sink.res" id="1_xasvt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ege21"]
+size = Vector3(1.5, 0.28, 0.58)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sm24k"]
+size = Vector3(1.5, 1.1, 0.06)
+
+[node name="scrub_sink" type="Node3D" unique_id=1256548026]
+metadata/size = Vector3(1.5, 1.42, 0.6)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 5512
+metadata/gi = "static"
+metadata/description = "double stainless scrub sink with knee panels, tall spouts and soap dispensers"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1778818601]
+mesh = ExtResource("1_xasvt")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1190617439]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=256744063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, 0)
+shape = SubResource("BoxShape3D_ege21")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1300254987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0.26)
+shape = SubResource("BoxShape3D_sm24k")

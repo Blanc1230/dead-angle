@@ -1,0 +1,129 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/tree_garden/tree_garden.tscn" id="1_8mdgw"]
+[ext_resource type="PackedScene" path="res://assets/models/stones_garden/stones_garden.tscn" id="2_vg6vv"]
+[ext_resource type="PackedScene" path="res://assets/models/fern_large/fern_large.tscn" id="3_5kjtv"]
+[ext_resource type="PackedScene" path="res://assets/models/fern_small/fern_small.tscn" id="4_n1irq"]
+[ext_resource type="PackedScene" path="res://assets/models/grass_tuft/grass_tuft.tscn" id="5_8c7u0"]
+[ext_resource type="PackedScene" path="res://assets/models/grass_low/grass_low.tscn" id="6_0a4xm"]
+[ext_resource type="PackedScene" path="res://assets/models/broadleaf_low/broadleaf_low.tscn" id="7_w4bsu"]
+
+[node name="set_garden" type="Node3D" unique_id=1761623420]
+metadata/size = Vector3(3.453115, 3.6796212, 3.6028948)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 18438
+metadata/gi = "static"
+metadata/description = "Interior garden 3 x 3 m: tree, ferns, grasses, boulders. Place on soil or gravel"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="tree_garden" type="Node3D" parent="." unique_id=1173691159 instance=ExtResource("1_8mdgw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, 0.2)
+metadata/size = Vector3(2.9972274, 3.5816827, 3.2559185)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 12648
+metadata/gi = "static"
+metadata/description = "Multi-stem tree for the interior garden, 3.6 m, light airy crown, alpha-tested leaves with wind"
+metadata/source = "villa"
+
+[node name="stones_garden" type="Node3D" parent="." unique_id=1161559050 instance=ExtResource("2_vg6vv")]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -0.75, 0, -0.35)
+metadata/size = Vector3(1.1705601, 0.4976615, 0.73482955)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2688
+metadata/gi = "static"
+metadata/description = "Group of three weathered garden boulders"
+metadata/source = "villa"
+
+[node name="fern_large" type="Node3D" parent="." unique_id=832800496 instance=ExtResource("3_5kjtv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.85, 0, -0.55)
+metadata/size = Vector3(0.95998806, 0.50944734, 1.0418915)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 408
+metadata/gi = "dynamic"
+metadata/description = "Fern, 0.9 m across, wind"
+metadata/source = "villa"
+
+[node name="fern_large2" type="Node3D" parent="." unique_id=1429775761 instance=ExtResource("3_5kjtv")]
+transform = Transform3D(0.17364822, 0, 0.9848077, 0, 1, 0, -0.9848077, 0, 0.17364822, -0.55, 0, 0.75)
+metadata/size = Vector3(0.95998806, 0.50944734, 1.0418915)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 408
+metadata/gi = "dynamic"
+metadata/description = "Fern, 0.9 m across, wind"
+metadata/source = "villa"
+
+[node name="fern_small" type="Node3D" parent="." unique_id=22027695 instance=ExtResource("4_n1irq")]
+transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, 0.35, 0, -0.95)
+metadata/size = Vector3(0.5329582, 0.34904137, 0.52391595)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 264
+metadata/gi = "dynamic"
+metadata/description = "Fern, 0.5 m across, wind"
+metadata/source = "villa"
+
+[node name="fern_small2" type="Node3D" parent="." unique_id=965104290 instance=ExtResource("4_n1irq")]
+transform = Transform3D(0.9848077, 0, 0.17364818, 0, 1, 0, -0.17364818, 0, 0.9848077, -1.05, 0, 0.2)
+metadata/size = Vector3(0.5329582, 0.34904137, 0.52391595)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 264
+metadata/gi = "dynamic"
+metadata/description = "Fern, 0.5 m across, wind"
+metadata/source = "villa"
+
+[node name="grass_tuft" type="Node3D" parent="." unique_id=1713772552 instance=ExtResource("5_8c7u0")]
+transform = Transform3D(0.64278764, 0, 0.76604444, 0, 1, 0, -0.76604444, 0, 0.64278764, 1.1, 0, 0.35)
+metadata/size = Vector3(0.6924758, 0.55344605, 0.57053983)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 112
+metadata/gi = "dynamic"
+metadata/description = "Ornamental grass tuft 0.5 m, wind"
+metadata/source = "villa"
+
+[node name="grass_tuft2" type="Node3D" parent="." unique_id=1475381086 instance=ExtResource("5_8c7u0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0.75)
+metadata/size = Vector3(0.6924758, 0.55344605, 0.57053983)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 112
+metadata/gi = "dynamic"
+metadata/description = "Ornamental grass tuft 0.5 m, wind"
+metadata/source = "villa"
+
+[node name="grass_low" type="Node3D" parent="." unique_id=1708450720 instance=ExtResource("6_0a4xm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0, -1.05)
+metadata/size = Vector3(0.65435725, 0.30820796, 0.77266514)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 208
+metadata/gi = "dynamic"
+metadata/description = "Low sedge patch 0.6 m wide, wind"
+metadata/source = "villa"
+
+[node name="grass_low2" type="Node3D" parent="." unique_id=1679238508 instance=ExtResource("6_0a4xm")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.25, 0, 1.05)
+metadata/size = Vector3(0.65435725, 0.30820796, 0.77266514)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 208
+metadata/gi = "dynamic"
+metadata/description = "Low sedge patch 0.6 m wide, wind"
+metadata/source = "villa"
+
+[node name="broadleaf_low" type="Node3D" parent="." unique_id=350543125 instance=ExtResource("7_w4bsu")]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, -1.15, 0, -0.9)
+metadata/size = Vector3(0.77452946, 0.37615114, 0.80249846)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1118
+metadata/gi = "dynamic"
+metadata/description = "Low broad-leaf plant 0.6 m, wind"
+metadata/source = "villa"

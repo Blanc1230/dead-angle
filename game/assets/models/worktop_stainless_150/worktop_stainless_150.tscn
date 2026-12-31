@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/worktop_stainless_150/worktop_stainless_150.res" id="1_gmp6w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_shsib"]
+size = Vector3(1.5, 0.05, 0.62)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2h1t6"]
+size = Vector3(1.44, 0.03, 0.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sy8uu"]
+size = Vector3(0.05, 0.9, 0.56)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qrq6i"]
+size = Vector3(0.05, 0.9, 0.56)
+
+[node name="worktop_stainless_150" type="Node3D" unique_id=1823039778]
+metadata/size = Vector3(1.5, 1, 0.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1896
+metadata/gi = "static"
+metadata/description = "stainless worktop, 1.5 m, undershelf, splashback"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=41528943]
+mesh = ExtResource("1_gmp6w")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1871893056]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2008693182]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, 0)
+shape = SubResource("BoxShape3D_shsib")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1614819621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26, 0)
+shape = SubResource("BoxShape3D_2h1t6")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=77423264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71, 0.45, 0)
+shape = SubResource("BoxShape3D_sy8uu")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1414676859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.71, 0.45, 0)
+shape = SubResource("BoxShape3D_qrq6i")

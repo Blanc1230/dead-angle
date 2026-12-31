@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_pendant_opal/ph_pendant_opal.res" id="1_uy025"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kiihs"]
+size = Vector3(0.43164933, 0.9515515, 0.43166077)
+
+[node name="ph_pendant_opal" type="Node3D" unique_id=1636939226]
+metadata/size = Vector3(0.43164933, 0.9515515, 0.43166077)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 5602
+metadata/gi = "static"
+metadata/description = "opal glass pendant, 0.43 m"
+metadata/lamp_surface = 0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1974973360]
+mesh = ExtResource("1_uy025")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=563462190]
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=357161447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.47577575, 0)
+shape = SubResource("BoxShape3D_kiihs")

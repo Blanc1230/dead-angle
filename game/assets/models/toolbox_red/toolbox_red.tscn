@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/toolbox_red/toolbox_red.res" id="1_w0w01"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y82vl"]
+size = Vector3(0.425, 0.26199993, 0.2105)
+
+[node name="toolbox_red" type="Node3D" unique_id=1415372911]
+metadata/size = Vector3(0.425, 0.26199993, 0.2105)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 396
+metadata/gi = "dynamic"
+metadata/description = "Dark red steel toolbox"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 9.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=914290906]
+gi_mode = 2
+mesh = ExtResource("1_w0w01")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=843148463]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1922720337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13099997, -0.0027500005)
+shape = SubResource("BoxShape3D_y82vl")

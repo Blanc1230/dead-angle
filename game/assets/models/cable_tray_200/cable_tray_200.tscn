@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cable_tray_200/cable_tray_200.res" id="1_gnqd0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kdpvv"]
+size = Vector3(2, 0.1, 0.34)
+
+[node name="cable_tray_200" type="Node3D" unique_id=1476873193]
+metadata/size = Vector3(2.001, 0.402, 0.37)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 3704
+metadata/gi = "static"
+metadata/description = "ladder tray 0.3 m wide with cables, 2.0 m, tiles; origin at the top of the hangers"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1656255910]
+mesh = ExtResource("1_gnqd0")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1350759451]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1825174865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.35, 0)
+shape = SubResource("BoxShape3D_kdpvv")

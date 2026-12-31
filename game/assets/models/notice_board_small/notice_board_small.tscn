@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/notice_board_small/notice_board_small.res" id="1_qnnal"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_167ie"]
+size = Vector3(0.8, 0.6, 0.024)
+
+[node name="notice_board_small" type="Node3D" unique_id=1944668450]
+metadata/size = Vector3(0.8, 0.6, 0.024)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1022
+metadata/gi = "static"
+metadata/description = "cork board 0.8 x 0.6 m, mostly empty with pins and torn corners"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1625194682]
+mesh = ExtResource("1_qnnal")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1270328099]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1816060656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.012)
+shape = SubResource("BoxShape3D_167ie")

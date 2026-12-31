@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/soap_bottles/soap_bottles.res" id="1_rm3pr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lwbv1"]
+size = Vector3(0.159, 0.1944, 0.07543383)
+
+[node name="soap_bottles" type="Node3D" unique_id=1521788446]
+metadata/size = Vector3(0.159, 0.1944, 0.07543383)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1184
+metadata/gi = "dynamic"
+metadata/description = "Hand soap and washing-up liquid by the sink"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.6
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1308353655]
+gi_mode = 2
+mesh = ExtResource("1_rm3pr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=231062794]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=424412210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0045, 0.0972, -0.0039648106)
+shape = SubResource("BoxShape3D_lwbv1")

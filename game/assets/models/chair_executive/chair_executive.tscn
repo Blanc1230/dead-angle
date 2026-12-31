@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/chair_executive/chair_executive.res" id="1_3xilr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_brlyj"]
+size = Vector3(0.56, 0.13, 0.54)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lymwi"]
+size = Vector3(0.5, 0.75, 0.14)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uha8s"]
+size = Vector3(0.62, 0.09, 0.62)
+
+[node name="chair_executive" type="Node3D" unique_id=1327809812]
+metadata/size = Vector3(0.70678335, 1.2467141, 0.8021731)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 13126
+metadata/gi = "dynamic"
+metadata/description = "High-back executive swivel chair, black leather, polished five-star base"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1363967114]
+gi_mode = 2
+mesh = ExtResource("1_3xilr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1754188160]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1441277697]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.465, -0.02)
+shape = SubResource("BoxShape3D_brlyj")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1888113603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.895, 0.29)
+shape = SubResource("BoxShape3D_lymwi")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1936406770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.045, 0)
+shape = SubResource("BoxShape3D_uha8s")

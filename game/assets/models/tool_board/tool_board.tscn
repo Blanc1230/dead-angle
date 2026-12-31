@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/tool_board/tool_board.res" id="1_b0vox"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vpkgs"]
+size = Vector3(1.6, 0.9, 0.06)
+
+[node name="tool_board" type="Node3D" unique_id=1916980784]
+metadata/size = Vector3(1.6, 0.9, 0.06)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 10080
+metadata/gi = "dynamic"
+metadata/description = "Perforated steel tool board 1.6 x 0.9 m with hammers, saw, wrenches, pliers, screwdrivers; one hook empty"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1827406558]
+gi_mode = 2
+mesh = ExtResource("1_b0vox")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1033210116]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=296063984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+shape = SubResource("BoxShape3D_vpkgs")

@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/target_paper_threat/target_paper_threat.res" id="1_kc4k0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uhr0e"]
+size = Vector3(0.5, 0.04, 0.34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ap2wl"]
+size = Vector3(0.03, 1.6, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2cncs"]
+size = Vector3(0.03, 1.6, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aq58a"]
+size = Vector3(0.4625, 0.74, 0.05)
+
+[node name="target_paper_threat" type="Node3D" unique_id=1875597503]
+metadata/size = Vector3(0.5, 1.674, 0.34)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("training")
+metadata/tris = 1442
+metadata/gi = "dynamic"
+metadata/description = "paper silhouette on a stand, scored, bullet holes"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2080928897]
+gi_mode = 2
+mesh = ExtResource("1_kc4k0")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=700321779]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=927940978]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+shape = SubResource("BoxShape3D_uhr0e")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=928814540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.82, 0)
+shape = SubResource("BoxShape3D_ap2wl")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1442337606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.82, 0)
+shape = SubResource("BoxShape3D_2cncs")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=2014176789]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1826818442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.29, -0.01)
+shape = SubResource("BoxShape3D_aq58a")

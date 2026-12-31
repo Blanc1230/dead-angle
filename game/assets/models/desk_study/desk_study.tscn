@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/desk_study/desk_study.res" id="1_lplgx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wt4bb"]
+size = Vector3(1.8, 0.12, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8xl4b"]
+size = Vector3(0.04, 0.63, 0.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ontum"]
+size = Vector3(0.04, 0.63, 0.72)
+
+[node name="desk_study" type="Node3D" unique_id=1083871131]
+metadata/size = Vector3(1.8, 0.759, 0.8)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1012
+metadata/gi = "static"
+metadata/description = "Study desk 1.8 x 0.8 m, walnut top on black steel, two slim drawers"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=964865989]
+mesh = ExtResource("1_lplgx")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=468551619]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=638882317]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.69, 0)
+shape = SubResource("BoxShape3D_wt4bb")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=736294052]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 0.315, 0)
+shape = SubResource("BoxShape3D_8xl4b")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1222468032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.315, 0)
+shape = SubResource("BoxShape3D_ontum")

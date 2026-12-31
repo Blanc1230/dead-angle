@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_l38_3801/sign_l38_3801.res" id="1_64upa"]
+
+[node name="sign_l38_3801" type="Node3D" unique_id=1663179779]
+metadata/size = Vector3(0.2, 0.2, 0.004)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 126
+metadata/gi = "dynamic"
+metadata/description = "door plate 3801 Boardroom"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1300481831]
+gi_mode = 2
+mesh = ExtResource("1_64upa")

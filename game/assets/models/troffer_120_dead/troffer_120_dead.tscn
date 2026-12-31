@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/troffer_120_dead/troffer_120_dead.res" id="1_fqyq6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hmijt"]
+size = Vector3(1.2, 0.094, 0.6)
+
+[node name="troffer_120_dead" type="Node3D" unique_id=316870724]
+metadata/size = Vector3(1.2, 0.094, 0.6)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 2364
+metadata/gi = "dynamic"
+metadata/description = "recessed 1.2 x 0.6 m fluorescent troffer with louvre, dead; ceiling plane at the origin, needs an opening"
+metadata/Light = {
+"kelvin": 4600.0,
+"kind": "area",
+"lumens": 0.0,
+"range": 7.0,
+"size": [1.14, 0.56]
+}
+metadata/light_state = "off"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1439160536]
+gi_mode = 2
+mesh = ExtResource("1_fqyq6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1675736337]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2056653615]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.041, 0)
+shape = SubResource("BoxShape3D_hmijt")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1908061044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.06, 0)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 4600.0,
+"kind": "area",
+"lumens": 0.0,
+"range": 7.0,
+"size": [1.14, 0.56]
+}

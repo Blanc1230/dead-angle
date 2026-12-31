@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "porcelain"
+vertex_color_use_as_albedo = true
+albedo_color = Color(0.9, 0.9, 0.88, 1)
+roughness = 0.1
+clearcoat_enabled = true
+clearcoat = 0.6
+clearcoat_roughness = 0.04
+texture_filter = 5

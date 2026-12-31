@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/anaesthesia_machine/anaesthesia_machine.res" id="1_hlhv7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j31w8"]
+size = Vector3(0.66, 0.8, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o5e35"]
+size = Vector3(0.66, 0.66, 0.34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5uahm"]
+size = Vector3(0.36, 0.3, 0.3)
+
+[node name="anaesthesia_machine" type="Node3D" unique_id=1985109061]
+metadata/size = Vector3(0.79, 1.751, 0.877)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 12842
+metadata/gi = "static"
+metadata/description = "anaesthesia machine: gas panel, vaporisers, bellows, monitor, breathing hoses, drawers"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=372715779]
+mesh = ExtResource("1_hlhv7")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1017960085]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=229178073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.065, 0.4, 0.029055)
+shape = SubResource("BoxShape3D_j31w8")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1455061789]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=18028047]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.065, 1.12, 0.149055)
+shape = SubResource("BoxShape3D_o5e35")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body2" unique_id=1297712007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.085, 1.58, 0.149055)
+shape = SubResource("BoxShape3D_5uahm")

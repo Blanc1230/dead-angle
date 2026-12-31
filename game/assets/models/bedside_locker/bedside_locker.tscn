@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bedside_locker/bedside_locker.res" id="1_othi6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3itgl"]
+size = Vector3(0.46, 0.74, 0.42)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wf3sa"]
+size = Vector3(0.49, 0.05, 0.45)
+
+[node name="bedside_locker" type="Node3D" unique_id=1344012230]
+metadata/size = Vector3(0.532, 0.84, 0.468)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 5000
+metadata/gi = "static"
+metadata/description = "bedside locker with drawer and door, closed"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=562021500]
+mesh = ExtResource("1_othi6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1635670257]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=698149674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021, 0.47, 0.009)
+shape = SubResource("BoxShape3D_3itgl")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=112613924]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1445163462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021, 0.815, 0.009)
+shape = SubResource("BoxShape3D_wf3sa")

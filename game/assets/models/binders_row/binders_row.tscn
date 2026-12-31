@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/binders_row/binders_row.res" id="1_1s4ev"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qvjrs"]
+size = Vector3(0.61584353, 0.3133023, 0.2718)
+
+[node name="binders_row" type="Node3D" unique_id=352589634]
+metadata/size = Vector3(0.616, 0.313, 0.272)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 3474
+metadata/gi = "dynamic"
+metadata/description = "row of eight lever-arch files, one leaning"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1350004994]
+gi_mode = 2
+mesh = ExtResource("1_1s4ev")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=42152892]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=102144854]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.156651, 0)
+shape = SubResource("BoxShape3D_qvjrs")

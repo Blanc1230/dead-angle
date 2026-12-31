@@ -1,0 +1,76 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/reception_counter/reception_counter.res" id="1_s15u6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_h5ef8"]
+size = Vector3(2.4, 1.12, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yme5a"]
+size = Vector3(2.4, 0.05, 0.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vo42s"]
+size = Vector3(2.43, 0.04, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gxxto"]
+size = Vector3(0.03, 0.74, 0.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dly4x"]
+size = Vector3(0.03, 0.74, 0.72)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m7l1k"]
+size = Vector3(0.42, 0.74, 0.52)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hanbd"]
+size = Vector3(2.4, 0.92, 0.03)
+
+[node name="reception_counter" type="Node3D" unique_id=1256187868]
+metadata/size = Vector3(2.435, 2.087, 0.82)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 8774
+metadata/gi = "static"
+metadata/description = "waiting-area reception counter 2.4 m with glazed screen, talk hole and pass slot"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2078205659]
+mesh = ExtResource("1_s15u6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=867687155]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=327008275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, -0.327703)
+shape = SubResource("BoxShape3D_h5ef8")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=901458602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.74, 0.002297)
+shape = SubResource("BoxShape3D_yme5a")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=81119457]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.135, -0.257703)
+shape = SubResource("BoxShape3D_vo42s")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=953079505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.187, 0.37, 0.002297)
+shape = SubResource("BoxShape3D_gxxto")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=2081203184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.187, 0.37, 0.002297)
+shape = SubResource("BoxShape3D_dly4x")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1304025132]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=2082307912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 0.37, 0.082297)
+shape = SubResource("BoxShape3D_m7l1k")
+
+[node name="Body3" type="StaticBody3D" parent="." unique_id=2140426993]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body3" unique_id=1123510481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -0.297703)
+shape = SubResource("BoxShape3D_hanbd")

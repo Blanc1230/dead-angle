@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/mug_white/mug_white.res" id="1_l7fyw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vkw7n"]
+size = Vector3(0.11786768, 0.095, 0.082)
+
+[node name="mug_white" type="Node3D" unique_id=2000716388]
+metadata/size = Vector3(0.11786768, 0.095, 0.082)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 900
+metadata/gi = "dynamic"
+metadata/description = "Ceramic mug, coffee two thirds full"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.4
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=718925207]
+gi_mode = 2
+mesh = ExtResource("1_l7fyw")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=104289159]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=132517421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017933838, 0.0475, 0)
+shape = SubResource("BoxShape3D_vkw7n")

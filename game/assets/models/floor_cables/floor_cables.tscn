@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/floor_cables/floor_cables.res" id="1_e488q"]
+
+[node name="floor_cables" type="Node3D" unique_id=1940048394]
+metadata/size = Vector3(1.7461591, 0.014064956, 0.33636656)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 2002
+metadata/gi = "dynamic"
+metadata/description = "Loose bundle of cables across the floor, 1.6 m"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2125233270]
+gi_mode = 2
+mesh = ExtResource("1_e488q")

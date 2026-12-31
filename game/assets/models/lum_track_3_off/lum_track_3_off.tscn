@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/lum_track_3_off/lum_track_3_off.res" id="1_2g6x8"]
+
+[node name="lum_track_3_off" type="Node3D" unique_id=635519816]
+metadata/size = Vector3(1.5, 0.1783351, 0.11292157)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 1472
+metadata/gi = "dynamic"
+metadata/description = "Track 1.5 m with three spotlights, switched off"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=319895050]
+gi_mode = 2
+mesh = ExtResource("1_2g6x8")

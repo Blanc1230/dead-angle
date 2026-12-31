@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fruit_bowl/fruit_bowl.res" id="1_ehot3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uviip"]
+size = Vector3(0.31, 0.13777491, 0.31)
+
+[node name="fruit_bowl" type="Node3D" unique_id=1314725266]
+metadata/size = Vector3(0.31, 0.13777491, 0.31)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2512
+metadata/gi = "dynamic"
+metadata/description = "Turned walnut bowl with apples, pears and lemons"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=760678124]
+gi_mode = 2
+mesh = ExtResource("1_ehot3")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=487195030]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1775694139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06888746, 0)
+shape = SubResource("BoxShape3D_uviip")

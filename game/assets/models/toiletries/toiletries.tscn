@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/toiletries/toiletries.res" id="1_co00g"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_05vhv"]
+size = Vector3(0.28, 0.18415459, 0.15)
+
+[node name="toiletries" type="Node3D" unique_id=1390065705]
+metadata/size = Vector3(0.28, 0.18415459, 0.15)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1568
+metadata/gi = "dynamic"
+metadata/description = "Tray with toothbrush glass, bottles and cream jar"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1229207300]
+gi_mode = 2
+mesh = ExtResource("1_co00g")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1533943789]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1569632571]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09207729, 0)
+shape = SubResource("BoxShape3D_05vhv")

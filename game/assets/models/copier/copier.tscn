@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/copier/copier.res" id="1_afj8o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_p72ix"]
+size = Vector3(0.66, 0.95, 0.7)
+
+[node name="copier" type="Node3D" unique_id=710436185]
+metadata/size = Vector3(0.68, 1.0463774, 0.8348302)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 1338
+metadata/gi = "static"
+metadata/description = "Floor-standing copier, touch panel on, paper trays, sheet in the output, lid slightly raised"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=381963902]
+mesh = ExtResource("1_afj8o")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2095810113]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1944902569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.475, 0)
+shape = SubResource("BoxShape3D_p72ix")

@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_exit_dead/sign_exit_dead.res" id="1_dfy5y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x4dcw"]
+size = Vector3(0.44, 0.17, 0.0385)
+
+[node name="sign_exit_dead" type="Node3D" unique_id=121440305]
+metadata/size = Vector3(0.44, 0.17, 0.038)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 362
+metadata/gi = "dynamic"
+metadata/description = "emergency exit sign, dark"
+metadata/light_state = "off"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2107032460]
+gi_mode = 2
+mesh = ExtResource("1_dfy5y")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1786996636]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2117806300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.01925)
+shape = SubResource("BoxShape3D_x4dcw")

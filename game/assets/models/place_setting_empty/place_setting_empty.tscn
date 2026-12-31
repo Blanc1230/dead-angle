@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/place_setting_empty/place_setting_empty.res" id="1_8ydqu"]
+
+[node name="place_setting_empty" type="Node3D" unique_id=628115867]
+metadata/size = Vector3(0.4639066, 0.21664318, 0.391)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3808
+metadata/gi = "dynamic"
+metadata/description = "Clean place setting, never used"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1403621352]
+gi_mode = 2
+mesh = ExtResource("1_8ydqu")

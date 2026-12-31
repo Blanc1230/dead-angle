@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bathtub_oval/bathtub_oval.res" id="1_5widh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_al16d"]
+size = Vector3(1.5, 0.12, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e8evd"]
+size = Vector3(0.12, 0.56, 0.74)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2icnt"]
+size = Vector3(0.12, 0.56, 0.74)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xcra4"]
+size = Vector3(1.5, 0.56, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1pkru"]
+size = Vector3(1.5, 0.56, 0.1)
+
+[node name="bathtub_oval" type="Node3D" unique_id=1147797627]
+metadata/size = Vector3(1.702, 0.577, 0.802)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2332
+metadata/gi = "static"
+metadata/description = "Freestanding oval tub 1.7 x 0.8 m, matt white mineral cast, waste and overflow"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=623404682]
+mesh = ExtResource("1_5widh")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=9640899]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=652917876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+shape = SubResource("BoxShape3D_al16d")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=987658954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.76, 0.28, 0)
+shape = SubResource("BoxShape3D_e8evd")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1024711476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.76, 0.28, 0)
+shape = SubResource("BoxShape3D_2icnt")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=345618163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0.34)
+shape = SubResource("BoxShape3D_xcra4")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=1518586102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, -0.34)
+shape = SubResource("BoxShape3D_1pkru")

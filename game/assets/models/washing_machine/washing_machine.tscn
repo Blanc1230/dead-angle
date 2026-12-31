@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/washing_machine/washing_machine.res" id="1_uqdh6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m3xx4"]
+size = Vector3(0.6, 0.87, 0.6)
+
+[node name="washing_machine" type="Node3D" unique_id=2076193092]
+metadata/size = Vector3(0.6, 0.87, 0.625)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "ward17", "any")
+metadata/tris = 2178
+metadata/gi = "static"
+metadata/description = "Front-loading washing machine, glass porthole, laundry inside"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=206641710]
+mesh = ExtResource("1_uqdh6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2021115409]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1592381375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0)
+shape = SubResource("BoxShape3D_m3xx4")

@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_utility_cabinet/ph_utility_cabinet.res" id="1_ip2nq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_afulc"]
+size = Vector3(0.5200003, 1.1203334, 0.43199998)
+
+[node name="ph_utility_cabinet" type="Node3D" unique_id=1847686288]
+metadata/size = Vector3(0.5200003, 1.1203334, 0.43199998)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "residence")
+metadata/tris = 4404
+metadata/gi = "static"
+metadata/description = "1.1 m power cabinet"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1646037396]
+mesh = ExtResource("1_ip2nq")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=767570450]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=479681300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5601667, 0)
+shape = SubResource("BoxShape3D_afulc")

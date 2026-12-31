@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/weapons/lode9/lode9_world.res" id="1_vlog4"]
+[ext_resource type="ArrayMesh" path="res://assets/weapons/lode9/lode9_world_magazine.res" id="2_bitkp"]
+
+[node name="Lode9World" type="Node3D" unique_id=1534430249]
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=1866395196]
+mesh = ExtResource("1_vlog4")
+
+[node name="Magazine" type="MeshInstance3D" parent="." unique_id=492706297]
+mesh = ExtResource("2_bitkp")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=1313111180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.069, -0.16)
+
+[node name="GripL" type="Marker3D" parent="." unique_id=238019418]
+transform = Transform3D(-0.14945552, -0.9265337, -0.3452511, 0.92802745, -0.25194183, 0.27439088, -0.3412156, -0.2793933, 0.89750284, -0.03104, -0.02074, 0.01016)
+
+[node name="GripR" type="Marker3D" parent="." unique_id=2093153600]
+transform = Transform3D(0.16891314, 0.9436295, -0.2846607, -0.9848708, 0.1502496, -0.08634021, -0.03870301, 0.294938, 0.95473224, 0.00791, -0.0125, 0.0329)
+
+[node name="Eject" type="Marker3D" parent="." unique_id=261202311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014, 0.076, -0.042)
+
+[node name="SightLine" type="Marker3D" parent="." unique_id=1702415425]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0924, 0.034)
+
+[node name="MagWell" type="Marker3D" parent="." unique_id=321938271]
+transform = Transform3D(1, 0, 0, 0, 0.95630485, 0.29237172, 0, -0.29237172, 0.95630485, 0, 0, 0)

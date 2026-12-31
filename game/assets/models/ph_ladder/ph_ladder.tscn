@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_ladder/ph_ladder.res" id="1_q1kh2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ti3pl"]
+size = Vector3(0.6615027, 2.134233, 0.098042905)
+
+[node name="ph_ladder" type="Node3D" unique_id=1680313486]
+metadata/size = Vector3(0.6615027, 2.134233, 0.098042905)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "ward17")
+metadata/tris = 3599
+metadata/gi = "static"
+metadata/description = "aluminium ladder section 2.13 m, stands upright, lean it by hand"
+metadata/movable = true
+metadata/mass = 6.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2009948290]
+mesh = ExtResource("1_q1kh2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1522321070]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1882043663]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0671165, 1.8626451e-09)
+shape = SubResource("BoxShape3D_ti3pl")

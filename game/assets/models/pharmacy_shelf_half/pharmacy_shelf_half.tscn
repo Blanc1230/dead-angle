@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pharmacy_shelf_half/pharmacy_shelf_half.res" id="1_e5766"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gih4a"]
+size = Vector3(0.95, 1.968, 0.38)
+
+[node name="pharmacy_shelf_half" type="Node3D" unique_id=923910203]
+metadata/size = Vector3(0.971, 2.05, 0.401)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 12004
+metadata/gi = "static"
+metadata/description = "pharmacy rack, half emptied, gaps and a few cartons knocked over"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=86508314]
+mesh = ExtResource("1_e5766")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=131391916]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=918277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.984, 0)
+shape = SubResource("BoxShape3D_gih4a")

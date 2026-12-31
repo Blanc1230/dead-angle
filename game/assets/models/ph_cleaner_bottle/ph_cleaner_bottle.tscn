@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_cleaner_bottle/ph_cleaner_bottle.res" id="1_acwmy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kgv5t"]
+size = Vector3(0.08835119, 0.29371718, 0.06108372)
+
+[node name="ph_cleaner_bottle" type="Node3D" unique_id=1549074502]
+metadata/size = Vector3(0.08835119, 0.29371718, 0.06108372)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 1200
+metadata/gi = "dynamic"
+metadata/description = "cleaning agent, 0.29 m"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=291118543]
+gi_mode = 2
+mesh = ExtResource("1_acwmy")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1619354605]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=629576334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14685859, 0)
+shape = SubResource("BoxShape3D_kgv5t")

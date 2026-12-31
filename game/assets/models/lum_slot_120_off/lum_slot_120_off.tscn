@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/lum_slot_120_off/lum_slot_120_off.res" id="1_uul26"]
+
+[node name="lum_slot_120_off" type="Node3D" unique_id=1812610427]
+metadata/size = Vector3(1.2, 0.0575, 0.07)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 68
+metadata/gi = "dynamic"
+metadata/description = "Recessed linear slot 1.2 m, switched off"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1730780333]
+gi_mode = 2
+mesh = ExtResource("1_uul26")

@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/archive_shelf_roller/archive_shelf_roller.res" id="1_pv4eo"]
+[ext_resource type="ArrayMesh" path="res://assets/models/archive_shelf_roller/archive_shelf_roller_files.res" id="2_51c13"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_as7qi"]
+size = Vector3(1.03, 2.22, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ksnfk"]
+size = Vector3(0.08, 0.34, 0.34)
+
+[node name="archive_shelf_roller" type="Node3D" unique_id=244497405]
+metadata/size = Vector3(1.08, 2.22, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 20872
+metadata/gi = "static"
+metadata/description = "Mobile archive rack 1.0 x 0.8 x 2.2 m on floor rails, both sides loaded, three-spoke hand wheel on the end panel (at -x)"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2135039921]
+mesh = ExtResource("1_pv4eo")
+
+[node name="Files" type="MeshInstance3D" parent="." unique_id=1921782150]
+gi_mode = 2
+mesh = ExtResource("2_51c13")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2117969375]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=672645286]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.11, 0)
+shape = SubResource("BoxShape3D_as7qi")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1463089036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 1.05, 0)
+shape = SubResource("BoxShape3D_ksnfk")

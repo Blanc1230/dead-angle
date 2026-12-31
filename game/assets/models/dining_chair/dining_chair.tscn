@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/dining_chair/dining_chair.res" id="1_xce7i"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iftkw"]
+size = Vector3(0.46, 0.05, 0.46)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qohw4"]
+size = Vector3(0.46, 0.36, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bjvhf"]
+size = Vector3(0.42, 0.42, 0.42)
+
+[node name="dining_chair" type="Node3D" unique_id=765118403]
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=277205034]
+mesh = ExtResource("1_xce7i")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2015173966]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=203248505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+shape = SubResource("BoxShape3D_iftkw")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1870016737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.655, 0.25)
+shape = SubResource("BoxShape3D_qohw4")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1064850574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, 0)
+shape = SubResource("BoxShape3D_bjvhf")

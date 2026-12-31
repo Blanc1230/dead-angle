@@ -1,0 +1,45 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/coat_stand/coat_stand.res" id="1_6knen"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fkx5s"]
+size = Vector3(0.34, 0.02, 0.34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g3y12"]
+size = Vector3(0.1, 1.75, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7o4br"]
+size = Vector3(0.42, 1, 0.22)
+
+[node name="coat_stand" type="Node3D" unique_id=1231342647]
+metadata/size = Vector3(0.51082444, 1.7927574, 0.431)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "residence", "any")
+metadata/tris = 4576
+metadata/gi = "dynamic"
+metadata/description = "Black coat stand with a raincoat and a scarf"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=349729457]
+gi_mode = 2
+mesh = ExtResource("1_6knen")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1348988472]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1648157224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+shape = SubResource("BoxShape3D_fkx5s")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1308885356]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, 0)
+shape = SubResource("BoxShape3D_g3y12")
+
+[node name="Body_fabric" type="StaticBody3D" parent="." unique_id=160153057]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body_fabric" unique_id=1744305809]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.15, -0.1)
+shape = SubResource("BoxShape3D_7o4br")

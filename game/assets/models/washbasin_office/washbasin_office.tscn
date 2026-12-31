@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/washbasin_office/washbasin_office.res" id="1_tblgs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jwpx7"]
+size = Vector3(0.55, 0.17, 0.44)
+
+[node name="washbasin_office" type="Node3D" unique_id=1689063564]
+metadata/size = Vector3(0.55, 0.53318304, 0.44)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("level38", "ward17", "any")
+metadata/tris = 1436
+metadata/gi = "static"
+metadata/description = "Plain wall-hung ceramic basin 0.55 m with chrome mixer and bottle trap. Origin on the wall at floor level"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=4083540]
+mesh = ExtResource("1_tblgs")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2007772338]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=49559803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.765, -0.22)
+shape = SubResource("BoxShape3D_jwpx7")

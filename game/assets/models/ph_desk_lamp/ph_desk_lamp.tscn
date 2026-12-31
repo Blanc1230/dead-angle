@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_desk_lamp/ph_desk_lamp.res" id="1_q502b"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u2e2t"]
+size = Vector3(0.20197842, 0.22146702, 0.24495304)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l41wu"]
+size = Vector3(0.056027964, 0.8073883, 0.39505512)
+
+[node name="ph_desk_lamp" type="Node3D" unique_id=1564182899]
+metadata/size = Vector3(0.20197842, 0.89265954, 0.61387306)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 6000
+metadata/gi = "dynamic"
+metadata/description = "articulated desk lamp, black"
+metadata/movable = true
+metadata/mass = 1.6
+metadata/lamp_surface = 1
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1421388930]
+gi_mode = 2
+mesh = ExtResource("1_q502b")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=432328909]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1198243827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78192604, 0.18446001)
+shape = SubResource("BoxShape3D_u2e2t")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=669860402]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017342962, 0.40369415, -0.109408975)
+shape = SubResource("BoxShape3D_l41wu")

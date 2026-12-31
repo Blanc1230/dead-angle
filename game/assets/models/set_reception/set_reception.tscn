@@ -1,0 +1,143 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/reception_desk/reception_desk.tscn" id="1_jff5d"]
+[ext_resource type="PackedScene" path="res://assets/models/monitor_27_h/monitor_27_h.tscn" id="2_c3lv3"]
+[ext_resource type="PackedScene" path="res://assets/models/keyboard/keyboard.tscn" id="3_ivemk"]
+[ext_resource type="PackedScene" path="res://assets/models/mouse/mouse.tscn" id="4_dvmkj"]
+[ext_resource type="PackedScene" path="res://assets/models/task_chair/task_chair.tscn" id="5_un823"]
+[ext_resource type="PackedScene" path="res://assets/models/monitor_27_d/monitor_27_d.tscn" id="6_guke4"]
+[ext_resource type="PackedScene" path="res://assets/models/telephone_desk/telephone_desk.tscn" id="7_cgcsj"]
+[ext_resource type="PackedScene" path="res://assets/models/vase_tall/vase_tall.tscn" id="8_0aapb"]
+
+[node name="set_reception" type="Node3D" unique_id=1949351068]
+metadata/size = Vector3(3.6, 2.2708786, 1.6736513)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 41526
+metadata/gi = "static"
+metadata/description = "Marble reception with two workplaces, visitors' sofa group not included"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="reception_desk" type="Node3D" parent="." unique_id=1181548717 instance=ExtResource("1_jff5d")]
+metadata/size = Vector3(3.6, 1.14, 0.8)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 944
+metadata/gi = "static"
+metadata/description = "Reception desk 3.6 m: folded white marble front, walnut inner counter, light line at the plinth. Front = visitors; staff side is open"
+metadata/source = "office"
+
+[node name="monitor_27_h" type="Node3D" parent="." unique_id=1992652768 instance=ExtResource("2_c3lv3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.7, 0.752, -0.02)
+metadata/size = Vector3(0.614, 0.5175542, 0.19)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 582
+metadata/gi = "dynamic"
+metadata/description = "27-inch monitor on a stand, login screen, locked"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 5.0
+
+[node name="keyboard" type="Node3D" parent="." unique_id=81899119 instance=ExtResource("3_ivemk")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.7, 0.752, 0.22)
+metadata/size = Vector3(0.4402708, 0.023583613, 0.13213612)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 4700
+metadata/gi = "dynamic"
+metadata/description = "Full-size keyboard with legends. Front = the user's side"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="mouse" type="Node3D" parent="." unique_id=513654914 instance=ExtResource("4_dvmkj")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.4, 0.752, 0.22)
+metadata/size = Vector3(0.062, 0.03888783, 0.1075)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 752
+metadata/gi = "dynamic"
+metadata/description = "Black wireless mouse"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="task_chair" type="Node3D" parent="." unique_id=271744219 instance=ExtResource("5_un823")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, -0.735, 0, 0.72)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 10580
+metadata/gi = "dynamic"
+metadata/description = "Mesh-back task chair: five-star aluminium base, twin casters, upholstered seat, lumbar pad, arms. HERO"
+metadata/source = "office"
+
+[node name="monitor_27_d" type="Node3D" parent="." unique_id=1180163691 instance=ExtResource("6_guke4")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.7, 0.752, -0.02)
+metadata/size = Vector3(0.614, 0.5175542, 0.19)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 582
+metadata/gi = "dynamic"
+metadata/description = "27-inch monitor on a stand, mail"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 5.0
+
+[node name="keyboard2" type="Node3D" parent="." unique_id=1312817461 instance=ExtResource("3_ivemk")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.7, 0.752, 0.22)
+metadata/size = Vector3(0.4402708, 0.023583613, 0.13213612)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 4700
+metadata/gi = "dynamic"
+metadata/description = "Full-size keyboard with legends. Front = the user's side"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.5
+
+[node name="mouse2" type="Node3D" parent="." unique_id=299923669 instance=ExtResource("4_dvmkj")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1, 0.752, 0.22)
+metadata/size = Vector3(0.062, 0.03888783, 0.1075)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 752
+metadata/gi = "dynamic"
+metadata/description = "Black wireless mouse"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="task_chair2" type="Node3D" parent="." unique_id=426706467 instance=ExtResource("5_un823")]
+transform = Transform3D(0.8660254, 0, -0.5, 0, 1, 0, 0.5, 0, 0.8660254, 0.735, 0, 0.72)
+metadata/size = Vector3(0.7, 1.16, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 10580
+metadata/gi = "dynamic"
+metadata/description = "Mesh-back task chair: five-star aluminium base, twin casters, upholstered seat, lumbar pad, arms. HERO"
+metadata/source = "office"
+
+[node name="telephone_desk" type="Node3D" parent="." unique_id=712091175 instance=ExtResource("7_cgcsj")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.12, 0.752, 0.1)
+metadata/size = Vector3(0.21297391, 0.09292111, 0.2668314)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2174
+metadata/gi = "dynamic"
+metadata/description = "Cordless-free black desk telephone with coiled cord, receiver on the hook"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="vase_tall" type="Node3D" parent="." unique_id=493141191 instance=ExtResource("8_0aapb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 1.14, -0.2)
+metadata/size = Vector3(0.40239078, 1.1308786, 0.45043257)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 5180
+metadata/gi = "dynamic"
+metadata/description = "Tall matt black vase with three bare branches"
+metadata/source = "villa"

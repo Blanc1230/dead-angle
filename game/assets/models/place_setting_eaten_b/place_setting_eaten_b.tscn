@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/place_setting_eaten_b/place_setting_eaten_b.res" id="1_nfes4"]
+
+[node name="place_setting_eaten_b" type="Node3D" unique_id=446206113]
+metadata/size = Vector3(0.5469218, 0.215, 0.42562562)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 4208
+metadata/gi = "dynamic"
+metadata/description = "Second half-eaten setting, knife fallen aside"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1499872178]
+gi_mode = 2
+mesh = ExtResource("1_nfes4")

@@ -1,0 +1,65 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/access_gates/access_gates.res" id="1_jsrn2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/access_gates/access_gates_glass.res" id="2_h25pe"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dhkkg"]
+size = Vector3(0.14, 0.97, 1.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3gbd7"]
+size = Vector3(0.14, 0.97, 1.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lm2r2"]
+size = Vector3(0.14, 0.97, 1.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6cdya"]
+size = Vector3(0.58, 0.72, 0.02)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vj05k"]
+size = Vector3(0.58, 0.72, 0.02)
+
+[node name="access_gates" type="Node3D" unique_id=1705626813]
+metadata/size = Vector3(1.723, 0.9775, 1.402)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 1860
+metadata/gi = "static"
+metadata/description = "Speed gate lane set: three slim steel pedestals with glass wings, two 0.65 m passages. Status lights: left green, right red"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1227771720]
+mesh = ExtResource("1_jsrn2")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=1210055306]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("2_h25pe")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1010506966]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1225003548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.79, 0.485, 0)
+shape = SubResource("BoxShape3D_dhkkg")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=193020764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.485, 0)
+shape = SubResource("BoxShape3D_3gbd7")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1104058341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79, 0.485, 0)
+shape = SubResource("BoxShape3D_lm2r2")
+
+[node name="Body_glass" type="StaticBody3D" parent="." unique_id=1846708948]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body_glass" unique_id=1324701895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.395, 0.56, 0)
+shape = SubResource("BoxShape3D_6cdya")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body_glass" unique_id=229392656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.395, 0.56, 0)
+shape = SubResource("BoxShape3D_vj05k")

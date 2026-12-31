@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linen_n.webp" id="1_8akhl"]
+
+[resource]
+resource_name = "coat_wet"
+vertex_color_use_as_albedo = true
+roughness = 0.42
+normal_enabled = true
+normal_scale = 0.6
+normal_texture = ExtResource("1_8akhl")
+uv1_scale = Vector3(4, 4, 1)
+texture_filter = 5

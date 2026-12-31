@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/rug_wool_large/rug_wool_large.res" id="1_1uvsp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t88yu"]
+size = Vector3(4.2, 0.012, 2.9)
+
+[node name="rug_wool_large" type="Node3D" unique_id=828906571]
+metadata/size = Vector3(4.2051024, 0.014053983, 2.904448)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2640
+metadata/gi = "static"
+metadata/description = "The same wool rug, 4.2 x 2.9 m"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=328945888]
+mesh = ExtResource("1_1uvsp")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=990312108]
+collision_mask = 0
+metadata/surface = &"carpet"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=678007418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 0)
+shape = SubResource("BoxShape3D_t88yu")

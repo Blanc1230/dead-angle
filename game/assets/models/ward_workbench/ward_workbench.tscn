@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ward_workbench/ward_workbench.res" id="1_mcbx1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_04fwd"]
+size = Vector3(1.6, 0.06, 0.65)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sb08x"]
+size = Vector3(1.6, 0.2, 0.55)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bb6iq"]
+size = Vector3(1.6, 0.78, 0.03)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gr0xa"]
+size = Vector3(0.44, 0.42, 0.57)
+
+[node name="ward_workbench" type="Node3D" unique_id=1873974967]
+metadata/size = Vector3(1.6, 1.655, 0.787)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 8228
+metadata/gi = "static"
+metadata/description = "maintenance workbench with vice, drawers, pegboard and tools"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=488598065]
+mesh = ExtResource("1_mcbx1")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1817066958]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=291630424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0.051035)
+shape = SubResource("BoxShape3D_04fwd")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1141321581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24, 0.051035)
+shape = SubResource("BoxShape3D_sb08x")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1292996686]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.28, 0.364035)
+shape = SubResource("BoxShape3D_bb6iq")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1752211427]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1467011389]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.63, 0.051035)
+shape = SubResource("BoxShape3D_gr0xa")

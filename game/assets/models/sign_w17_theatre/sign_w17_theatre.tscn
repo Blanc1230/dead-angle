@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_w17_theatre/sign_w17_theatre.res" id="1_1ut2c"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yn403"]
+size = Vector3(1.412, 0.64599997, 0.031197693)
+
+[node name="sign_w17_theatre" type="Node3D" unique_id=2120321609]
+metadata/size = Vector3(1.412, 0.646, 0.031)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 688
+metadata/gi = "dynamic"
+metadata/description = "operating theatre header, double sided, hangs 0.42 m below the ceiling"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=313946968]
+gi_mode = 2
+mesh = ExtResource("1_1ut2c")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1002997429]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1237220016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.323, 0)
+shape = SubResource("BoxShape3D_yn403")

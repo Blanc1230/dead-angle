@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_vase_white_handle/ph_vase_white_handle.res" id="1_0dp4e"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_un1v0"]
+size = Vector3(0.18129, 0.34194374, 0.18128286)
+
+[node name="ph_vase_white_handle" type="Node3D" unique_id=1727211526]
+metadata/size = Vector3(0.18129, 0.34194374, 0.18128286)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 2400
+metadata/gi = "dynamic"
+metadata/description = "round vase with handle"
+metadata/movable = true
+metadata/mass = 1.3
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1248500299]
+gi_mode = 2
+mesh = ExtResource("1_0dp4e")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=414751039]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1952828014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17097187, 0)
+shape = SubResource("BoxShape3D_un1v0")

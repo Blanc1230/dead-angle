@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/roller_blind_half/roller_blind_half.res" id="1_yrvdt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r333h"]
+size = Vector3(1.45, 1.3, 0.02)
+
+[node name="roller_blind_half" type="Node3D" unique_id=1624529648]
+metadata/size = Vector3(1.5, 1.6000025, 0.07)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 480
+metadata/gi = "dynamic"
+metadata/description = "Grey roller blind 1.5 m wide, pulled half down (1.3 m)"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=134009059]
+gi_mode = 2
+mesh = ExtResource("1_yrvdt")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=509524903]
+collision_layer = 512
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2033230484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.7, -0.02)
+shape = SubResource("BoxShape3D_r333h")

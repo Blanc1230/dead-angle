@@ -1,0 +1,92 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/high_table/high_table.tscn" id="1_sptx1"]
+[ext_resource type="PackedScene" path="res://assets/models/bar_stool/bar_stool.tscn" id="2_isdq3"]
+[ext_resource type="PackedScene" path="res://assets/models/paper_cup_lid/paper_cup_lid.tscn" id="3_qv1xs"]
+[ext_resource type="PackedScene" path="res://assets/models/mug_red/mug_red.tscn" id="4_dipmb"]
+[ext_resource type="PackedScene" path="res://assets/models/laptop_sleep/laptop_sleep.tscn" id="5_jy56v"]
+
+[node name="set_high_table" type="Node3D" unique_id=396782163]
+metadata/size = Vector3(1.8, 1.2747333, 1.7344459)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 10748
+metadata/gi = "static"
+metadata/description = "Standing table with three stools, cups and a laptop left open"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="high_table" type="Node3D" parent="." unique_id=445181701 instance=ExtResource("1_sptx1")]
+metadata/size = Vector3(1.8, 1.0498469, 0.7)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 372
+metadata/gi = "static"
+metadata/description = "Standing-height table 1.8 x 0.7 x 1.05 m, oak top, black frame"
+metadata/source = "office"
+
+[node name="bar_stool" type="Node3D" parent="." unique_id=746195225 instance=ExtResource("2_isdq3")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.5, 0, -0.55)
+metadata/size = Vector3(0.41872573, 0.85434777, 0.44136286)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2748
+metadata/gi = "static"
+metadata/description = "Counter stool 0.66 m, black steel, cognac leather seat with low back"
+metadata/source = "villa"
+
+[node name="bar_stool2" type="Node3D" parent="." unique_id=901913456 instance=ExtResource("2_isdq3")]
+transform = Transform3D(-0.9396926, 0, -0.34202015, 0, 1, 0, 0.34202015, 0, -0.9396926, 0.35, 0, -0.62)
+metadata/size = Vector3(0.41872573, 0.85434777, 0.44136286)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2748
+metadata/gi = "static"
+metadata/description = "Counter stool 0.66 m, black steel, cognac leather seat with low back"
+metadata/source = "villa"
+
+[node name="bar_stool3" type="Node3D" parent="." unique_id=240210906 instance=ExtResource("2_isdq3")]
+transform = Transform3D(0.9848077, 0, -0.17364818, 0, 1, 0, 0.17364818, 0, 0.9848077, 0.1, 0, 0.56)
+metadata/size = Vector3(0.41872573, 0.85434777, 0.44136286)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2748
+metadata/gi = "static"
+metadata/description = "Counter stool 0.66 m, black steel, cognac leather seat with low back"
+metadata/source = "villa"
+
+[node name="paper_cup_lid" type="Node3D" parent="." unique_id=1164424139 instance=ExtResource("3_qv1xs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4, 1.05, -0.1)
+metadata/size = Vector3(0.087, 0.117, 0.08636567)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 754
+metadata/gi = "dynamic"
+metadata/description = "Takeaway coffee cup with lid"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="mug_red" type="Node3D" parent="." unique_id=1000162650 instance=ExtResource("4_dipmb")]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 0.3, 1.05, 0.08)
+metadata/size = Vector3(0.11786768, 0.095, 0.082)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 900
+metadata/gi = "dynamic"
+metadata/description = "Rust-red mug"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.35
+
+[node name="laptop_sleep" type="Node3D" parent="." unique_id=1567409888 instance=ExtResource("5_jy56v")]
+transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, 0.05, 1.05, -0.12)
+metadata/size = Vector3(0.32500002, 0.22488637, 0.26339594)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence", "ward17")
+metadata/tris = 478
+metadata/gi = "dynamic"
+metadata/description = "Open laptop, asleep"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5

@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_office_chair/ph_office_chair.res" id="1_nki7a"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bqrvw"]
+size = Vector3(0.5539117, 0.6729661, 0.16651922)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oyu7x"]
+size = Vector3(0.8955495, 0.17826942, 0.8021203)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mf731"]
+size = Vector3(0.63422906, 0.40730372, 0.58452713)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jkb8y"]
+size = Vector3(0.0852531, 0.38876417, 0.51763535)
+
+[node name="ph_office_chair" type="Node3D" unique_id=1609503776]
+metadata/size = Vector3(0.8955495, 1.0964829, 0.8628845)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "ward17")
+metadata/tris = 3722
+metadata/gi = "static"
+metadata/description = "ergonomic task chair on castors, charcoal fabric"
+metadata/movable = true
+metadata/mass = 14.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=266654509]
+mesh = ExtResource("1_nki7a")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=253956851]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1239650714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001459837, 0.7599998, 0.1667563)
+shape = SubResource("BoxShape3D_bqrvw")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1909814858]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08913471, -0.030382097)
+shape = SubResource("BoxShape3D_oyu7x")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=2009862569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001459837, 0.5645361, -0.066778064)
+shape = SubResource("BoxShape3D_mf731")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=989812647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0033408068, 0.19438209, 0.17262457)
+shape = SubResource("BoxShape3D_jkb8y")

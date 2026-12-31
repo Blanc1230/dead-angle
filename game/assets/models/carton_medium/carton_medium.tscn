@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/carton_medium/carton_medium.res" id="1_vw5ld"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mcegn"]
+size = Vector3(0.454, 0.3233875, 0.35044697)
+
+[node name="carton_medium" type="Node3D" unique_id=580968755]
+metadata/size = Vector3(0.454, 0.3233875, 0.35044697)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 80
+metadata/gi = "dynamic"
+metadata/description = "Taped cardboard box 0.45 m"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 4.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=696990320]
+gi_mode = 2
+mesh = ExtResource("1_vw5ld")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=714706165]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=572761694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16050625, 0.00039803513)
+shape = SubResource("BoxShape3D_mcegn")

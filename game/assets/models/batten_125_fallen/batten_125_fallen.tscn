@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/batten_125_fallen/batten_125_fallen.res" id="1_63lhh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hhr1f"]
+size = Vector3(1.1250529, 0.86415976, 0.21358517)
+
+[node name="batten_125_fallen" type="Node3D" unique_id=1855520269]
+metadata/size = Vector3(1.125, 0.864, 0.214)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17", "level38")
+metadata/tris = 1268
+metadata/gi = "dynamic"
+metadata/description = "batten hanging from its cable at one end, tube missing"
+metadata/light_state = "off"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1127745574]
+gi_mode = 2
+mesh = ExtResource("1_63lhh")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1203539835]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1358135322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.088042, -0.430564, -0.031933)
+shape = SubResource("BoxShape3D_hhr1f")

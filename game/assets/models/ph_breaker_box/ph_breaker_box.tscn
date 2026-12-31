@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_breaker_box/ph_breaker_box.res" id="1_inynr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fgx8d"]
+size = Vector3(0.45681596, 0.5031428, 0.39898506)
+
+[node name="ph_breaker_box" type="Node3D" unique_id=1370803894]
+metadata/size = Vector3(0.46122885, 0.5031428, 0.39898506)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 7977
+metadata/gi = "static"
+metadata/description = "open breaker panel, door ajar"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1263787304]
+mesh = ExtResource("1_inynr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=164946598]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2137892974]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0022064447, 0, -0.19949253)
+shape = SubResource("BoxShape3D_fgx8d")

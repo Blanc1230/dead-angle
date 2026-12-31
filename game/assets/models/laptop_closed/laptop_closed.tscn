@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/laptop_closed/laptop_closed.res" id="1_ml4vr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8fq25"]
+size = Vector3(0.325, 0.0225, 0.225)
+
+[node name="laptop_closed" type="Node3D" unique_id=1716566860]
+metadata/size = Vector3(0.325, 0.0225, 0.225)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence", "ward17")
+metadata/tris = 392
+metadata/gi = "dynamic"
+metadata/description = "Closed laptop"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 1.5
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1492492593]
+gi_mode = 2
+mesh = ExtResource("1_ml4vr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=179783469]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1976861083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01125, 0)
+shape = SubResource("BoxShape3D_8fq25")

@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bed_single_guest/bed_single_guest.res" id="1_di4wk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_co7tf"]
+size = Vector3(1.16, 0.5, 2.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gilj4"]
+size = Vector3(1.3, 0.97, 0.12)
+
+[node name="bed_single_guest" type="Node3D" unique_id=738252828]
+metadata/size = Vector3(1.3, 0.9808586, 2.22)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 6396
+metadata/gi = "static"
+metadata/description = "Guest bed 1.0 x 2.0 m, grey cover, one pillow"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=754502335]
+mesh = ExtResource("1_di4wk")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=987040802]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=864625842]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -0.03)
+shape = SubResource("BoxShape3D_co7tf")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=794685660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.485, 1.08)
+shape = SubResource("BoxShape3D_gilj4")

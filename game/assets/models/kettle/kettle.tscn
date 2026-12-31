@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/kettle/kettle.res" id="1_le05s"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1oupu"]
+size = Vector3(0.17, 0.179, 0.3183429)
+
+[node name="kettle" type="Node3D" unique_id=1184463008]
+metadata/size = Vector3(0.17, 0.179, 0.3183429)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1808
+metadata/gi = "dynamic"
+metadata/description = "Matt black gooseneck kettle on its base"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.2
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1781114586]
+gi_mode = 2
+mesh = ExtResource("1_le05s")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=618956853]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1723742962]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0895, -0.023912206)
+shape = SubResource("BoxShape3D_1oupu")

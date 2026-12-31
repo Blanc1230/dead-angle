@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cutting_board_veg/cutting_board_veg.res" id="1_cept0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a1rb6"]
+size = Vector3(0.44, 0.058573768, 0.3)
+
+[node name="cutting_board_veg" type="Node3D" unique_id=1249622823]
+metadata/size = Vector3(0.44, 0.058573768, 0.3)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2592
+metadata/gi = "dynamic"
+metadata/description = "Cutting board with half-chopped vegetables and a chef's knife"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.2
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1647192085]
+gi_mode = 2
+mesh = ExtResource("1_cept0")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1089865730]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1597023411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.029286884, 0)
+shape = SubResource("BoxShape3D_a1rb6")

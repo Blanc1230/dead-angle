@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/photo_frame_a/photo_frame_a.res" id="1_o07ah"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1c6sx"]
+size = Vector3(0.17, 0.2174795, 0.09970143)
+
+[node name="photo_frame_a" type="Node3D" unique_id=561645270]
+metadata/size = Vector3(0.17, 0.2174795, 0.09970143)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 158
+metadata/gi = "dynamic"
+metadata/description = "Standing framed photograph, coast"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1445810556]
+gi_mode = 2
+mesh = ExtResource("1_o07ah")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1997987816]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1818615793]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.10759624, 0.04331554)
+shape = SubResource("BoxShape3D_1c6sx")

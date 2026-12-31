@@ -1,0 +1,92 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/rug_dark/rug_dark.tscn" id="1_cg37d"]
+[ext_resource type="PackedScene" path="res://assets/models/sofa_waiting_3/sofa_waiting_3.tscn" id="2_ea5ji"]
+[ext_resource type="PackedScene" path="res://assets/models/sofa_waiting_2/sofa_waiting_2.tscn" id="3_jrx6s"]
+[ext_resource type="PackedScene" path="res://assets/models/table_glass_round/table_glass_round.tscn" id="4_25t2h"]
+[ext_resource type="PackedScene" path="res://assets/models/magazines_fan/magazines_fan.tscn" id="5_v56ge"]
+[ext_resource type="PackedScene" path="res://assets/models/paper_cup_lid/paper_cup_lid.tscn" id="6_g0txh"]
+[ext_resource type="PackedScene" path="res://assets/models/planter_round/planter_round.tscn" id="7_o16wr"]
+
+[node name="set_waiting" type="Node3D" unique_id=1236029364]
+metadata/size = Vector3(4.511601, 1.1039448, 2.8956273)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 28808
+metadata/gi = "static"
+metadata/description = "Waiting group: two black sofas, round glass table, magazines, planter"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="rug_dark" type="Node3D" parent="." unique_id=1724413655 instance=ExtResource("1_cg37d")]
+metadata/size = Vector3(2.4031358, 0.060286183, 1.703852)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2640
+metadata/gi = "static"
+metadata/description = "Dark flat-woven rug 2.4 x 1.7 m, one corner turned up"
+metadata/source = "villa"
+
+[node name="sofa_waiting_3" type="Node3D" parent="." unique_id=475625058 instance=ExtResource("2_ea5ji")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.25)
+metadata/size = Vector3(2.483358, 0.77250797, 0.80096114)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 11956
+metadata/gi = "static"
+metadata/description = "Three-seat waiting sofa, black leather on polished legs"
+metadata/source = "office"
+
+[node name="sofa_waiting_2" type="Node3D" parent="." unique_id=652214352 instance=ExtResource("3_jrx6s")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.75, 0, -0.05)
+metadata/size = Vector3(1.7633579, 0.77346915, 0.79848486)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 8828
+metadata/gi = "static"
+metadata/description = "Two-seat waiting sofa, black leather on polished legs"
+metadata/source = "office"
+
+[node name="table_glass_round" type="Node3D" parent="." unique_id=1342873821 instance=ExtResource("4_25t2h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.012, 0)
+metadata/size = Vector3(0.9, 0.398, 0.9)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 1968
+metadata/gi = "static"
+metadata/description = "Low round glass table 0.9 m, black steel ring base"
+metadata/source = "office"
+
+[node name="magazines_fan" type="Node3D" parent="." unique_id=282379987 instance=ExtResource("5_v56ge")]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 0.05, 0.411, 0.03)
+metadata/size = Vector3(0.36324742, 0.0182, 0.35573447)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 342
+metadata/gi = "dynamic"
+metadata/description = "Three magazines fanned out"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="paper_cup_lid" type="Node3D" parent="." unique_id=1164424139 instance=ExtResource("6_g0txh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.411, -0.1)
+metadata/size = Vector3(0.087, 0.117, 0.08636567)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 754
+metadata/gi = "dynamic"
+metadata/description = "Takeaway coffee cup with lid"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="planter_round" type="Node3D" parent="." unique_id=1302451701 instance=ExtResource("7_o16wr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.75, 0, 1.3)
+metadata/size = Vector3(1.1905146, 1.1039448, 1.3198518)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2320
+metadata/gi = "dynamic"
+metadata/description = "Round fibre-concrete planter 0.6 m with a broad-leaf plant, 1.3 m tall"
+metadata/source = "villa"

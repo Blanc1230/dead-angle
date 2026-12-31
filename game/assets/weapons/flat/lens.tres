@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "lens"
+albedo_color = Color(0.02, 0.02, 0.03, 1)
+roughness = 0.05
+use_z_clip_scale = true
+z_clip_scale = 0.35

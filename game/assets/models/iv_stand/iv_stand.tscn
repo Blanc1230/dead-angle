@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/iv_stand/iv_stand.res" id="1_3b2qw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3c0rt"]
+size = Vector3(0.05, 1.9, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lf7jt"]
+size = Vector3(0.5, 0.1, 0.5)
+
+[node name="iv_stand" type="Node3D" unique_id=1022275225]
+metadata/size = Vector3(0.61, 1.97, 0.58)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 6014
+metadata/gi = "dynamic"
+metadata/description = "IV stand on five castors with a half-empty infusion bag and line"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1149636461]
+gi_mode = 2
+mesh = ExtResource("1_3b2qw")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=353492954]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=17118707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01021, 0.97, 0.026729)
+shape = SubResource("BoxShape3D_3c0rt")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1374995886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01021, 0.06, 0.026729)
+shape = SubResource("BoxShape3D_lf7jt")

@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/thermostat/thermostat.res" id="1_05r8a"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_o72t6"]
+size = Vector3(0.085, 0.085, 0.0401)
+
+[node name="thermostat" type="Node3D" unique_id=307991933]
+metadata/size = Vector3(0.085, 0.085, 0.04)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 556
+metadata/gi = "dynamic"
+metadata/description = "round-dial wall thermostat"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=736008474]
+gi_mode = 2
+mesh = ExtResource("1_05r8a")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=805964815]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1680947187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.02005)
+shape = SubResource("BoxShape3D_o72t6")

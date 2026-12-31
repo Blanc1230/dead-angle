@@ -1,0 +1,16 @@
+[gd_resource type="ORMMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_ph/mounted_fluorescent_lights_glass_c.jpg" id="1"]
+[ext_resource type="Texture2D" path="res://assets/models/_ph/mounted_fluorescent_lights_glass_orm.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/models/_ph/mounted_fluorescent_lights_glass_n.jpg" id="3"]
+
+[resource]
+resource_name = "ph_mounted_fluorescent_lights_glass"
+albedo_texture = ExtResource("1")
+orm_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+emission_enabled = true
+emission = Color(0.9, 0.97, 1, 1)
+emission_energy_multiplier = 3.0
+metadata/surface = &"metal"

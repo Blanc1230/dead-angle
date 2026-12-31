@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/vent_grille_wall_60x30/vent_grille_wall_60x30.res" id="1_hfbgn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g1e85"]
+size = Vector3(0.6, 0.29999998, 0.014541872)
+
+[node name="vent_grille_wall_60x30" type="Node3D" unique_id=1998270535]
+metadata/size = Vector3(0.6, 0.3, 0.015)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 1156
+metadata/gi = "dynamic"
+metadata/description = "louvred air grille 0.6 x 0.3 m, painted, dusty"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=569244727]
+gi_mode = 2
+mesh = ExtResource("1_hfbgn")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=131148589]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1094580647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0065)
+shape = SubResource("BoxShape3D_g1e85")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/paper_cup_lid/paper_cup_lid.res" id="1_rox24"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kawm4"]
+size = Vector3(0.087, 0.117, 0.08636567)
+
+[node name="paper_cup_lid" type="Node3D" unique_id=1164424139]
+metadata/size = Vector3(0.087, 0.117, 0.08636567)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 754
+metadata/gi = "dynamic"
+metadata/description = "Takeaway coffee cup with lid"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.1
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=876967949]
+gi_mode = 2
+mesh = ExtResource("1_rox24")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1445876467]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=136548964]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0585, 0)
+shape = SubResource("BoxShape3D_kawm4")

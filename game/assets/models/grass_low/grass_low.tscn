@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/grass_low/grass_low.res" id="1_jvob1"]
+
+[node name="grass_low" type="Node3D" unique_id=1708450720]
+metadata/size = Vector3(0.65435725, 0.30820796, 0.77266514)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 208
+metadata/gi = "dynamic"
+metadata/description = "Low sedge patch 0.6 m wide, wind"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1272706795]
+gi_mode = 2
+mesh = ExtResource("1_jvob1")

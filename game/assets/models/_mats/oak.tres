@@ -1,0 +1,68 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_grid.gdshader" id="1_kllre"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_anqvt"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_o645m"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_733x1"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/oak_c.webp" id="5_pnac7"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/oak_n.webp" id="6_flwli"]
+
+[resource]
+resource_name = "oak"
+render_priority = 0
+shader = ExtResource("1_kllre")
+shader_parameter/tex_c = ExtResource("5_pnac7")
+shader_parameter/tex_n = ExtResource("6_flwli")
+shader_parameter/mask_macro = ExtResource("3_o645m")
+shader_parameter/mask_wear = ExtResource("4_733x1")
+shader_parameter/mask_detail = ExtResource("2_anqvt")
+shader_parameter/tile = Vector2(1.5, 1.8)
+shader_parameter/tint = Color(0.93, 0.88, 0.82, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = null
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = 0.02
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/turn = null
+shader_parameter/cell = Vector2(1.6, 1.8)
+shader_parameter/cell_origin = null
+shader_parameter/stagger = null
+shader_parameter/joint = 0.0
+shader_parameter/joint_color = null
+shader_parameter/joint_rough = null
+shader_parameter/joint_depth = null
+shader_parameter/joint_metal = null
+shader_parameter/bevel = null
+shader_parameter/cell_tone = 0.05
+shader_parameter/cell_rough = null
+shader_parameter/cell_tilt = null
+shader_parameter/cell_turn = null
+shader_parameter/cell_shuffle = null
+shader_parameter/anisotropy = null
+shader_parameter/cell_step = null
+shader_parameter/cell_warp = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.05
+shader_parameter/macro_rough = null
+shader_parameter/macro_tint = null
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = null
+shader_parameter/detail_tone = null
+shader_parameter/grime = null
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.1
+shader_parameter/dust_color = null
+shader_parameter/hands = 0.0
+shader_parameter/streaks = null
+shader_parameter/scratches = null
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+shader_parameter/tie_grid = null
+shader_parameter/tie_radius = null
+metadata/surface = &"wood"

@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_pen_cup/ph_pen_cup.res" id="1_1v3ty"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hjneh"]
+size = Vector3(0.08366206, 0.17241067, 0.08366207)
+
+[node name="ph_pen_cup" type="Node3D" unique_id=803007920]
+metadata/size = Vector3(0.08366206, 0.19208762, 0.08366207)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "ward17", "residence")
+metadata/tris = 2893
+metadata/gi = "dynamic"
+metadata/description = "steel cup with pens"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=146952769]
+gi_mode = 2
+mesh = ExtResource("1_1v3ty")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=641394697]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1519094268]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8626451e-09, 0.08620533, 0)
+shape = SubResource("BoxShape3D_hjneh")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/espresso_cup/espresso_cup.res" id="1_htcxo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kvqrh"]
+size = Vector3(0.14588296, 0.058, 0.12831853)
+
+[node name="espresso_cup" type="Node3D" unique_id=1304016196]
+metadata/size = Vector3(0.14588296, 0.058, 0.12831853)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1892
+metadata/gi = "dynamic"
+metadata/description = "Espresso cup on a saucer, half drunk"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.25
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=839118485]
+gi_mode = 2
+mesh = ExtResource("1_htcxo")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=481877311]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2085854179]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.012941484, 0.029, -0.0041592703)
+shape = SubResource("BoxShape3D_kvqrh")

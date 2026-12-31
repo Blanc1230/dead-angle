@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_exit_ceiling_right_lit/sign_exit_ceiling_right_lit.res" id="1_ffw80"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2akr5"]
+size = Vector3(0.44, 0.26, 0.05)
+
+[node name="sign_exit_ceiling_right_lit" type="Node3D" unique_id=990921662]
+metadata/size = Vector3(0.44, 0.26, 0.05)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 520
+metadata/gi = "dynamic"
+metadata/description = "emergency exit sign, lit, double sided on a ceiling stem"
+metadata/Light = {
+"color": "#59c795",
+"kind": "omni",
+"lumens": 40.0,
+"range": 2.8
+}
+metadata/light_state = "on"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=873290865]
+gi_mode = 2
+mesh = ExtResource("1_ffw80")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2143379760]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1089410523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13, 0)
+shape = SubResource("BoxShape3D_2akr5")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1201474068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.32, 0)
+gizmo_extents = 0.05
+metadata/light = {
+"color": "#59c795",
+"kind": "omni",
+"lumens": 40.0,
+"range": 2.8
+}

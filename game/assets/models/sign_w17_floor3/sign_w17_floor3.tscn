@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_w17_floor3/sign_w17_floor3.res" id="1_u4dx8"]
+
+[node name="sign_w17_floor3" type="Node3D" unique_id=81676474]
+metadata/size = Vector3(0.4, 0.4, 0)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 2
+metadata/gi = "dynamic"
+metadata/description = "painted floor number"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1619476491]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("1_u4dx8")

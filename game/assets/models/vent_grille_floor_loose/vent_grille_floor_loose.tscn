@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/vent_grille_floor_loose/vent_grille_floor_loose.res" id="1_4f76r"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7vhas"]
+size = Vector3(0.6, 0.014541883, 0.29999998)
+
+[node name="vent_grille_floor_loose" type="Node3D" unique_id=1618455017]
+metadata/size = Vector3(0.6, 0.015, 0.3)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 1156
+metadata/gi = "dynamic"
+metadata/description = "grille fallen off the wall, lying on the floor"
+metadata/movable = true
+metadata/mass = 1.2
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1698909802]
+gi_mode = 2
+mesh = ExtResource("1_4f76r")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1360211541]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1541730662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.007271, 0)
+shape = SubResource("BoxShape3D_7vhas")

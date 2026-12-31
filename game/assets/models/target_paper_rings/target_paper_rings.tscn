@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/target_paper_rings/target_paper_rings.res" id="1_qo2ou"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ll8b2"]
+size = Vector3(0.5, 0.04, 0.34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_76j1h"]
+size = Vector3(0.03, 1.6, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cgmgq"]
+size = Vector3(0.03, 1.6, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_eaqya"]
+size = Vector3(0.46, 0.46, 0.05)
+
+[node name="target_paper_rings" type="Node3D" unique_id=1859674281]
+metadata/size = Vector3(0.5, 1.674, 0.34)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("training")
+metadata/tris = 1234
+metadata/gi = "dynamic"
+metadata/description = "ring target on a stand"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1930297729]
+gi_mode = 2
+mesh = ExtResource("1_qo2ou")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=313900686]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=618543569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+shape = SubResource("BoxShape3D_ll8b2")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1244010142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.82, 0)
+shape = SubResource("BoxShape3D_76j1h")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1408759353]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.82, 0)
+shape = SubResource("BoxShape3D_cgmgq")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1197145552]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1951978710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.43, -0.01)
+shape = SubResource("BoxShape3D_eaqya")

@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ceiling_open_60/ceiling_open_60.res" id="1_6fhdw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4uo21"]
+size = Vector3(0.68700004, 0.9725984, 0.624)
+
+[node name="ceiling_open_60" type="Node3D" unique_id=1706893539]
+metadata/size = Vector3(0.687, 0.973, 0.624)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 1508
+metadata/gi = "static"
+metadata/description = "one missing 0.6 m tile with wires hanging down"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1295472496]
+mesh = ExtResource("1_6fhdw")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1960991821]
+collision_mask = 0
+metadata/surface = &"plaster"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1420594120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0315, -0.174299, 0)
+shape = SubResource("BoxShape3D_4uo21")

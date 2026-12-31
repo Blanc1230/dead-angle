@@ -1,0 +1,34 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_surface.gdshader" id="1_r3p08"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/m_peel.png" id="2_mw2v6"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/n_peel.png" id="3_xomrr"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="4_pxs2x"]
+
+[resource]
+resource_name = "chrome"
+render_priority = 0
+shader = ExtResource("1_r3p08")
+shader_parameter/grunge = ExtResource("4_pxs2x")
+shader_parameter/detail_normal = ExtResource("3_xomrr")
+shader_parameter/detail_mod = ExtResource("2_mw2v6")
+shader_parameter/base_color = Color(0.76862746, 0.77254903, 0.7607843, 1)
+shader_parameter/aged_color = Color(0.64705884, 0.63529414, 0.5921569, 1)
+shader_parameter/under_color = Color(0.42745098, 0.2901961, 0.2, 1)
+shader_parameter/rim_color = Color(0.42745098, 0.2901961, 0.2, 1)
+shader_parameter/dust_color = null
+shader_parameter/age = 0.4
+shader_parameter/metal = 1.0
+shader_parameter/rough = 0.14
+shader_parameter/rough_var = 0.35
+shader_parameter/detail_scale = 9.0
+shader_parameter/detail_strength = 0.12
+shader_parameter/lum_mod = 0.3
+shader_parameter/chips = -0.12
+shader_parameter/chip_edge = 0.22
+shader_parameter/under_metal = 0.2
+shader_parameter/under_rough = 0.8
+shader_parameter/scratch = 0.45
+shader_parameter/dirt = 0.6
+shader_parameter/dust = 0.12
+shader_parameter/backlight = 0.0

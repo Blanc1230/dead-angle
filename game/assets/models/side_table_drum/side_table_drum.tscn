@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/side_table_drum/side_table_drum.res" id="1_p4qlx"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j32gy"]
+size = Vector3(0.45, 0.472, 0.45)
+
+[node name="side_table_drum" type="Node3D" unique_id=1608741911]
+metadata/size = Vector3(0.45, 0.472, 0.45)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1244
+metadata/gi = "static"
+metadata/description = "Round walnut drum side table, 0.45 m"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=64852913]
+mesh = ExtResource("1_p4qlx")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=7069841]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=993590661]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.236, 0)
+shape = SubResource("BoxShape3D_j32gy")

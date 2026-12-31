@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/mirror_wide/mirror_wide.res" id="1_j8rs3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0kwp4"]
+size = Vector3(1.4, 0.9, 0.0173)
+
+[node name="mirror_wide" type="Node3D" unique_id=628246066]
+metadata/size = Vector3(1.4, 0.9, 0.0173)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 58
+metadata/gi = "dynamic"
+metadata/description = "Plain wall mirror 1.4 x 0.9 m"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1769508238]
+gi_mode = 2
+mesh = ExtResource("1_j8rs3")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=221026792]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=475294069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.1920929e-08, -0.00765)
+shape = SubResource("BoxShape3D_0kwp4")

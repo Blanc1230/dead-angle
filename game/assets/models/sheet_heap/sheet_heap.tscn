@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sheet_heap/sheet_heap.res" id="1_fdqbh"]
+
+[node name="sheet_heap" type="Node3D" unique_id=648530343]
+metadata/size = Vector3(0.967, 0.201, 0.877)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 3276
+metadata/gi = "dynamic"
+metadata/description = "bed sheet dropped on the floor"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1237230169]
+gi_mode = 2
+mesh = ExtResource("1_fdqbh")

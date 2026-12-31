@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/oxygen_cylinder/oxygen_cylinder.res" id="1_rjthy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_glx7t"]
+size = Vector3(0.21, 1.35, 0.21)
+
+[node name="oxygen_cylinder" type="Node3D" unique_id=1694490526]
+metadata/size = Vector3(0.281, 1.319, 0.248)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 2072
+metadata/gi = "dynamic"
+metadata/description = "large oxygen cylinder 1.35 m with regulator, free-standing"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1170228679]
+gi_mode = 2
+mesh = ExtResource("1_rjthy")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=400304798]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=153488411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034047, 0.67, 0.018394)
+shape = SubResource("BoxShape3D_glx7t")

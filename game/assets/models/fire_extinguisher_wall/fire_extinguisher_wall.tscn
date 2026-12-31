@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fire_extinguisher_wall/fire_extinguisher_wall.res" id="1_t3wx8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hrsqr"]
+size = Vector3(0.17, 0.56, 0.18)
+
+[node name="fire_extinguisher_wall" type="Node3D" unique_id=1033606166]
+metadata/size = Vector3(0.207, 0.575, 0.221)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 2114
+metadata/gi = "dynamic"
+metadata/description = "powder extinguisher on a wall hook with bracket; origin on the wall at the bottle foot"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1761171077]
+gi_mode = 2
+mesh = ExtResource("1_t3wx8")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=148196349]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=238646171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, -0.095)
+shape = SubResource("BoxShape3D_hrsqr")

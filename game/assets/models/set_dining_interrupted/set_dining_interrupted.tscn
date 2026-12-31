@@ -1,0 +1,183 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/dining_table_260/dining_table_260.tscn" id="1_je3yg"]
+[ext_resource type="PackedScene" path="res://assets/models/dining_chair/dining_chair.tscn" id="2_q6rk8"]
+[ext_resource type="PackedScene" path="res://assets/models/place_setting_eaten/place_setting_eaten.tscn" id="3_87hea"]
+[ext_resource type="PackedScene" path="res://assets/models/place_setting_eaten_b/place_setting_eaten_b.tscn" id="4_r77ti"]
+[ext_resource type="PackedScene" path="res://assets/models/place_setting_eaten_c/place_setting_eaten_c.tscn" id="5_jur0f"]
+[ext_resource type="PackedScene" path="res://assets/models/serving_dish/serving_dish.tscn" id="6_jcrh7"]
+[ext_resource type="PackedScene" path="res://assets/models/bread_board/bread_board.tscn" id="7_4sfl2"]
+[ext_resource type="PackedScene" path="res://assets/models/wine_bottle_open/wine_bottle_open.tscn" id="8_4e46s"]
+[ext_resource type="PackedScene" path="res://assets/models/candle_lit/candle_lit.tscn" id="9_m0u0a"]
+[ext_resource type="PackedScene" path="res://assets/models/candle_holder/candle_holder.tscn" id="10_vk582"]
+
+[node name="set_dining_interrupted" type="Node3D" unique_id=527640905]
+metadata/size = Vector3(2.6, 1.0420785, 2.3687925)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 38254
+metadata/gi = "static"
+metadata/description = "Dining table laid for four, dinner broken off: half-eaten plates, wine, candles burning, one chair pushed far back, one glass on its side"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="dining_table_260" type="Node3D" parent="." unique_id=380004243 instance=ExtResource("1_je3yg")]
+metadata/size = Vector3(2.6, 0.742, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1008
+metadata/gi = "static"
+metadata/description = "Walnut dining table 2.6 x 1.0 m, undercut top, two folded black steel legs"
+metadata/source = "villa"
+
+[node name="dining_chair" type="Node3D" parent="." unique_id=765118403 instance=ExtResource("2_q6rk8")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.72, 0, -0.62)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="dining_chair2" type="Node3D" parent="." unique_id=791991765 instance=ExtResource("2_q6rk8")]
+transform = Transform3D(-0.8829476, 0, -0.4694715, 0, 1, 0, 0.4694715, 0, -0.8829476, 0.86, 0, -1.02)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="dining_chair3" type="Node3D" parent="." unique_id=793253990 instance=ExtResource("2_q6rk8")]
+transform = Transform3D(0.9945219, 0, 0.104528464, 0, 1, 0, -0.104528464, 0, 0.9945219, -0.74, 0, 0.6)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="dining_chair4" type="Node3D" parent="." unique_id=698242035 instance=ExtResource("2_q6rk8")]
+transform = Transform3D(0.9975641, 0, -0.06975647, 0, 1, 0, 0.06975647, 0, 0.9975641, 0.72, 0, 0.66)
+metadata/size = Vector3(0.49, 0.79674166, 0.5119362)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 3346
+metadata/gi = "static"
+metadata/description = "Dining chair, walnut frame with curved back rail, wool seat pad"
+metadata/source = "villa"
+
+[node name="place_setting_eaten" type="Node3D" parent="." unique_id=2072768288 instance=ExtResource("3_87hea")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.72, 0.7405, -0.27)
+metadata/size = Vector3(0.5568293, 0.215, 0.401)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 4488
+metadata/gi = "dynamic"
+metadata/description = "Place setting, half-eaten meal, crossed cutlery, wine and water glass, crumpled napkin. Front = the diner's side"
+metadata/source = "villa"
+
+[node name="place_setting_eaten_b" type="Node3D" parent="." unique_id=446206113 instance=ExtResource("4_r77ti")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.72, 0.7405, -0.27)
+metadata/size = Vector3(0.5469218, 0.215, 0.42562562)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 4208
+metadata/gi = "dynamic"
+metadata/description = "Second half-eaten setting, knife fallen aside"
+metadata/source = "villa"
+
+[node name="place_setting_eaten_c" type="Node3D" parent="." unique_id=1531242897 instance=ExtResource("5_jur0f")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.72, 0.7405, 0.27)
+metadata/size = Vector3(0.7333972, 0.10508432, 0.4377217)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 4056
+metadata/gi = "dynamic"
+metadata/description = "Third setting, barely touched, glass overturned"
+metadata/source = "villa"
+
+[node name="place_setting_eaten_b2" type="Node3D" parent="." unique_id=758154405 instance=ExtResource("4_r77ti")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.72, 0.7405, 0.27)
+metadata/size = Vector3(0.5469218, 0.215, 0.42562562)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 4208
+metadata/gi = "dynamic"
+metadata/description = "Second half-eaten setting, knife fallen aside"
+metadata/source = "villa"
+
+[node name="serving_dish" type="Node3D" parent="." unique_id=1951076580 instance=ExtResource("6_jcrh7")]
+transform = Transform3D(0.2756374, 0, 0.9612617, 0, 1, 0, -0.9612617, 0, 0.2756374, 0.06, 0.7405, 0.02)
+metadata/size = Vector3(0.48699296, 0.115814656, 0.254)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2300
+metadata/gi = "dynamic"
+metadata/description = "Serving dish with the rest of a roast and a carving fork"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="bread_board" type="Node3D" parent="." unique_id=376912182 instance=ExtResource("7_4sfl2")]
+transform = Transform3D(0.9702957, 0, 0.2419219, 0, 1, 0, -0.2419219, 0, 0.9702957, -0.18, 0.7405, -0.12)
+metadata/size = Vector3(0.42, 0.09089909, 0.24560685)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1384
+metadata/gi = "dynamic"
+metadata/description = "Bread board with a cut loaf, slices, crumbs and a bread knife"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="wine_bottle_open" type="Node3D" parent="." unique_id=569928974 instance=ExtResource("8_4e46s")]
+transform = Transform3D(0.76604444, 0, 0.6427876, 0, 1, 0, -0.6427876, 0, 0.76604444, 0.34, 0.7405, 0.08)
+metadata/size = Vector3(0.15547684, 0.299, 0.08798744)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 968
+metadata/gi = "dynamic"
+metadata/description = "Opened red wine bottle, cork beside it"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.9
+
+[node name="candle_lit" type="Node3D" parent="." unique_id=554049623 instance=ExtResource("9_m0u0a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36, 0.7405, 0.1)
+metadata/size = Vector3(0.104, 0.29, 0.10343028)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 770
+metadata/gi = "dynamic"
+metadata/description = "The same candle, lit (small light marker)"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.4
+
+[node name="candle_lit2" type="Node3D" parent="." unique_id=1148333923 instance=ExtResource("9_m0u0a")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28, 0.7405, 0.22)
+metadata/size = Vector3(0.104, 0.29, 0.10343028)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 770
+metadata/gi = "dynamic"
+metadata/description = "The same candle, lit (small light marker)"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.4
+
+[node name="candle_holder" type="Node3D" parent="." unique_id=95027700 instance=ExtResource("10_vk582")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0.7405, -0.16)
+metadata/size = Vector3(0.104, 0.25637642, 0.10343028)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 710
+metadata/gi = "dynamic"
+metadata/description = "Black candle holder with a half-burnt candle, unlit"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.4

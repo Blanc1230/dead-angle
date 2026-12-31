@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cardboard_boxes_stack/cardboard_boxes_stack.res" id="1_xdbhu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1akhg"]
+size = Vector3(0.62, 1.1, 0.43)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_v0lc6"]
+size = Vector3(0.46, 0.58, 0.37)
+
+[node name="cardboard_boxes_stack" type="Node3D" unique_id=2048171374]
+metadata/size = Vector3(1.088, 1.105, 0.466)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 5496
+metadata/gi = "static"
+metadata/description = "stack of five cartons, slightly askew, 1.2 m high"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1385592358]
+mesh = ExtResource("1_xdbhu")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=880648870]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1825482947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22961, 0.550106, -0.001375)
+shape = SubResource("BoxShape3D_1akhg")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1748998980]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29039, 0.290106, -0.011375)
+shape = SubResource("BoxShape3D_v0lc6")

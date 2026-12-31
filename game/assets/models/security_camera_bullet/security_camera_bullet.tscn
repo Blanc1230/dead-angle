@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/security_camera_bullet/security_camera_bullet.res" id="1_m6o7a"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t82hm"]
+size = Vector3(0.1187211, 0.18164422, 0.29697937)
+
+[node name="security_camera_bullet" type="Node3D" unique_id=281741307]
+metadata/size = Vector3(0.119, 0.182, 0.297)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1118
+metadata/gi = "dynamic"
+metadata/description = "wall camera on a bracket, housing with sunshield"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=315169253]
+gi_mode = 2
+mesh = ExtResource("1_m6o7a")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2058772259]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2055703741]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004035, 0.052822, -0.146811)
+shape = SubResource("BoxShape3D_t82hm")

@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/candle_holder/candle_holder.res" id="1_dvo2v"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i5mao"]
+size = Vector3(0.104, 0.25637642, 0.10343028)
+
+[node name="candle_holder" type="Node3D" unique_id=95027700]
+metadata/size = Vector3(0.104, 0.25637642, 0.10343028)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 710
+metadata/gi = "dynamic"
+metadata/description = "Black candle holder with a half-burnt candle, unlit"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.4
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=228316027]
+gi_mode = 2
+mesh = ExtResource("1_dvo2v")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=498638314]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=244842640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12818821, 0)
+shape = SubResource("BoxShape3D_i5mao")

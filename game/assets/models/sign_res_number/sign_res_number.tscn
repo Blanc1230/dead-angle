@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/sign_res_number/sign_res_number.res" id="1_n0flw"]
+
+[node name="sign_res_number" type="Node3D" unique_id=1694785084]
+metadata/size = Vector3(0.22, 0.22, 0.006)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 366
+metadata/gi = "dynamic"
+metadata/description = "house number plate"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2430156]
+gi_mode = 2
+mesh = ExtResource("1_n0flw")

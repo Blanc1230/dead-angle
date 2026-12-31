@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/reading_lamp/reading_lamp.res" id="1_oxxue"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dxknn"]
+size = Vector3(0.25, 0.02, 0.25)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_obik5"]
+size = Vector3(0.04, 1.12, 0.04)
+
+[node name="reading_lamp" type="Node3D" unique_id=1648517509]
+metadata/size = Vector3(0.25, 1.3092513, 0.7254942)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1380
+metadata/gi = "dynamic"
+metadata/description = "Reading floor lamp with articulated arm and small spun-metal head, lit"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1051523343]
+gi_mode = 2
+mesh = ExtResource("1_oxxue")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=742149343]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1430996805]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+shape = SubResource("BoxShape3D_dxknn")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1788300173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.56, 0)
+shape = SubResource("BoxShape3D_obik5")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1018664362]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, -0.45)
+gizmo_extents = 0.05
+metadata/light = {
+"angle": 48.0,
+"down": true,
+"kelvin": 2700.0,
+"kind": "spot",
+"lumens": 420.0,
+"range": 4.0
+}

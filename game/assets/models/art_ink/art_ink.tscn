@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/art_ink/art_ink.res" id="1_ujenk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8ta52"]
+size = Vector3(0.9, 1.2, 0.035000052)
+
+[node name="art_ink" type="Node3D" unique_id=1419817161]
+metadata/size = Vector3(0.9, 1.2, 0.035000052)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 110
+metadata/gi = "dynamic"
+metadata/description = "Gestural ink on paper 0.9 x 1.2 m, black frame"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=280404433]
+gi_mode = 2
+mesh = ExtResource("1_ujenk")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1209878179]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1616027424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -7.6494927e-10, -0.0175)
+shape = SubResource("BoxShape3D_8ta52")

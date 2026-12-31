@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_leaflet/l38_leaflet.res" id="1_1d3jd"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_thxmu"]
+size = Vector3(0.14802496, 0.01, 0.21002243)
+
+[node name="l38_leaflet" type="Node3D" unique_id=1979465941]
+metadata/size = Vector3(0.14802496, 0.0058, 0.21002243)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 248
+metadata/gi = "dynamic"
+metadata/description = "fire-drill leaflet, slightly bent, 148 x 210 mm"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=528243159]
+gi_mode = 2
+mesh = ExtResource("1_1d3jd")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1377726196]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1471400305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2477282e-05, 0.0032, -3.7218351e-06)
+shape = SubResource("BoxShape3D_thxmu")

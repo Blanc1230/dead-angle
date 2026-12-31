@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/suitcase_half_packed/suitcase_half_packed.res" id="1_8rpj4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1y3gd"]
+size = Vector3(0.72, 0.14, 1)
+
+[node name="suitcase_half_packed" type="Node3D" unique_id=1310668654]
+metadata/size = Vector3(0.72, 0.15198386, 1.2003593)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 5252
+metadata/gi = "dynamic"
+metadata/description = "Hard-shell suitcase open on the bed or floor, half packed, a shirt hanging out"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2019378000]
+gi_mode = 2
+mesh = ExtResource("1_8rpj4")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1091068531]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1235082227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
+shape = SubResource("BoxShape3D_1y3gd")

@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wall_switch_modern_3/wall_switch_modern_3.res" id="1_cdc3e"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mo1ut"]
+size = Vector3(0.086, 0.086, 0.014457149)
+
+[node name="wall_switch_modern_3" type="Node3D" unique_id=1514887926]
+metadata/size = Vector3(0.086, 0.086, 0.014)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 516
+metadata/gi = "dynamic"
+metadata/description = "flat dark switch, three gangs"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=171874022]
+gi_mode = 2
+mesh = ExtResource("1_cdc3e")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=389528249]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1974893604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.007229)
+shape = SubResource("BoxShape3D_mo1ut")

@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_trash_bag/ph_trash_bag.res" id="1_34rhi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yrtdh"]
+size = Vector3(0.5280701, 0.57467335, 0.46341133)
+
+[node name="ph_trash_bag" type="Node3D" unique_id=1319826446]
+metadata/size = Vector3(0.5280701, 0.57467335, 0.46341133)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 2600
+metadata/gi = "static"
+metadata/description = "full rubbish bag"
+metadata/movable = true
+metadata/mass = 4.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1318657410]
+mesh = ExtResource("1_34rhi")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1803539046]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1949630359]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28733668, 0)
+shape = SubResource("BoxShape3D_yrtdh")

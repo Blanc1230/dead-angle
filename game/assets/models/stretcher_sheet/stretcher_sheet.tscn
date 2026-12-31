@@ -1,0 +1,64 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/stretcher_sheet/stretcher_sheet.res" id="1_yny7f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8cqvd"]
+size = Vector3(0.58, 0.14, 1.95)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0xj30"]
+size = Vector3(0.46, 0.3, 1.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qmblp"]
+size = Vector3(0.1, 0.24, 0.22)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gcltg"]
+size = Vector3(0.1, 0.24, 0.22)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_30dja"]
+size = Vector3(0.1, 0.24, 0.22)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vwf02"]
+size = Vector3(0.1, 0.24, 0.22)
+
+[node name="stretcher_sheet" type="Node3D" unique_id=263085998]
+metadata/size = Vector3(0.723, 1.38, 2.31)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 13076
+metadata/gi = "static"
+metadata/description = "flat stretcher with a creased sheet slipping off one side, one rail down"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1341384181]
+mesh = ExtResource("1_yny7f")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1249498559]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1998458720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02571, 0.804, 0)
+shape = SubResource("BoxShape3D_8cqvd")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=1733450553]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1510748768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02571, 0.424, 0)
+shape = SubResource("BoxShape3D_0xj30")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body2" unique_id=1774434991]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27571, 0.124, 0.74)
+shape = SubResource("BoxShape3D_qmblp")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body2" unique_id=529243881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27571, 0.124, -0.74)
+shape = SubResource("BoxShape3D_gcltg")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body2" unique_id=1221536475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22429, 0.124, 0.74)
+shape = SubResource("BoxShape3D_30dja")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body2" unique_id=1862026126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22429, 0.124, -0.74)
+shape = SubResource("BoxShape3D_vwf02")

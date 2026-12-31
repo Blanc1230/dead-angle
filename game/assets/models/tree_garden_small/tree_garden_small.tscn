@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/tree_garden_small/tree_garden_small.res" id="1_336jk"]
+[ext_resource type="ArrayMesh" path="res://assets/models/tree_garden_small/tree_garden_small_leaves.res" id="2_mu3ha"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c0r8u"]
+size = Vector3(0.14, 1.4, 0.14)
+
+[node name="tree_garden_small" type="Node3D" unique_id=523599815]
+metadata/size = Vector3(2.703005, 2.463685, 1.6458416)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 7592
+metadata/gi = "static"
+metadata/description = "Young tree 2.4 m, single stem"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1256491910]
+mesh = ExtResource("1_336jk")
+
+[node name="Leaves" type="MeshInstance3D" parent="." unique_id=755377314]
+gi_mode = 2
+mesh = ExtResource("2_mu3ha")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1444110197]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=972625493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+shape = SubResource("BoxShape3D_c0r8u")

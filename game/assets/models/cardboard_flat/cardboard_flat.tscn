@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cardboard_flat/cardboard_flat.res" id="1_2p0ic"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hubhd"]
+size = Vector3(0.97, 0.6923205, 0.16828576)
+
+[node name="cardboard_flat" type="Node3D" unique_id=1592426571]
+metadata/size = Vector3(0.97, 0.692, 0.168)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 1404
+metadata/gi = "dynamic"
+metadata/description = "flattened cartons leaning in a bundle; place against a wall"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=558225587]
+gi_mode = 2
+mesh = ExtResource("1_2p0ic")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=726362573]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1428737949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34616, 0)
+shape = SubResource("BoxShape3D_hubhd")

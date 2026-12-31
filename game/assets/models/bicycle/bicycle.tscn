@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bicycle/bicycle.res" id="1_a3ils"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mg825"]
+size = Vector3(0.12, 0.72, 1.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_j41wo"]
+size = Vector3(0.5, 0.3, 0.2)
+
+[node name="bicycle" type="Node3D" unique_id=1866102902]
+metadata/size = Vector3(0.5651086, 0.9968973, 1.748)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 7558
+metadata/gi = "dynamic"
+metadata/description = "City bicycle, matt black frame, leather saddle, leaning slightly on its stand"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1192030682]
+gi_mode = 2
+mesh = ExtResource("1_a3ils")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1163837541]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=869444617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03, 0.36, -0.02)
+shape = SubResource("BoxShape3D_mg825")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1935747203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08, 0.87, -0.33)
+shape = SubResource("BoxShape3D_j41wo")

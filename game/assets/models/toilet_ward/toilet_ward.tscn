@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/toilet_ward/toilet_ward.res" id="1_vuauu"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pr43b"]
+size = Vector3(0.38, 0.42, 0.48)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3srwk"]
+size = Vector3(0.38, 0.4, 0.18)
+
+[node name="toilet_ward" type="Node3D" unique_id=1461343104]
+metadata/size = Vector3(0.79, 0.887, 0.673)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 3240
+metadata/gi = "static"
+metadata/description = "floor-standing toilet with plastic seat, cistern and grab rail"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1173265998]
+mesh = ExtResource("1_vuauu")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1853225560]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=526294274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21, -0.05125)
+shape = SubResource("BoxShape3D_pr43b")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1847411208]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.58, 0.24875)
+shape = SubResource("BoxShape3D_3srwk")

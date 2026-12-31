@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_duct_single_01/ph_duct_single_01.res" id="1_gg04g"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ek7e5"]
+size = Vector3(0.6630609, 0.51225895, 0.60000074)
+
+[node name="ph_duct_single_01" type="Node3D" unique_id=579333281]
+metadata/size = Vector3(0.6630609, 0.51225895, 0.60000074)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "ward17")
+metadata/tris = 1199
+metadata/gi = "static"
+metadata/description = "rectangular air duct, 0.6 m, 0.66 x 0.51 flange"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1312740161]
+mesh = ExtResource("1_gg04g")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1932568406]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1999342072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.1920929e-07, -0.25612947, 0)
+shape = SubResource("BoxShape3D_ek7e5")

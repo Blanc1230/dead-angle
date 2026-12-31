@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/place_setting_eaten_c/place_setting_eaten_c.res" id="1_glsiy"]
+
+[node name="place_setting_eaten_c" type="Node3D" unique_id=1531242897]
+metadata/size = Vector3(0.7333972, 0.10508432, 0.4377217)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 4056
+metadata/gi = "dynamic"
+metadata/description = "Third setting, barely touched, glass overturned"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=604943115]
+gi_mode = 2
+mesh = ExtResource("1_glsiy")

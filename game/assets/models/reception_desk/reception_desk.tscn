@@ -1,0 +1,65 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/reception_desk/reception_desk.res" id="1_rou3f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cem1j"]
+size = Vector3(3.6, 1.14, 0.1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5s35l"]
+size = Vector3(3.6, 0.05, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3oxt4"]
+size = Vector3(3.6, 0.06, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ear0l"]
+size = Vector3(0.08, 1.1, 0.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7tqsr"]
+size = Vector3(0.08, 1.1, 0.8)
+
+[node name="reception_desk" type="Node3D" unique_id=1181548717]
+metadata/size = Vector3(3.6, 1.14, 0.8)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 944
+metadata/gi = "static"
+metadata/description = "Reception desk 3.6 m: folded white marble front, walnut inner counter, light line at the plinth. Front = visitors; staff side is open"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=651297726]
+mesh = ExtResource("1_rou3f")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1983709279]
+collision_mask = 0
+metadata/surface = &"stone"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1798045405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57, -0.34)
+shape = SubResource("BoxShape3D_cem1j")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=214707049]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.115, -0.19)
+shape = SubResource("BoxShape3D_5s35l")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1416567702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72, 0.04)
+shape = SubResource("BoxShape3D_3oxt4")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=2092358529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.76, 0.55, 0)
+shape = SubResource("BoxShape3D_ear0l")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=247290476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.76, 0.55, 0)
+shape = SubResource("BoxShape3D_7tqsr")
+
+[node name="Light" type="Marker3D" parent="." unique_id=345485085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, -0.42)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 2900.0,
+"kind": "area",
+"lumens": 300.0,
+"range": 2.5,
+"size": [3.4, 0.03]
+}

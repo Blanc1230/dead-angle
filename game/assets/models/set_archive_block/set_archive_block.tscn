@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/archive_shelf_roller/archive_shelf_roller.tscn" id="1_m0qsf"]
+[ext_resource type="PackedScene" path="res://assets/models/archive_box_open/archive_box_open.tscn" id="2_3qlhs"]
+
+[node name="set_archive_block" type="Node3D" unique_id=1735256393]
+metadata/size = Vector3(1.215477, 2.22, 5.12)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 101238
+metadata/gi = "static"
+metadata/description = "Five mobile archive racks, one aisle open, a box on the floor"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="archive_shelf_roller" type="Node3D" parent="." unique_id=1296415527 instance=ExtResource("1_m0qsf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.06)
+metadata/size = Vector3(1.08, 2.22, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 20068
+metadata/gi = "static"
+metadata/description = "Mobile archive rack 1.0 x 0.8 x 2.2 m on floor rails, both sides loaded, three-spoke hand wheel on the end panel (at -x)"
+metadata/source = "office"
+
+[node name="archive_shelf_roller2" type="Node3D" parent="." unique_id=644717446 instance=ExtResource("1_m0qsf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.24)
+metadata/size = Vector3(1.08, 2.22, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 20068
+metadata/gi = "static"
+metadata/description = "Mobile archive rack 1.0 x 0.8 x 2.2 m on floor rails, both sides loaded, three-spoke hand wheel on the end panel (at -x)"
+metadata/source = "office"
+
+[node name="archive_shelf_roller3" type="Node3D" parent="." unique_id=879914438 instance=ExtResource("1_m0qsf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.42)
+metadata/size = Vector3(1.08, 2.22, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 20068
+metadata/gi = "static"
+metadata/description = "Mobile archive rack 1.0 x 0.8 x 2.2 m on floor rails, both sides loaded, three-spoke hand wheel on the end panel (at -x)"
+metadata/source = "office"
+
+[node name="archive_shelf_roller4" type="Node3D" parent="." unique_id=1984091578 instance=ExtResource("1_m0qsf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.24)
+metadata/size = Vector3(1.08, 2.22, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 20068
+metadata/gi = "static"
+metadata/description = "Mobile archive rack 1.0 x 0.8 x 2.2 m on floor rails, both sides loaded, three-spoke hand wheel on the end panel (at -x)"
+metadata/source = "office"
+
+[node name="archive_shelf_roller5" type="Node3D" parent="." unique_id=1664681080 instance=ExtResource("1_m0qsf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.06)
+metadata/size = Vector3(1.08, 2.22, 1)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 20068
+metadata/gi = "static"
+metadata/description = "Mobile archive rack 1.0 x 0.8 x 2.2 m on floor rails, both sides loaded, three-spoke hand wheel on the end panel (at -x)"
+metadata/source = "office"
+
+[node name="archive_box_open" type="Node3D" parent="." unique_id=1362071120 instance=ExtResource("2_3qlhs")]
+transform = Transform3D(0.49999997, 0, 0.86602545, 0, 1, 0, -0.86602545, 0, 0.49999997, 0.1, 0, -0.42)
+metadata/size = Vector3(1.1943512, 0.29103532, 0.56598693)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 898
+metadata/gi = "dynamic"
+metadata/description = "Archive box, lid beside it, folders pulled out"
+metadata/source = "office"

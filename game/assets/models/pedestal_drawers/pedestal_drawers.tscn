@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/pedestal_drawers/pedestal_drawers.res" id="1_qx4hk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1b4kt"]
+size = Vector3(0.42, 0.575, 0.588)
+
+[node name="pedestal_drawers" type="Node3D" unique_id=575761673]
+metadata/size = Vector3(0.42, 0.575, 0.588)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 3076
+metadata/gi = "static"
+metadata/description = "Mobile pedestal, three drawers, lock, cushion-free top"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=996424324]
+mesh = ExtResource("1_qx4hk")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1376668821]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1644150589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2875, -0.0139999995)
+shape = SubResource("BoxShape3D_1b4kt")

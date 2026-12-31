@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/whiteboard_mobile_plan/whiteboard_mobile_plan.res" id="1_dv3lo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_m7j2g"]
+size = Vector3(1.9, 1.05, 0.04)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_blvcs"]
+size = Vector3(0.05, 0.1, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hd8to"]
+size = Vector3(0.05, 0.1, 0.6)
+
+[node name="whiteboard_mobile_plan" type="Node3D" unique_id=2070123076]
+metadata/size = Vector3(1.911, 1.85, 0.5965)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 2892
+metadata/gi = "dynamic"
+metadata/description = "Mobile whiteboard 1.8 x 1.0 m: the floor drawn by hand for visitors"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=534023681]
+gi_mode = 2
+mesh = ExtResource("1_dv3lo")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=559432737]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1292758010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.345, 0)
+shape = SubResource("BoxShape3D_m7j2g")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=269164113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.93, 0.05, 0)
+shape = SubResource("BoxShape3D_blvcs")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=35360427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.93, 0.05, 0)
+shape = SubResource("BoxShape3D_hd8to")

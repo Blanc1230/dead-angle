@@ -1,0 +1,16 @@
+[gd_resource type="ORMMaterial3D" load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_ph/modern_ceiling_lamp_01_glass_c.jpg" id="1"]
+[ext_resource type="Texture2D" path="res://assets/models/_ph/modern_ceiling_lamp_01_glass_orm.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/models/_ph/modern_ceiling_lamp_01_glass_n.jpg" id="3"]
+
+[resource]
+resource_name = "ph_modern_ceiling_lamp_01_glass"
+albedo_texture = ExtResource("1")
+orm_texture = ExtResource("2")
+normal_texture = ExtResource("3")
+normal_enabled = true
+emission_enabled = true
+emission = Color(1, 0.8, 0.58, 1)
+emission_energy_multiplier = 1.4
+metadata/surface = &"glass"

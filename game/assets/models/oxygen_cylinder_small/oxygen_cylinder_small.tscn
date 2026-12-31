@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/oxygen_cylinder_small/oxygen_cylinder_small.res" id="1_3odi2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3kj7g"]
+size = Vector3(0.5378939, 0.1128, 0.25615677)
+
+[node name="oxygen_cylinder_small" type="Node3D" unique_id=1485075917]
+metadata/size = Vector3(0.538, 0.113, 0.256)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 956
+metadata/gi = "dynamic"
+metadata/description = "portable 2 litre oxygen cylinder lying on its side"
+metadata/movable = true
+metadata/mass = 4.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1458561276]
+gi_mode = 2
+mesh = ExtResource("1_3odi2")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1221616897]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=96306178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0564, 0)
+shape = SubResource("BoxShape3D_3kj7g")

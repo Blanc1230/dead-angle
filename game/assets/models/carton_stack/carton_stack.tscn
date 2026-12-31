@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/carton_stack/carton_stack.res" id="1_eni1h"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x6bwh"]
+size = Vector3(1, 0.55, 0.4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6nuwg"]
+size = Vector3(0.46, 0.18, 0.36)
+
+[node name="carton_stack" type="Node3D" unique_id=1289881769]
+metadata/size = Vector3(1.0223641, 0.7263823, 0.4200646)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 320
+metadata/gi = "static"
+metadata/description = "Four moving boxes stacked against a wall"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1438502826]
+mesh = ExtResource("1_eni1h")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=10028059]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1799131835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.275, 0)
+shape = SubResource("BoxShape3D_x6bwh")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=191734931]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24, 0.64, 0)
+shape = SubResource("BoxShape3D_6nuwg")

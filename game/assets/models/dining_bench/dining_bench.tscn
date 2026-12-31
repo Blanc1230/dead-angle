@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/dining_bench/dining_bench.res" id="1_sy18o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r067h"]
+size = Vector3(1.8, 0.45099995, 0.38)
+
+[node name="dining_bench" type="Node3D" unique_id=1389315710]
+metadata/size = Vector3(1.8, 0.45099995, 0.38)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 876
+metadata/gi = "static"
+metadata/description = "Walnut bench 1.8 m"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1083402433]
+mesh = ExtResource("1_sy18o")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2100775487]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1001831678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22450002, 0)
+shape = SubResource("BoxShape3D_r067h")

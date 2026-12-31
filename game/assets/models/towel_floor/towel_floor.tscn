@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/towel_floor/towel_floor.res" id="1_b3c6y"]
+
+[node name="towel_floor" type="Node3D" unique_id=919040602]
+metadata/size = Vector3(0.6250155, 0.07647987, 0.74376905)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 6144
+metadata/gi = "dynamic"
+metadata/description = "Bath towel dropped on the floor, lying in broad folds"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=804243068]
+gi_mode = 2
+mesh = ExtResource("1_b3c6y")

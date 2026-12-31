@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/rug_dark/rug_dark.res" id="1_bsinq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fcbpr"]
+size = Vector3(2.4, 0.012, 1.7)
+
+[node name="rug_dark" type="Node3D" unique_id=1724413655]
+metadata/size = Vector3(2.4031358, 0.060286183, 1.703852)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2640
+metadata/gi = "static"
+metadata/description = "Dark flat-woven rug 2.4 x 1.7 m, one corner turned up"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1044807207]
+mesh = ExtResource("1_bsinq")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2060695234]
+collision_mask = 0
+metadata/surface = &"carpet"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=137522872]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 0)
+shape = SubResource("BoxShape3D_fcbpr")

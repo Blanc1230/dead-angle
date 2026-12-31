@@ -1,0 +1,36 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/exam_couch/exam_couch.res" id="1_4y3it"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5tgxh"]
+size = Vector3(0.6, 0.7, 1.9)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lj8cs"]
+size = Vector3(0.46, 0.22, 0.34)
+
+[node name="exam_couch" type="Node3D" unique_id=264643106]
+metadata/size = Vector3(0.62, 0.957, 2.411)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 5580
+metadata/gi = "static"
+metadata/description = "examination couch with paper roll and step stool"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2129355213]
+mesh = ExtResource("1_4y3it")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2017128700]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1884300126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0.124316)
+shape = SubResource("BoxShape3D_5tgxh")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=291897950]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1587966123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.02, 0.11, -1.035684)
+shape = SubResource("BoxShape3D_lj8cs")

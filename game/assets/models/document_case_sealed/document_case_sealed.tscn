@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/document_case_sealed/document_case_sealed.res" id="1_ki0wn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qsxtj"]
+size = Vector3(0.424, 0.102991335, 0.3589998)
+
+[node name="document_case_sealed" type="Node3D" unique_id=236360240]
+metadata/size = Vector3(0.424, 0.103, 0.359)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 2208
+metadata/gi = "dynamic"
+metadata/description = "mission item: sealed aluminium document case with numbered seal"
+metadata/movable = true
+metadata/mass = 3.5
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2080128218]
+gi_mode = 2
+mesh = ExtResource("1_ki0wn")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2144525147]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1383526365]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.051496, 0)
+shape = SubResource("BoxShape3D_qsxtj")

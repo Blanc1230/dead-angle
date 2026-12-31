@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/duct_straight_200/duct_straight_200.res" id="1_ux274"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wxpjt"]
+size = Vector3(0.6, 0.35, 2)
+
+[node name="duct_straight_200" type="Node3D" unique_id=1494427943]
+metadata/size = Vector3(0.74, 0.64, 2.008)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 1508
+metadata/gi = "static"
+metadata/description = "Rectangular galvanised duct 0.6 x 0.35 m, 2.0 m long (along Z), flanges and hangers. Origin = ceiling, 0.25 m above the duct"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1343746611]
+mesh = ExtResource("1_ux274")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1529107778]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1370220715]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.425, 0)
+shape = SubResource("BoxShape3D_wxpjt")

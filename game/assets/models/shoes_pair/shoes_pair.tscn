@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/shoes_pair/shoes_pair.res" id="1_5p86w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gtfed"]
+size = Vector3(0.3409701, 0.09660376, 0.33125117)
+
+[node name="shoes_pair" type="Node3D" unique_id=702292485]
+metadata/size = Vector3(0.3409701, 0.09660376, 0.33125117)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1616
+metadata/gi = "dynamic"
+metadata/description = "Pair of black leather shoes, kicked off"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.8
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=699900664]
+gi_mode = 2
+mesh = ExtResource("1_5p86w")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=70037016]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=242627033]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10581074, 0.04830188, -0.05831275)
+shape = SubResource("BoxShape3D_gtfed")

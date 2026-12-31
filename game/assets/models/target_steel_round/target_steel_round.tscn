@@ -1,0 +1,32 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/target_steel_round/target_steel_round.res" id="1_33kns"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dhgyx"]
+size = Vector3(0.62, 1.58, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dcnwh"]
+size = Vector3(0.4, 0.98, 0.03)
+
+[node name="target_steel_round" type="Node3D" unique_id=496675535]
+metadata/size = Vector3(0.7, 1.577, 0.74)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("training")
+metadata/tris = 1884
+metadata/gi = "static"
+metadata/description = "hanging steel disc target on an A-frame"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=381666247]
+mesh = ExtResource("1_33kns")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=980586791]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1267394275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.79, 0)
+shape = SubResource("BoxShape3D_dhgyx")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=2091765658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, -0.05)
+shape = SubResource("BoxShape3D_dcnwh")

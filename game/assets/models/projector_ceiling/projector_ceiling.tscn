@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/projector_ceiling/projector_ceiling.res" id="1_y2o3s"]
+
+[node name="projector_ceiling" type="Node3D" unique_id=1381078006]
+metadata/size = Vector3(0.383, 0.41, 0.319)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 980
+metadata/gi = "dynamic"
+metadata/description = "White ceiling projector on a short pole"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1478904858]
+gi_mode = 2
+mesh = ExtResource("1_y2o3s")

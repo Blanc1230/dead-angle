@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/kitchen_tall_units/kitchen_tall_units.res" id="1_qem4f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_16jvq"]
+size = Vector3(1.84, 2.42, 0.6)
+
+[node name="kitchen_tall_units" type="Node3D" unique_id=423861409]
+metadata/size = Vector3(1.84, 2.42, 0.628)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1972
+metadata/gi = "static"
+metadata/description = "Tall unit wall 1.8 x 2.4 m: pantry, oven with combi oven above, integrated refrigerator (closed)"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1263291919]
+mesh = ExtResource("1_qem4f")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=828954689]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=396610326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.21, 0)
+shape = SubResource("BoxShape3D_16jvq")

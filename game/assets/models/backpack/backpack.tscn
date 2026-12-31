@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/backpack/backpack.res" id="1_34wqe"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_b7dib"]
+size = Vector3(0.3, 0.44, 0.22)
+
+[node name="backpack" type="Node3D" unique_id=1842447595]
+metadata/size = Vector3(0.29737404, 0.4824938, 0.26478156)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 2404
+metadata/gi = "dynamic"
+metadata/description = "Black backpack leaning upright"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 4.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1643795873]
+gi_mode = 2
+mesh = ExtResource("1_34wqe")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=53436304]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=847621841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, 0)
+shape = SubResource("BoxShape3D_b7dib")

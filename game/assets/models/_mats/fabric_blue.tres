@@ -1,0 +1,54 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/_props/prop_layered.gdshader" id="1_vwpdx"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_wedld"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_dxi35"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_ia3wv"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/wool_weave_c.webp" id="5_cbuts"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/wool_weave_n.webp" id="6_tlk4o"]
+
+[resource]
+resource_name = "fabric_blue"
+render_priority = 0
+shader = ExtResource("1_vwpdx")
+shader_parameter/tex_c = ExtResource("5_cbuts")
+shader_parameter/tex_n = ExtResource("6_tlk4o")
+shader_parameter/mask_macro = ExtResource("3_dxi35")
+shader_parameter/mask_wear = ExtResource("4_ia3wv")
+shader_parameter/mask_detail = ExtResource("2_wedld")
+shader_parameter/tile = Vector2(0.32, 0.32)
+shader_parameter/tint = Color(0.5, 0.62, 0.8, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = null
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = null
+shader_parameter/metallic = null
+shader_parameter/specular = 0.25
+shader_parameter/shift_tiling = true
+shader_parameter/turn = null
+shader_parameter/anisotropy = null
+shader_parameter/sheen = 0.3
+shader_parameter/clearcoat = null
+shader_parameter/crease = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.06
+shader_parameter/macro_rough = null
+shader_parameter/macro_tint = Color(0.7354, 0.7354, 0.7354, 1)
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.0
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.0
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.08
+shader_parameter/dust_color = null
+shader_parameter/hands = null
+shader_parameter/streaks = null
+shader_parameter/scratches = null
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+metadata/surface = &"fabric"

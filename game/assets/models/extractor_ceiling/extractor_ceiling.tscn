@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/extractor_ceiling/extractor_ceiling.res" id="1_7600a"]
+
+[node name="extractor_ceiling" type="Node3D" unique_id=776404832]
+metadata/size = Vector3(1.2, 0.95000005, 0.6)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1088
+metadata/gi = "static"
+metadata/description = "Ceiling extractor over an island, black steel box 1.2 x 0.6 m on two rods, filters, light strip, 0.75 m drop"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=997264377]
+mesh = ExtResource("1_7600a")
+
+[node name="Light" type="Marker3D" parent="." unique_id=108915142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.95, -0.25)
+gizmo_extents = 0.05
+metadata/light = {
+"down": true,
+"kelvin": 2900.0,
+"kind": "area",
+"lumens": 700.0,
+"range": 3.0,
+"size": [1.1, 0.04]
+}

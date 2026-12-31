@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_tool_chest/ph_tool_chest.res" id="1_4gjum"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w7w20"]
+size = Vector3(0.68538845, 0.34791613, 0.33535284)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wkptf"]
+size = Vector3(0.66469896, 0.3436814, 0.21425566)
+
+[node name="ph_tool_chest" type="Node3D" unique_id=1216124509]
+metadata/size = Vector3(0.68538845, 0.65183556, 0.40715328)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 7998
+metadata/gi = "static"
+metadata/description = "red tool chest with open lid"
+metadata/movable = true
+metadata/mass = 24.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=429726268]
+mesh = ExtResource("1_4gjum")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=979909777]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1325121148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17395806, -0.035900213)
+shape = SubResource("BoxShape3D_w7w20")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1259424776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.47999486, 0.09644881)
+shape = SubResource("BoxShape3D_wkptf")

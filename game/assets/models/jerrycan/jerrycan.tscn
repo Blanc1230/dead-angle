@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/jerrycan/jerrycan.res" id="1_l28ai"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8xdbi"]
+size = Vector3(0.34, 0.48299986, 0.18)
+
+[node name="jerrycan" type="Node3D" unique_id=809368161]
+metadata/size = Vector3(0.34, 0.48299986, 0.18)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1152
+metadata/gi = "dynamic"
+metadata/description = "Dark green steel jerrycan"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 6.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1962937367]
+gi_mode = 2
+mesh = ExtResource("1_l28ai")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=2134005864]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1725611625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.24149993, 0)
+shape = SubResource("BoxShape3D_8xdbi")

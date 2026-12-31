@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/bedhead_panel/bedhead_panel.res" id="1_kwfsm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_aw0wr"]
+size = Vector3(1.6, 0.3, 0.1)
+
+[node name="bedhead_panel" type="Node3D" unique_id=1521155787]
+metadata/size = Vector3(1.6, 1.085, 0.344)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 5406
+metadata/gi = "static"
+metadata/description = "bed-head service panel 1.6 m: gas outlets, sockets, nurse call, reading lamp, monitor rail"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=10631876]
+mesh = ExtResource("1_kwfsm")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1403320029]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=306263946]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.05)
+shape = SubResource("BoxShape3D_aw0wr")

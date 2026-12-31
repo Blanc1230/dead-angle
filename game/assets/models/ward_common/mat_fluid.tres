@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "fluid"
+transparency = 1
+albedo_color = Color(0.8352941, 0.84705883, 0.8039216, 0.42)
+metallic_specular = 0.6
+roughness = 0.05

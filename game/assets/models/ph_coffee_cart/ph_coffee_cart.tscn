@@ -1,0 +1,41 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_coffee_cart/ph_coffee_cart.res" id="1_n3e3v"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iex28"]
+size = Vector3(1.4409174, 1.7162755, 0.7583717)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hkmgo"]
+size = Vector3(0.79205525, 0.65448856, 0.57776827)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5ydyq"]
+size = Vector3(0.19772744, 1.032166, 0.7167513)
+
+[node name="ph_coffee_cart" type="Node3D" unique_id=396596528]
+metadata/size = Vector3(2.1668546, 1.7176725, 1.0732901)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 14000
+metadata/gi = "static"
+metadata/description = "coffee trolley with machine, cups and supplies"
+metadata/movable = true
+metadata/mass = 45.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1390977510]
+mesh = ExtResource("1_n3e3v")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=925188788]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=49244106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22776823, 0.85953474, -0.15745921)
+shape = SubResource("BoxShape3D_iex28")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=602931641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6873997, 0.4962346, 0.24776092)
+shape = SubResource("BoxShape3D_hkmgo")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1617122678]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9845636, 0.516083, -0.1722875)
+shape = SubResource("BoxShape3D_5ydyq")

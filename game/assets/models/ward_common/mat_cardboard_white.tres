@@ -1,0 +1,34 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/models/ward_common/ward_surface.gdshader" id="1_q6j38"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/m_board.png" id="2_2fm2f"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/n_board.png" id="3_f47xx"]
+[ext_resource type="Texture2D" path="res://assets/models/ward_common/grunge.png" id="4_whd5l"]
+
+[resource]
+resource_name = "cardboard_white"
+render_priority = 0
+shader = ExtResource("1_q6j38")
+shader_parameter/grunge = ExtResource("4_whd5l")
+shader_parameter/detail_normal = ExtResource("3_f47xx")
+shader_parameter/detail_mod = ExtResource("2_2fm2f")
+shader_parameter/base_color = Color(0.7607843, 0.76862746, 0.7411765, 1)
+shader_parameter/aged_color = Color(0.6666667, 0.654902, 0.5764706, 1)
+shader_parameter/under_color = Color(0.6627451, 0.5529412, 0.40784314, 1)
+shader_parameter/rim_color = Color(0.6627451, 0.5529412, 0.40784314, 1)
+shader_parameter/dust_color = null
+shader_parameter/age = 0.6
+shader_parameter/metal = 0.0
+shader_parameter/rough = 0.9
+shader_parameter/rough_var = 0.2
+shader_parameter/detail_scale = 2.6
+shader_parameter/detail_strength = 0.5
+shader_parameter/lum_mod = 1.5
+shader_parameter/chips = -0.06
+shader_parameter/chip_edge = 0.45
+shader_parameter/under_metal = 0.0
+shader_parameter/under_rough = 0.95
+shader_parameter/scratch = 0.0
+shader_parameter/dirt = 0.6
+shader_parameter/dust = 0.25
+shader_parameter/backlight = 0.0

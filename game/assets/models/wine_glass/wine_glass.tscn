@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wine_glass/wine_glass.res" id="1_nq1l0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_shc7q"]
+size = Vector3(0.084, 0.215, 0.084)
+
+[node name="wine_glass" type="Node3D" unique_id=883917309]
+metadata/size = Vector3(0.084, 0.215, 0.084)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1216
+metadata/gi = "dynamic"
+metadata/description = "Wine glass, empty with a trace"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.15
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=526865478]
+gi_mode = 2
+mesh = ExtResource("1_nq1l0")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=858797945]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1601425683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1075, 0)
+shape = SubResource("BoxShape3D_shc7q")

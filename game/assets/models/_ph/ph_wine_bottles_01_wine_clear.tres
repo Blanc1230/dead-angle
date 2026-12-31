@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_ph/wine_bottles_01_wine_clear_c.jpg" id="1"]
+
+[resource]
+resource_name = "ph_wine_bottles_01_wine_clear"
+albedo_texture = ExtResource("1")
+roughness = 0.20512822270393372
+metadata/surface = &"glass"

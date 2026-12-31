@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/desk_lamp/desk_lamp.res" id="1_xbjqv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mc372"]
+size = Vector3(0.17, 0.02, 0.17)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_55amg"]
+size = Vector3(0.03, 0.44, 0.46)
+
+[node name="desk_lamp" type="Node3D" unique_id=476919821]
+metadata/size = Vector3(0.17, 0.437, 0.485)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 508
+metadata/gi = "dynamic"
+metadata/description = "Slim LED desk lamp, black, lit"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=606565589]
+gi_mode = 2
+mesh = ExtResource("1_xbjqv")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=771303739]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1574559711]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+shape = SubResource("BoxShape3D_mc372")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1939935743]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, -0.17)
+shape = SubResource("BoxShape3D_55amg")
+
+[node name="Light" type="Marker3D" parent="." unique_id=657228358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, -0.235)
+gizmo_extents = 0.05
+metadata/light = {
+"angle": 62.0,
+"down": true,
+"kelvin": 3000.0,
+"kind": "spot",
+"lumens": 380.0,
+"range": 2.5
+}

@@ -1,0 +1,94 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/pantry_unit/pantry_unit.tscn" id="1_ff62p"]
+[ext_resource type="PackedScene" path="res://assets/models/coffee_machine/coffee_machine.tscn" id="2_27yr2"]
+[ext_resource type="PackedScene" path="res://assets/models/kettle/kettle.tscn" id="3_ic6j8"]
+[ext_resource type="PackedScene" path="res://assets/models/mug_dark/mug_dark.tscn" id="4_ss3au"]
+[ext_resource type="PackedScene" path="res://assets/models/fruit_bowl/fruit_bowl.tscn" id="5_ucvbo"]
+[ext_resource type="PackedScene" path="res://assets/models/water_cooler/water_cooler.tscn" id="6_npu6w"]
+[ext_resource type="PackedScene" path="res://assets/models/vending_machine_window/vending_machine_window.tscn" id="7_5tu66"]
+
+[node name="set_pantry" type="Node3D" unique_id=610413424]
+metadata/size = Vector3(4.45, 2.4, 0.79499996)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 21166
+metadata/gi = "static"
+metadata/description = "Pantry with coffee machine, cups, water cooler and vending machine. Origin on the floor, 0.31 m in front of the wall"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="pantry_unit" type="Node3D" parent="." unique_id=1798110169 instance=ExtResource("1_ff62p")]
+metadata/size = Vector3(3, 2.4, 0.62)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 11140
+metadata/gi = "static"
+metadata/description = "Office pantry 3.0 m: white base units, dark stone counter with sink and tap, oak open shelf with cups, wall cupboards, splash light"
+metadata/source = "office"
+
+[node name="coffee_machine" type="Node3D" parent="." unique_id=1645902123 instance=ExtResource("2_27yr2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, 0.9, 0.05)
+metadata/size = Vector3(0.31, 0.512, 0.43)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "any", "residence")
+metadata/tris = 1898
+metadata/gi = "dynamic"
+metadata/description = "Bean-to-cup coffee machine with display, cup under the spout"
+metadata/source = "office"
+
+[node name="kettle" type="Node3D" parent="." unique_id=1184463008 instance=ExtResource("3_ic6j8")]
+transform = Transform3D(-0.76604444, 0, 0.64278764, 0, 1, 0, -0.64278764, 0, -0.76604444, -0.45, 0.9, 0.08)
+metadata/size = Vector3(0.17, 0.179, 0.3183429)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1808
+metadata/gi = "dynamic"
+metadata/description = "Matt black gooseneck kettle on its base"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.2
+
+[node name="mug_dark" type="Node3D" parent="." unique_id=1160511732 instance=ExtResource("4_ss3au")]
+transform = Transform3D(0.49999997, 0, 0.86602545, 0, 1, 0, -0.86602545, 0, 0.49999997, -0.62, 0.9, -0.12)
+metadata/size = Vector3(0.11786768, 0.095, 0.082)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "ward17", "any")
+metadata/tris = 900
+metadata/gi = "dynamic"
+metadata/description = "Dark mug, empty with a dried ring"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 0.35
+
+[node name="fruit_bowl" type="Node3D" parent="." unique_id=1314725266 instance=ExtResource("5_ucvbo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.28, 0.9, 0.04)
+metadata/size = Vector3(0.31, 0.13777491, 0.31)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2512
+metadata/gi = "dynamic"
+metadata/description = "Turned walnut bowl with apples, pears and lemons"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="water_cooler" type="Node3D" parent="." unique_id=1320004431 instance=ExtResource("6_npu6w")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.78, 0, 0.12)
+metadata/size = Vector3(0.37, 1.373, 0.395)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 1884
+metadata/gi = "static"
+metadata/description = "Freestanding water dispenser, 19 l bottle half empty, cup tube"
+metadata/source = "office"
+
+[node name="vending_machine_window" type="Node3D" parent="." unique_id=45078225 instance=ExtResource("7_5tu66")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, -0.08)
+metadata/size = Vector3(0.9, 1.8499999, 0.795)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 1024
+metadata/gi = "static"
+metadata/description = "Snack and drink vending machine 0.9 x 0.8 x 1.85 m, lit, humming window"
+metadata/source = "office"

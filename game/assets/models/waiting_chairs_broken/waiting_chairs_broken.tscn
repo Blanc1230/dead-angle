@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/waiting_chairs_broken/waiting_chairs_broken.res" id="1_h0n4d"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u7vqp"]
+size = Vector3(2.12, 0.05, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_62c7a"]
+size = Vector3(2.12, 0.42, 0.06)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_took0"]
+size = Vector3(0.06, 0.38, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bndys"]
+size = Vector3(0.06, 0.38, 0.5)
+
+[node name="waiting_chairs_broken" type="Node3D" unique_id=1882625486]
+metadata/size = Vector3(2.14, 0.852, 0.558)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 8196
+metadata/gi = "static"
+metadata/description = "row of four seats, one missing, one with a broken back"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=339018513]
+mesh = ExtResource("1_h0n4d")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=387489999]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1646848385]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.420124, -0.040759)
+shape = SubResource("BoxShape3D_u7vqp")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1258844028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.640124, 0.239241)
+shape = SubResource("BoxShape3D_62c7a")
+
+[node name="Body2" type="StaticBody3D" parent="." unique_id=418387892]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body2" unique_id=1393589311]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84, 0.190124, -0.020759)
+shape = SubResource("BoxShape3D_took0")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body2" unique_id=1089811171]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.84, 0.190124, -0.020759)
+shape = SubResource("BoxShape3D_bndys")

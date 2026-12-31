@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fern_large/fern_large.res" id="1_jk767"]
+
+[node name="fern_large" type="Node3D" unique_id=832800496]
+metadata/size = Vector3(0.95998806, 0.50944734, 1.0418915)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 408
+metadata/gi = "dynamic"
+metadata/description = "Fern, 0.9 m across, wind"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2035204928]
+gi_mode = 2
+mesh = ExtResource("1_jk767")

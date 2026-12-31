@@ -1,0 +1,70 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/fireplace_linear/fireplace_linear.res" id="1_fjgbl"]
+[ext_resource type="ArrayMesh" path="res://assets/models/fireplace_linear/fireplace_linear_embers.res" id="2_mh4ux"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jcmvp"]
+size = Vector3(2.6, 0.44, 0.41)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kv47y"]
+size = Vector3(2.6, 0.44, 0.41)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fbjfm"]
+size = Vector3(0.44, 0.42, 0.41)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_redge"]
+size = Vector3(0.44, 0.42, 0.41)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_x1uyw"]
+size = Vector3(1.72, 0.42, 0.03)
+
+[node name="fireplace_linear" type="Node3D" unique_id=2127198705]
+metadata/size = Vector3(2.6, 1.3, 0.419)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3904
+metadata/gi = "static"
+metadata/description = "Linear gas fireplace, 1.8 m, chimney breast of black marble 0.41 m deep, steel surround, ember bed and logs, glows. Stands against the wall, no niche needed; origin on the wall at floor level"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=436526883]
+mesh = ExtResource("1_fjgbl")
+
+[node name="Embers" type="MeshInstance3D" parent="." unique_id=1841464400]
+gi_mode = 2
+mesh = ExtResource("2_mh4ux")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=316484449]
+collision_mask = 0
+metadata/surface = &"stone"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=661914827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, -0.205)
+shape = SubResource("BoxShape3D_jcmvp")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=490052460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.08, -0.205)
+shape = SubResource("BoxShape3D_kv47y")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=548635597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.08, 0.65, -0.205)
+shape = SubResource("BoxShape3D_fbjfm")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1237866030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.08, 0.65, -0.205)
+shape = SubResource("BoxShape3D_redge")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=1894113521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, -0.015)
+shape = SubResource("BoxShape3D_x1uyw")
+
+[node name="Light" type="Marker3D" parent="." unique_id=485736883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -0.3)
+gizmo_extents = 0.05
+metadata/light = {
+"flicker": true,
+"kelvin": 1900.0,
+"kind": "omni",
+"lumens": 420.0,
+"range": 5.0
+}

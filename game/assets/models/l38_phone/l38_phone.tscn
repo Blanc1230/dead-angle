@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/l38_phone/l38_phone.res" id="1_e6ag3"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c01eb"]
+size = Vector3(0.072, 0.01, 0.148)
+
+[node name="l38_phone" type="Node3D" unique_id=1955732145]
+metadata/size = Vector3(0.072, 0.008, 0.148)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38")
+metadata/tris = 334
+metadata/gi = "dynamic"
+metadata/description = "smartphone face up, incoming call"
+metadata/source = "level38"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1957714228]
+gi_mode = 2
+mesh = ExtResource("1_e6ag3")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1538415997]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=585629139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004, 0)
+shape = SubResource("BoxShape3D_c01eb")

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/cable_tray_300/cable_tray_300.res" id="1_u5bm3"]
+[ext_resource type="ArrayMesh" path="res://assets/models/cable_tray_300/cable_tray_300_cables.res" id="2_3x607"]
+
+[node name="cable_tray_300" type="Node3D" unique_id=1158033231]
+metadata/size = Vector3(3.0007, 0.426, 0.36)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any")
+metadata/tris = 5288
+metadata/gi = "static"
+metadata/description = "Exposed cable tray 0.3 m wide, 3.0 m long (along X), loaded with cables, on hangers"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=575874330]
+mesh = ExtResource("1_u5bm3")
+
+[node name="Cables" type="MeshInstance3D" parent="." unique_id=706343068]
+gi_mode = 2
+mesh = ExtResource("2_3x607")

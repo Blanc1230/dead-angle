@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/models/_props/tex/food_bread.png" id="1_u6848"]
+
+[resource]
+resource_name = "food_bread"
+albedo_texture = ExtResource("1_u6848")
+roughness = 0.85
+uv1_scale = Vector3(7, 7, 1)
+texture_filter = 5

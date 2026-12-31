@@ -1,0 +1,103 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/tv_75/tv_75.tscn" id="1_y8xl1"]
+[ext_resource type="PackedScene" path="res://assets/models/media_console/media_console.tscn" id="2_0qqnm"]
+[ext_resource type="PackedScene" path="res://assets/models/hifi_amp/hifi_amp.tscn" id="3_5at4f"]
+[ext_resource type="PackedScene" path="res://assets/models/record_player/record_player.tscn" id="4_nb1s7"]
+[ext_resource type="PackedScene" path="res://assets/models/records_leaning/records_leaning.tscn" id="5_mij7l"]
+[ext_resource type="PackedScene" path="res://assets/models/speaker_tower/speaker_tower.tscn" id="6_yxwx5"]
+[ext_resource type="PackedScene" path="res://assets/models/vase_tall/vase_tall.tscn" id="7_wvbqx"]
+
+[node name="set_media_wall" type="Node3D" unique_id=154195952]
+metadata/size = Vector3(3.4075718, 1.927, 0.48)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 22470
+metadata/gi = "static"
+metadata/description = "Television, sideboard, hi-fi, record player, loudspeakers. Origin on the floor at the wall plane"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="tv_75" type="Node3D" parent="." unique_id=536110958 instance=ExtResource("1_y8xl1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.45, 0)
+metadata/size = Vector3(1.664, 0.954, 0.072)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 306
+metadata/gi = "dynamic"
+metadata/description = "75-inch flat television, off, thin black bezel, on a wall bracket"
+metadata/source = "villa"
+
+[node name="media_console" type="Node3D" parent="." unique_id=298346668 instance=ExtResource("2_0qqnm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.26)
+metadata/size = Vector3(2.4, 0.5, 0.44)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3508
+metadata/gi = "static"
+metadata/description = "Low floating-look media sideboard in walnut, slatted sliding fronts, 2.4 m"
+metadata/source = "villa"
+
+[node name="hifi_amp" type="Node3D" parent="." unique_id=2054808239 instance=ExtResource("3_5at4f")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13, -0.24)
+metadata/size = Vector3(0.434, 0.114999995, 0.36200002)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1674
+metadata/gi = "static"
+metadata/description = "Integrated amplifier, brushed front, three knobs"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 9.0
+
+[node name="record_player" type="Node3D" parent="." unique_id=1583691068 instance=ExtResource("4_nb1s7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 0.5, -0.26)
+metadata/size = Vector3(0.44, 0.39734754, 0.3957415)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3326
+metadata/gi = "dynamic"
+metadata/description = "Belt-drive turntable, record on the platter, arm lifted, clear lid open"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 6.0
+
+[node name="records_leaning" type="Node3D" parent="." unique_id=2147347500 instance=ExtResource("5_mij7l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28, 0.315, -0.24)
+metadata/size = Vector3(0.19741245, 0.3152041, 0.315)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1012
+metadata/gi = "dynamic"
+metadata/description = "A row of twenty records, some leaning"
+metadata/source = "villa"
+
+[node name="speaker_tower" type="Node3D" parent="." unique_id=1434725145 instance=ExtResource("6_yxwx5")]
+transform = Transform3D(0.99026805, 0, -0.1391731, 0, 1, 0, 0.1391731, 0, 0.99026805, -1.55, 0, -0.28)
+metadata/size = Vector3(0.26, 1.035, 0.36)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3732
+metadata/gi = "static"
+metadata/description = "Floor-standing loudspeaker, walnut cabinet, exposed drivers"
+metadata/source = "villa"
+
+[node name="speaker_tower2" type="Node3D" parent="." unique_id=186031507 instance=ExtResource("6_yxwx5")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, 1.55, 0, -0.28)
+metadata/size = Vector3(0.26, 1.035, 0.36)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3732
+metadata/gi = "static"
+metadata/description = "Floor-standing loudspeaker, walnut cabinet, exposed drivers"
+metadata/source = "villa"
+
+[node name="vase_tall" type="Node3D" parent="." unique_id=493141191 instance=ExtResource("7_wvbqx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.85, 0.5, -0.2)
+metadata/size = Vector3(0.40239078, 1.1308786, 0.45043257)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 5180
+metadata/gi = "dynamic"
+metadata/description = "Tall matt black vase with three bare branches"
+metadata/source = "villa"

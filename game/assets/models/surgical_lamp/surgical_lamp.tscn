@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/surgical_lamp/surgical_lamp.res" id="1_iselt"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_laxn7"]
+size = Vector3(0.2, 0.62, 0.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a2mso"]
+size = Vector3(0.66, 0.16, 0.66)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2gacn"]
+size = Vector3(0.5, 0.16, 0.5)
+
+[node name="surgical_lamp" type="Node3D" unique_id=1725186503]
+metadata/size = Vector3(2.608, 1.276, 1.292)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 8732
+metadata/gi = "dynamic"
+metadata/description = "two-headed theatre lamp on ceiling arms, 3.0 m ceiling, heads at 2.0 m; origin at the ceiling plate"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=68202751]
+gi_mode = 2
+mesh = ExtResource("1_iselt")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1406665143]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=295525264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.31, 0)
+shape = SubResource("BoxShape3D_laxn7")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=2098994684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.14, -1.02, -0.02)
+shape = SubResource("BoxShape3D_a2mso")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1394671332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.92, -1.14, 0.63)
+shape = SubResource("BoxShape3D_2gacn")

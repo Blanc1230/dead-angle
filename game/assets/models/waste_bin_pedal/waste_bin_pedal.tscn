@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/waste_bin_pedal/waste_bin_pedal.res" id="1_mcann"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nuq02"]
+size = Vector3(0.344, 0.6, 0.43520916)
+
+[node name="waste_bin_pedal" type="Node3D" unique_id=1255994097]
+metadata/size = Vector3(0.344, 0.6, 0.435)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 952
+metadata/gi = "dynamic"
+metadata/description = "steel pedal bin 45 l"
+metadata/movable = true
+metadata/mass = 5.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1532470301]
+gi_mode = 2
+mesh = ExtResource("1_mcann")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=643990516]
+collision_layer = 4
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1927326525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+shape = SubResource("BoxShape3D_nuq02")

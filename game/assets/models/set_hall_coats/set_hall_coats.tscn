@@ -1,0 +1,60 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/coat_hooks_wet/coat_hooks_wet.tscn" id="1_62c0h"]
+[ext_resource type="PackedScene" path="res://assets/models/umbrella_stand/umbrella_stand.tscn" id="2_p4n5t"]
+[ext_resource type="PackedScene" path="res://assets/models/shoes_pair/shoes_pair.tscn" id="3_anu7b"]
+[ext_resource type="PackedScene" path="res://assets/models/bag_leather/bag_leather.tscn" id="4_24n3q"]
+
+[node name="set_hall_coats" type="Node3D" unique_id=2000959729]
+metadata/size = Vector3(1.77, 1.8105769, 0.46028355)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 15144
+metadata/gi = "static"
+metadata/description = "Wet coats on the rail, umbrella stand, shoes and a bag below. Origin on the floor at the wall plane"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="coat_hooks_wet" type="Node3D" parent="." unique_id=1824071537 instance=ExtResource("1_62c0h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.72, 0)
+metadata/size = Vector3(1.4, 1.1711972, 0.22988209)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 8676
+metadata/gi = "dynamic"
+metadata/description = "Wall rail with five hooks, two dripping wet coats, a scarf and a bag. Rail at the origin (hang at 1.7 m)"
+metadata/source = "villa"
+
+[node name="umbrella_stand" type="Node3D" parent="." unique_id=1712127156 instance=ExtResource("2_p4n5t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, 0, -0.18)
+metadata/size = Vector3(0.24, 0.8860233, 0.24)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2460
+metadata/gi = "dynamic"
+metadata/description = "Black steel umbrella stand with two wet umbrellas, small puddle tray"
+metadata/source = "villa"
+
+[node name="shoes_pair" type="Node3D" parent="." unique_id=702292485 instance=ExtResource("3_anu7b")]
+transform = Transform3D(-0.9848077, 0, 0.1736483, 0, 1, 0, -0.1736483, 0, -0.9848077, -0.35, 0, -0.22)
+metadata/size = Vector3(0.3409701, 0.09660376, 0.33125117)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1616
+metadata/gi = "dynamic"
+metadata/description = "Pair of black leather shoes, kicked off"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.8
+
+[node name="bag_leather" type="Node3D" parent="." unique_id=1280910621 instance=ExtResource("4_24n3q")]
+transform = Transform3D(-0.99026805, 0, 0.13917318, 0, 1, 0, -0.13917318, 0, -0.99026805, 0.4, 0, -0.2)
+metadata/size = Vector3(0.54443705, 0.3950852, 0.30520108)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2392
+metadata/gi = "dynamic"
+metadata/description = "Cognac leather briefcase standing on the floor, strap on the ground"
+metadata/source = "office"
+metadata/movable = true
+metadata/mass = 3.0

@@ -1,0 +1,51 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/floor_lamp_arc/floor_lamp_arc.res" id="1_qmsuv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0y8ne"]
+size = Vector3(0.3, 0.02, 0.3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iygkx"]
+size = Vector3(0.05, 1.25, 0.05)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_onuoh"]
+size = Vector3(0.38, 0.27, 0.38)
+
+[node name="floor_lamp_arc" type="Node3D" unique_id=1098849122]
+metadata/size = Vector3(0.4034283, 1.54, 1.1011711)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2180
+metadata/gi = "dynamic"
+metadata/description = "Slim floor lamp, black stem, linen drum shade, lit"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=13120413]
+gi_mode = 2
+mesh = ExtResource("1_qmsuv")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=258918379]
+collision_mask = 0
+metadata/surface = &"metal"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2008373330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+shape = SubResource("BoxShape3D_0y8ne")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=742570619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.625, 0)
+shape = SubResource("BoxShape3D_iygkx")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=577414958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.405, 0)
+shape = SubResource("BoxShape3D_onuoh")
+
+[node name="Light" type="Marker3D" parent="." unique_id=1755260721]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+gizmo_extents = 0.05
+metadata/light = {
+"kelvin": 2700.0,
+"kind": "omni",
+"lumens": 600.0,
+"range": 6.0
+}

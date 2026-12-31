@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_lounge_chair/ph_lounge_chair.res" id="1_274d0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s1igl"]
+size = Vector3(0.75263435, 0.9048624, 0.6477016)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ny5n6"]
+size = Vector3(1.0086143, 0.47701353, 0.7634176)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jaw25"]
+size = Vector3(0.9342826, 0.16011094, 0.5603837)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qd1gb"]
+size = Vector3(0.08667271, 0.22536922, 0.5320191)
+
+[node name="ph_lounge_chair" type="Node3D" unique_id=725049921]
+metadata/size = Vector3(1.0086143, 1.1690847, 1.1903107)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 6148
+metadata/gi = "static"
+metadata/description = "moulded shell lounge chair in brown leather, swivel foot"
+metadata/movable = true
+metadata/mass = 22.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2055793163]
+mesh = ExtResource("1_274d0")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1735503389]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=280999380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.71665347, 0.27130455)
+shape = SubResource("BoxShape3D_s1igl")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=1557331761]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4708471, -0.21344654)
+shape = SubResource("BoxShape3D_ny5n6")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1612966733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0739775e-05, 0.08722212, -0.18564427)
+shape = SubResource("BoxShape3D_jaw25")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=346337075]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.8428774e-08, 0.119851395, 0.1585833)
+shape = SubResource("BoxShape3D_qd1gb")

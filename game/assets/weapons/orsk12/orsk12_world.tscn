@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/weapons/orsk12/orsk12_world.res" id="1_qx4bh"]
+
+[node name="Orsk12World" type="Node3D" unique_id=1958246730]
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=771947508]
+mesh = ExtResource("1_qx4bh")
+
+[node name="Muzzle" type="Marker3D" parent="." unique_id=148231851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.084, -0.604)
+
+[node name="GripL" type="Marker3D" parent="." unique_id=228470797]
+transform = Transform3D(-0.8736074, 0.041011702, -0.48490015, 0.020885734, -0.9923643, -0.12156004, -0.486183, -0.11632324, 0.8660802, -0.00797, 0.0305, -0.30336)
+
+[node name="GripR" type="Marker3D" parent="." unique_id=1108617575]
+transform = Transform3D(0.24036247, 0.9647212, -0.10741993, -0.966592, 0.22772962, -0.11763994, -0.089027025, 0.13210747, 0.9872294, 0.01252, -0.01255, 0.02996)
+
+[node name="Eject" type="Marker3D" parent="." unique_id=981288503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.021, 0.085, -0.11)
+
+[node name="SightLine" type="Marker3D" parent="." unique_id=2142096310]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.122, 0.024)
+
+[node name="MagWell" type="Marker3D" parent="." unique_id=1770388852]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, -0.112)

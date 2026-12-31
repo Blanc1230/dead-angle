@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/knife_block/knife_block.res" id="1_e0ggl"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5kn80"]
+size = Vector3(0.1, 0.34060377, 0.22077686)
+
+[node name="knife_block" type="Node3D" unique_id=1038651240]
+metadata/size = Vector3(0.1, 0.34060377, 0.22077686)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 680
+metadata/gi = "dynamic"
+metadata/description = "Walnut knife block, one knife missing"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1019293665]
+gi_mode = 2
+mesh = ExtResource("1_e0ggl")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1630593934]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1072242357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17030188, -0.033490535)
+shape = SubResource("BoxShape3D_5kn80")

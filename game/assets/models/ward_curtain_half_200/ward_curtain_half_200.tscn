@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ward_curtain_half_200/ward_curtain_half_200.res" id="1_tdq53"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ex41h"]
+size = Vector3(1.09, 1.78, 0.06)
+
+[node name="ward_curtain_half_200" type="Node3D" unique_id=165798076]
+metadata/size = Vector3(2, 2.432, 0.15)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("ward17")
+metadata/tris = 7152
+metadata/gi = "dynamic"
+metadata/description = "2.0 m ceiling track, curtain half open"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1560182821]
+gi_mode = 2
+mesh = ExtResource("1_tdq53")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=479925861]
+collision_layer = 512
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=465202032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.425, 1.21, -0.001351)
+shape = SubResource("BoxShape3D_ex41h")

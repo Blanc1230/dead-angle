@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/coat_hooks_wet/coat_hooks_wet.res" id="1_phhjw"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xcodg"]
+size = Vector3(1.4, 1.25, 0.22)
+
+[node name="coat_hooks_wet" type="Node3D" unique_id=1824071537]
+metadata/size = Vector3(1.4, 1.1711972, 0.22988209)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 8676
+metadata/gi = "dynamic"
+metadata/description = "Wall rail with five hooks, two dripping wet coats, a scarf and a bag. Rail at the origin (hang at 1.7 m)"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=224388099]
+gi_mode = 2
+mesh = ExtResource("1_phhjw")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=261539658]
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=872475660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.575, -0.12)
+shape = SubResource("BoxShape3D_xcodg")

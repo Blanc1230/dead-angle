@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/lum_panel_600_off/lum_panel_600_off.res" id="1_6gkcx"]
+
+[node name="lum_panel_600_off" type="Node3D" unique_id=2005661301]
+metadata/size = Vector3(0.598, 0.02600004, 0.598)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("level38", "any", "ward17")
+metadata/tris = 120
+metadata/gi = "dynamic"
+metadata/description = "Recessed LED panel 0.6 x 0.6 m, switched off"
+metadata/source = "office"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=276416426]
+gi_mode = 2
+mesh = ExtResource("1_6gkcx")

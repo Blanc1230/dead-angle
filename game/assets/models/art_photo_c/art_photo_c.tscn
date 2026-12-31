@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/art_photo_c/art_photo_c.res" id="1_um8pq"]
+[ext_resource type="ArrayMesh" path="res://assets/models/art_photo_c/art_photo_c_glass.res" id="2_t5fis"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_l8sqt"]
+size = Vector3(0.6, 0.72, 0.025000032)
+
+[node name="art_photo_c" type="Node3D" unique_id=628687160]
+metadata/size = Vector3(0.6, 0.72, 0.025000032)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 114
+metadata/gi = "dynamic"
+metadata/description = "Sea photograph 3 of 3"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1257014558]
+gi_mode = 2
+mesh = ExtResource("1_um8pq")
+
+[node name="Glass" type="MeshInstance3D" parent="." unique_id=1955988495]
+cast_shadow = 0
+gi_mode = 2
+mesh = ExtResource("2_t5fis")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=165823757]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1401913350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -5.463924e-10, -0.0125)
+shape = SubResource("BoxShape3D_l8sqt")

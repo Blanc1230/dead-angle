@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wall_socket_classic_2/wall_socket_classic_2.res" id="1_qtrf6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jbwl7"]
+size = Vector3(0.1505, 0.086, 0.0124)
+
+[node name="wall_socket_classic_2" type="Node3D" unique_id=569810526]
+metadata/size = Vector3(0.15, 0.086, 0.012)
+metadata/mount = "wall"
+metadata/tags = PackedStringArray("ward17", "any")
+metadata/tris = 552
+metadata/gi = "dynamic"
+metadata/description = "yellowed double wall socket"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1514003940]
+gi_mode = 2
+mesh = ExtResource("1_qtrf6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=712622291]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=2093509988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0062)
+shape = SubResource("BoxShape3D_jbwl7")

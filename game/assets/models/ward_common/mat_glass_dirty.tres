@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "glass_dirty"
+transparency = 1
+albedo_color = Color(0.77254903, 0.79607844, 0.7607843, 0.13)
+metallic_specular = 0.6
+roughness = 0.2

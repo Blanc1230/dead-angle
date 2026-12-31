@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/smoke_detector/smoke_detector.res" id="1_fioyj"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_egm8r"]
+size = Vector3(0.114, 0.044, 0.114)
+
+[node name="smoke_detector" type="Node3D" unique_id=17985346]
+metadata/size = Vector3(0.114, 0.044, 0.114)
+metadata/mount = "ceiling"
+metadata/tags = PackedStringArray("any")
+metadata/tris = 732
+metadata/gi = "dynamic"
+metadata/description = "ceiling smoke detector"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=641168378]
+gi_mode = 2
+mesh = ExtResource("1_fioyj")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1107670424]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1078827779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.022, 0)
+shape = SubResource("BoxShape3D_egm8r")

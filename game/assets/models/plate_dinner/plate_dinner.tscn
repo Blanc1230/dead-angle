@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/plate_dinner/plate_dinner.res" id="1_yyagy"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e3fvt"]
+size = Vector3(0.27, 0.021, 0.27)
+
+[node name="plate_dinner" type="Node3D" unique_id=1491935775]
+metadata/size = Vector3(0.27, 0.021, 0.27)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 792
+metadata/gi = "dynamic"
+metadata/description = "Dinner plate 27 cm"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.4
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1403063095]
+gi_mode = 2
+mesh = ExtResource("1_yyagy")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1427642513]
+collision_mask = 0
+metadata/surface = &"tile"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=433639538]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0105, 0)
+shape = SubResource("BoxShape3D_e3fvt")

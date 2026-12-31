@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_paper_stack/ph_paper_stack.res" id="1_sdiwv"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_q4bfg"]
+size = Vector3(0.21000001, 0.01, 0.29000002)
+
+[node name="ph_paper_stack" type="Node3D" unique_id=1662425209]
+metadata/size = Vector3(0.21000001, 0.01, 0.29000002)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("level38", "ward17")
+metadata/tris = 12
+metadata/gi = "dynamic"
+metadata/description = "stack of A4 sheets"
+metadata/movable = true
+metadata/mass = 0.6
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=846014625]
+gi_mode = 2
+mesh = ExtResource("1_sdiwv")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1090812844]
+collision_mask = 0
+metadata/surface = &"paper"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=128545918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4901161e-08, 0.005, 0)
+shape = SubResource("BoxShape3D_q4bfg")

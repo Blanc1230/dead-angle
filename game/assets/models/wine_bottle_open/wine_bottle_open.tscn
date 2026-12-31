@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/wine_bottle_open/wine_bottle_open.res" id="1_v2w0f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_msjdp"]
+size = Vector3(0.075, 0.3, 0.075)
+
+[node name="wine_bottle_open" type="Node3D" unique_id=569928974]
+metadata/size = Vector3(0.15547684, 0.299, 0.08798744)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 968
+metadata/gi = "dynamic"
+metadata/description = "Opened red wine bottle, cork beside it"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.9
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1983668280]
+gi_mode = 2
+mesh = ExtResource("1_v2w0f")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=342078017]
+collision_layer = 2
+collision_mask = 0
+metadata/surface = &"glass"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1302611724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+shape = SubResource("BoxShape3D_msjdp")

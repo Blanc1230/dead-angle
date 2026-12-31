@@ -1,0 +1,147 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/kitchen_island/kitchen_island.tscn" id="1_vmnfb"]
+[ext_resource type="PackedScene" path="res://assets/models/frying_pan/frying_pan.tscn" id="2_y0gbe"]
+[ext_resource type="PackedScene" path="res://assets/models/saucepan/saucepan.tscn" id="3_4oc11"]
+[ext_resource type="PackedScene" path="res://assets/models/cutting_board_veg/cutting_board_veg.tscn" id="4_rhphx"]
+[ext_resource type="PackedScene" path="res://assets/models/knife_block/knife_block.tscn" id="5_ndejt"]
+[ext_resource type="PackedScene" path="res://assets/models/wine_bottle_open/wine_bottle_open.tscn" id="6_83gnp"]
+[ext_resource type="PackedScene" path="res://assets/models/wine_glass_red/wine_glass_red.tscn" id="7_s2oad"]
+[ext_resource type="PackedScene" path="res://assets/models/soap_bottles/soap_bottles.tscn" id="8_fdvf1"]
+[ext_resource type="PackedScene" path="res://assets/models/bar_stool/bar_stool.tscn" id="9_fm0ba"]
+[ext_resource type="PackedScene" path="res://assets/models/kettle/kettle.tscn" id="10_15xvu"]
+
+[node name="set_kitchen_island" type="Node3D" unique_id=1840282417]
+metadata/size = Vector3(2.8, 1.2712107, 1.8385353)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence")
+metadata/tris = 20792
+metadata/gi = "static"
+metadata/description = "Island in use: pan on the hob, half-chopped vegetables, open bottle, two stools"
+metadata/source = "sets"
+metadata/set = true
+
+[node name="kitchen_island" type="Node3D" parent="." unique_id=665435331 instance=ExtResource("1_vmnfb")]
+metadata/size = Vector3(2.8, 1.2712107, 1.05)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 3910
+metadata/gi = "static"
+metadata/description = "Kitchen island 2.8 x 1.05 m: black marble waterfall top, walnut fronts, undermount sink with tap, flush hob. Front = working side"
+metadata/source = "villa"
+
+[node name="frying_pan" type="Node3D" parent="." unique_id=351679763 instance=ExtResource("2_y0gbe")]
+transform = Transform3D(0.49999997, 0, 0.86602545, 0, 1, 0, -0.86602545, 0, 0.49999997, -0.48, 0.924, -0.1)
+metadata/size = Vector3(0.34462836, 0.09581492, 0.5792024)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1354
+metadata/gi = "dynamic"
+metadata/description = "Cast frying pan with a wooden spoon and the start of a sauce"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.4
+
+[node name="saucepan" type="Node3D" parent="." unique_id=902374067 instance=ExtResource("3_4oc11")]
+transform = Transform3D(0.9396926, 0, -0.34202012, 0, 1, 0, 0.34202012, 0, 0.9396926, -0.96, 0.924, -0.1)
+metadata/size = Vector3(0.4133163, 0.15891649, 0.215)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1304
+metadata/gi = "dynamic"
+metadata/description = "Steel saucepan with lid askew"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.6
+
+[node name="cutting_board_veg" type="Node3D" parent="." unique_id=1249622823 instance=ExtResource("4_rhphx")]
+transform = Transform3D(-0.99026805, 0, -0.1391731, 0, 1, 0, 0.1391731, 0, -0.99026805, 0.16, 0.92, -0.12)
+metadata/size = Vector3(0.44, 0.058573768, 0.3)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 2592
+metadata/gi = "dynamic"
+metadata/description = "Cutting board with half-chopped vegetables and a chef's knife"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.2
+
+[node name="knife_block" type="Node3D" parent="." unique_id=1038651240 instance=ExtResource("5_ndejt")]
+transform = Transform3D(-0.9063078, 0, -0.42261827, 0, 1, 0, 0.42261827, 0, -0.9063078, -1.2, 0.92, 0.28)
+metadata/size = Vector3(0.1, 0.34060377, 0.22077686)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 680
+metadata/gi = "dynamic"
+metadata/description = "Walnut knife block, one knife missing"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 2.0
+
+[node name="wine_bottle_open" type="Node3D" parent="." unique_id=569928974 instance=ExtResource("6_83gnp")]
+transform = Transform3D(-0.9396926, 0, -0.34202015, 0, 1, 0, 0.34202015, 0, -0.9396926, 0.02, 0.92, 0.27)
+metadata/size = Vector3(0.15547684, 0.299, 0.08798744)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 968
+metadata/gi = "dynamic"
+metadata/description = "Opened red wine bottle, cork beside it"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.9
+
+[node name="wine_glass_red" type="Node3D" parent="." unique_id=1188251486 instance=ExtResource("7_s2oad")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.92, 0.3)
+metadata/size = Vector3(0.084, 0.215, 0.084)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 1496
+metadata/gi = "dynamic"
+metadata/description = "Wine glass one third full of red wine"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.3
+
+[node name="soap_bottles" type="Node3D" parent="." unique_id=1521788446 instance=ExtResource("8_fdvf1")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.18, 0.92, 0.08)
+metadata/size = Vector3(0.159, 0.1944, 0.07543383)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1184
+metadata/gi = "dynamic"
+metadata/description = "Hand soap and washing-up liquid by the sink"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 0.6
+
+[node name="bar_stool" type="Node3D" parent="." unique_id=746195225 instance=ExtResource("9_fm0ba")]
+transform = Transform3D(0.9975641, 0, 0.06975647, 0, 1, 0, -0.06975647, 0, 0.9975641, -0.55, 0, 0.86)
+metadata/size = Vector3(0.41872573, 0.85434777, 0.44136286)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2748
+metadata/gi = "static"
+metadata/description = "Counter stool 0.66 m, black steel, cognac leather seat with low back"
+metadata/source = "villa"
+
+[node name="bar_stool2" type="Node3D" parent="." unique_id=1529321472 instance=ExtResource("9_fm0ba")]
+transform = Transform3D(0.92718387, 0, -0.37460658, 0, 1, 0, 0.37460658, 0, 0.92718387, 0.45, 0, 1.02)
+metadata/size = Vector3(0.41872573, 0.85434777, 0.44136286)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2748
+metadata/gi = "static"
+metadata/description = "Counter stool 0.66 m, black steel, cognac leather seat with low back"
+metadata/source = "villa"
+
+[node name="kettle" type="Node3D" parent="." unique_id=1184463008 instance=ExtResource("10_15xvu")]
+transform = Transform3D(-0.64278764, 0, 0.76604444, 0, 1, 0, -0.76604444, 0, -0.64278764, -1.16, 0.92, -0.12)
+metadata/size = Vector3(0.17, 0.179, 0.3183429)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 1808
+metadata/gi = "dynamic"
+metadata/description = "Matt black gooseneck kettle on its base"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.2

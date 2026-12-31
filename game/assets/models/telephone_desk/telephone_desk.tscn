@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/telephone_desk/telephone_desk.res" id="1_jhhnr"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sgami"]
+size = Vector3(0.21297391, 0.09292111, 0.2668314)
+
+[node name="telephone_desk" type="Node3D" unique_id=712091175]
+metadata/size = Vector3(0.21297391, 0.09292111, 0.2668314)
+metadata/mount = "table"
+metadata/tags = PackedStringArray("residence", "level38", "any")
+metadata/tris = 2174
+metadata/gi = "dynamic"
+metadata/description = "Cordless-free black desk telephone with coiled cord, receiver on the hook"
+metadata/source = "villa"
+metadata/movable = true
+metadata/mass = 1.0
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=61239909]
+gi_mode = 2
+mesh = ExtResource("1_jhhnr")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=542592016]
+collision_mask = 0
+metadata/surface = &"plastic"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1148392867]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020486956, 0.046460554, -0.030804642)
+shape = SubResource("BoxShape3D_sgami")

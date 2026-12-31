@@ -1,0 +1,27 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/curtain_heavy_240/curtain_heavy_240.res" id="1_1gi2x"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8bfj8"]
+size = Vector3(2.4, 2.9, 0.08)
+
+[node name="curtain_heavy_240" type="Node3D" unique_id=1046773184]
+metadata/size = Vector3(2.4011936, 2.9024467, 0.1424513)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "any")
+metadata/tris = 5760
+metadata/gi = "static"
+metadata/description = "Heavy lined drape 2.4 x 2.9 m, drawn"
+metadata/source = "villa"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=66297964]
+mesh = ExtResource("1_1gi2x")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=1615290542]
+collision_layer = 512
+collision_mask = 0
+metadata/surface = &"fabric"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1251260141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.45, 0)
+shape = SubResource("BoxShape3D_8bfj8")

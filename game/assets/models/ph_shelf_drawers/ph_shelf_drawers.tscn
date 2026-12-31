@@ -1,0 +1,67 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/ph_shelf_drawers/ph_shelf_drawers.res" id="1_iohm6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8bpjy"]
+size = Vector3(1.0743505, 0.7291994, 0.4880846)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_pm53x"]
+size = Vector3(0.038166642, 1.881254, 0.4700657)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6gj15"]
+size = Vector3(0.038166523, 1.881254, 0.4700657)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4ycnu"]
+size = Vector3(1.1289958, 0.020476222, 0.40748885)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lktxd"]
+size = Vector3(1.0717838, 0.017315626, 0.40748885)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rxqf3"]
+size = Vector3(1.1289957, 0.020476103, 0.025912285)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6vecf"]
+size = Vector3(1.1289957, 0.020476103, 0.025912076)
+
+[node name="ph_shelf_drawers" type="Node3D" unique_id=1267920017]
+metadata/size = Vector3(1.1410779, 1.881254, 0.4880846)
+metadata/mount = "floor"
+metadata/tags = PackedStringArray("residence", "level38")
+metadata/tris = 9500
+metadata/gi = "static"
+metadata/description = "1.9 m steel frame cabinet with open shelves and four drawers"
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1966421068]
+mesh = ExtResource("1_iohm6")
+
+[node name="Body" type="StaticBody3D" parent="." unique_id=543848359]
+collision_mask = 0
+metadata/surface = &"wood"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body" unique_id=1817547018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00096970797, 0.7666993, 0)
+shape = SubResource("BoxShape3D_8bpjy")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Body" unique_id=693770240]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5514556, 0.940627, -0.0036109686)
+shape = SubResource("BoxShape3D_pm53x")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Body" unique_id=1604048127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5514557, 0.940627, -0.0036107898)
+shape = SubResource("BoxShape3D_6gj15")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Body" unique_id=1486955514]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00092852116, 1.7463725, -0.0036106259)
+shape = SubResource("BoxShape3D_4ycnu")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Body" unique_id=2042173473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00092843175, 1.4422265, -0.0036106259)
+shape = SubResource("BoxShape3D_lktxd")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="Body" unique_id=1223636968]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00092858076, 1.4418068, 0.17651862)
+shape = SubResource("BoxShape3D_rxqf3")
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="Body" unique_id=2123029519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00092846155, 1.4418068, -0.1837398)
+shape = SubResource("BoxShape3D_6vecf")
