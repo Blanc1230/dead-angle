@@ -20,8 +20,8 @@ As of the preview 0.9.0 (31 December 2026). Nothing here stops a mission from be
 
 ## Performance / 效能
 
-- **The very first start is slow.** The graphics driver translates about two thousand shader variants once. On this Mac that work was done during packaging. On another Mac, or after a large macOS update, expect one to two minutes before the menu and up to one minute more the first time a building is entered. The screen shows the progress.
-- **High does not hold 60 fps in every moment at the full resolution of the panel.** The game recommends Medium on this Mac.
+- **The very first start is slow.** The graphics driver translates about two thousand shader variants once. On a new Mac, or after a large macOS update, expect from one to several minutes before the menu and up to one minute more the first time a building is entered. The screen shows the progress.
+- **High does not hold 60 fps in every moment at the full resolution of the panel.** On a MacBook Pro with M5 the game recommends Medium.
 - **Other programs that use the graphics chip** (rendering, video export) slow the game down more than any setting does.
 - 第一次啟動需要較長時間準備圖形資料；在內建螢幕的原生解析度下，「高」無法在每一刻都維持 60 fps，因此遊戲建議使用「中」。
 
@@ -47,8 +47,8 @@ As of the preview 0.9.0 (31 December 2026). Nothing here stops a mission from be
 
 ## System / 系統
 
-- The app takes about 1.9 GB. Around 300 MB of that are textures in a second format which this Mac does not use; the engine packs both.
-- The app is signed for this Mac only. On another Mac, macOS asks once for permission (System Settings → Privacy & Security → Open Anyway).
+- The app takes about 1.9 GB. Around 300 MB of that are textures in a second format which a Mac with Apple silicon does not use; the engine packs both.
+- The game is not registered with Apple. macOS therefore asks once for permission (System Settings → Privacy & Security → Open Anyway).
 - Apple silicon only, macOS 14 or newer.
 - macOS stops drawing a window that is completely covered by another one. That is by design of the system; the game pauses when it loses the focus.
 - When the game closes, its log can mention a few objects that were released late. It has no effect.

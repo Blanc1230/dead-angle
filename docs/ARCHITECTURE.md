@@ -17,14 +17,14 @@ Tagline: *You never see the entire room.* / 你永遠無法看見房間的全貌
 | `docs/api/` | class reference of the exact engine build. grep it instead of guessing an API |
 
 ## Tools (always use these, never call the engine or Blender directly)
-- `tools/gd import | check | headless | run | perf | editor | export` (see `tools/gd` for help). They hold locks so parallel workers do not corrupt the import cache or overload the Mac.
+- `tools/gd import | check | headless | run | perf | editor | export` (see `tools/gd` for help). They hold locks so that parallel runs do not corrupt the import cache or overload the Mac.
 - `tools/bl script.py args` headless Blender 5.1. `tools/venv/bin/python` has numpy, scipy, pillow, soundfile, imageio-ffmpeg.
 - `tools/gd check -- -- --only=player,weapons` compiles only those folders.
 - Default time limit for a run is 90 s. Keep test scripts under a minute; split long ones and run the parts in parallel.
-- Never leave a game window or process running. Never `pkill` by name: other workers share the machine.
+- Never leave a game window or process running.
 
 ## Rules
-1. Own only the files your task lists. Need something elsewhere? Use the published API; if it is missing, report it rather than editing another owner's file.
+1. Every system lives in its own folder. Need something from another one? Use its published API; if it is missing, extend the API instead of reaching in.
 2. Systems communicate through `Events` signals and the APIs below. No system searches the tree of another one.
 3. Static typing everywhere. Tabs. Compact code. Comments only for why. No file above about 500 lines: split by responsibility.
 4. All sizes in metres, real-world scale. Player capsule radius 0.30, standing 1.80 (eye 1.66), crouched 1.25 (eye 1.10). Doors 0.95 x 2.10 clear, corridors at least 1.4 wide, steps 0.17 x 0.28, ceilings 2.6 to 3.2 unless designed otherwise.
@@ -33,7 +33,6 @@ Tagline: *You never see the entire room.* / 你永遠無法看見房間的全貌
 7. Physics runs at 120 Hz with interpolation. Call `reset_physics_interpolation()` after teleporting. Mouse look is applied in `_process`/`_input`, never delayed to the physics tick.
 8. Budget at 1920x1080 output on the High preset: 16.6 ms GPU, 6 ms CPU with 12 enemies. Shadowed lights visible at once: at most 8. Pool everything spawned in combat.
 9. A thing is finished only when you have run it and looked at the picture. Report what failed or was not tested. Never invent a result.
-10. Do not commit. The lead commits.
 
 ## Physics layers: see `core/layers.gd`
 Sight rays use `Layers.SIGHT` (glass is transparent, curtains are not). Bullets use `Layers.BULLET`. Colliders carry `set_meta("surface", StringName)`; read it through `Surface.of(collider)`.

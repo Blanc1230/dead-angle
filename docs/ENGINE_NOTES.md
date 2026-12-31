@@ -438,7 +438,7 @@ Shaders 4.8: bool constants convert implicitly to float/int; a struct may not sh
 VisualShader LinearToSRGB no longer clamps (4.7). 
 
 PITFALLS
-- Nothing here was run in Godot: the 66 MB editor exceeded the 60 MB research limit. Test the lightmap bake plugin, the export preset and the Finder launch on a trivial scene before building on them.
+- Nothing here was run in Godot. Test the lightmap bake plugin, the export preset and the Finder launch on a trivial scene before building on them.
 - Generated levels: every node must have node.owner = scene_root before baking or saving. LightmapGI silently skips any ownerless child together with its whole subtree.
 - Lightmap baking needs a real editor window. With --headless it fails with BAKE_ERROR_CANT_CREATE_IMAGE.
 - The bake prints 'Done baking lightmaps' even when it failed. Check light_data.get_user_count() and the .exr timestamp instead of the log.
