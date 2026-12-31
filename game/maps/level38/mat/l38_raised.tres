@@ -1,0 +1,68 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_grid.gdshader" id="1_tmu7m"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_d3ewf"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_w38am"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_k8y1b"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linoleum_c.webp" id="5_ph63r"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linoleum_n.webp" id="6_6tgli"]
+
+[resource]
+resource_name = "l38_raised"
+render_priority = 0
+shader = ExtResource("1_tmu7m")
+shader_parameter/tex_c = ExtResource("5_ph63r")
+shader_parameter/tex_n = ExtResource("6_6tgli")
+shader_parameter/mask_macro = ExtResource("3_w38am")
+shader_parameter/mask_wear = ExtResource("4_k8y1b")
+shader_parameter/mask_detail = ExtResource("2_d3ewf")
+shader_parameter/tile = Vector2(1.2, 1.2)
+shader_parameter/tint = Color(0.72, 0.74, 0.76, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = null
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = -0.12
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/turn = null
+shader_parameter/cell = Vector2(0.6, 0.6)
+shader_parameter/cell_origin = null
+shader_parameter/stagger = null
+shader_parameter/joint = 0.0035
+shader_parameter/joint_color = Color(0.05, 0.05, 0.05, 1)
+shader_parameter/joint_rough = 0.8
+shader_parameter/joint_depth = 0.6
+shader_parameter/joint_metal = null
+shader_parameter/bevel = 0.0015
+shader_parameter/cell_tone = 0.05
+shader_parameter/cell_rough = null
+shader_parameter/cell_tilt = 0.004
+shader_parameter/cell_turn = 2
+shader_parameter/cell_shuffle = false
+shader_parameter/anisotropy = null
+shader_parameter/cell_step = null
+shader_parameter/cell_warp = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.04
+shader_parameter/macro_rough = null
+shader_parameter/macro_tint = null
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.05
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.15
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.1
+shader_parameter/dust_color = null
+shader_parameter/hands = null
+shader_parameter/streaks = null
+shader_parameter/scratches = null
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+shader_parameter/tie_grid = null
+shader_parameter/tie_radius = null
+metadata/surface = &"plaster"

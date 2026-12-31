@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/level38/l38_glass.gdshader" id="1_givc8"]
+[ext_resource type="Texture2D" path="res://fx/tex/crack.png" id="2_ypn20"]
+[ext_resource type="Texture2D" path="res://fx/tex/puff_noise.png" id="3_ds6b2"]
+
+[resource]
+resource_name = "l38_facade"
+render_priority = 0
+shader = ExtResource("1_givc8")
+shader_parameter/crack_map = ExtResource("2_ypn20")
+shader_parameter/hits = null
+shader_parameter/hit_count = null
+shader_parameter/grime = ExtResource("3_ds6b2")
+shader_parameter/edge_tint = null
+shader_parameter/body = null
+shader_parameter/absorb = 0.1
+shader_parameter/film = 0.8
+shader_parameter/flat_pane = true

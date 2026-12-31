@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linen_c.webp" id="1_yurjx"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linen_n.webp" id="2_liwrg"]
+
+[resource]
+resource_name = "l38_blind"
+albedo_color = Color(0.5, 0.47, 0.43, 1)
+albedo_texture = ExtResource("1_yurjx")
+metallic_specular = 0.15
+roughness = 0.9
+normal_enabled = true
+normal_scale = 0.4
+normal_texture = ExtResource("2_liwrg")
+backlight_enabled = true
+backlight = Color(0.52, 0.42, 0.3, 1)
+uv1_scale = Vector3(2.2, 2.2, 1)
+metadata/surface = &"fabric"

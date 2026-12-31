@@ -1,0 +1,61 @@
+[gd_resource type="Environment" format=3 uid="uid://dw3bucdcxga0k"]
+
+[ext_resource type="Shader" uid="uid://c7shkbbhefoe0" path="res://shaders/surf_sky.gdshader" id="1_umf0r"]
+[ext_resource type="Texture2D" uid="uid://21c2gvkcw8by" path="res://assets/hdri/kloppenheim_07_puresky.hdr" id="2_r7v0w"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_deb1a"]
+shader = ExtResource("1_umf0r")
+shader_parameter/pano = ExtResource("2_r7v0w")
+shader_parameter/turn = 0.0
+shader_parameter/energy = 0.42
+shader_parameter/flatten = 0.62
+shader_parameter/saturation = 0.62
+shader_parameter/tint = Color(0.78, 0.92, 1, 1)
+shader_parameter/mean_color = Vector3(0.27, 0.31, 0.38)
+shader_parameter/haze_color = Vector3(0.115, 0.145, 0.175)
+shader_parameter/haze_sun = Vector3(0.115, 0.145, 0.175)
+shader_parameter/sun_dir = Vector3(0, 0, -1)
+shader_parameter/sun_focus = 1.0
+shader_parameter/haze_height = 0.16
+shader_parameter/haze_amount = 0.95
+shader_parameter/ground_color = Vector3(0.015, 0.017, 0.018)
+
+[sub_resource type="Sky" id="Sky_g2q70"]
+sky_material = SubResource("ShaderMaterial_deb1a")
+process_mode = 1
+radiance_size = 2
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_g2q70")
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.62, 0.66, 1)
+ambient_light_energy = 0.05
+reflected_light_source = 2
+tonemap_mode = 4
+tonemap_exposure = 1.35
+tonemap_agx_contrast = 1.18
+ssr_enabled = true
+ssr_max_steps = 56
+ssr_fade_in = 0.1
+ssr_depth_tolerance = 0.3
+ssao_enabled = true
+ssao_radius = 0.7
+ssao_intensity = 1.7
+ssao_power = 1.4
+ssao_light_affect = 0.12
+glow_enabled = true
+glow_intensity = 0.28
+glow_strength = 0.9
+glow_hdr_threshold = 1.4
+fog_enabled = true
+fog_light_color = Color(0.3, 0.36, 0.38, 1)
+fog_light_energy = 0.22
+fog_density = 0.006
+fog_sky_affect = 0.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.006
+volumetric_fog_length = 40.0
+volumetric_fog_sky_affect = 0.0
+metadata/bake_sky = Color(0.52, 0.68, 0.92, 1)
+metadata/bake_sky_energy = 0.2

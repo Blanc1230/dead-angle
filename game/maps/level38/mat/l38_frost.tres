@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://maps/level38/l38_frost.gdshader" id="1_6g7r4"]
+[ext_resource type="Texture2D" path="res://fx/tex/crack.png" id="2_75hh5"]
+[ext_resource type="Texture2D" path="res://fx/tex/puff_noise.png" id="3_q62b7"]
+
+[resource]
+resource_name = "l38_frost"
+render_priority = 0
+shader = ExtResource("1_6g7r4")
+shader_parameter/crack_map = ExtResource("2_75hh5")
+shader_parameter/hits = null
+shader_parameter/hit_count = null
+shader_parameter/grime = ExtResource("3_q62b7")
+shader_parameter/mode = null
+shader_parameter/band = null
+shader_parameter/half_height = null
+shader_parameter/film_color = null
+shader_parameter/through = null

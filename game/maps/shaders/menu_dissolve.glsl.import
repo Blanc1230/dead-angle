@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bopp1r41l36s7"
+path="res://.godot/imported/menu_dissolve.glsl-5147145c038bf4a901de2cc1149ed1eb.res"
+
+[deps]
+
+source_file="res://maps/shaders/menu_dissolve.glsl"
+dest_files=["res://.godot/imported/menu_dissolve.glsl-5147145c038bf4a901de2cc1149ed1eb.res"]
+
+[params]
+

@@ -1,0 +1,68 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_grid.gdshader" id="1_4l14w"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_p7fga"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_aj4nb"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_71jds"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linoleum_c.webp" id="5_dra2y"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/linoleum_n.webp" id="6_diaqi"]
+
+[resource]
+resource_name = "w17_vinyl_theatre"
+render_priority = 0
+shader = ExtResource("1_4l14w")
+shader_parameter/tex_c = ExtResource("5_dra2y")
+shader_parameter/tex_n = ExtResource("6_diaqi")
+shader_parameter/mask_macro = ExtResource("3_aj4nb")
+shader_parameter/mask_wear = ExtResource("4_71jds")
+shader_parameter/mask_detail = ExtResource("2_p7fga")
+shader_parameter/tile = Vector2(1.7, 1.7)
+shader_parameter/tint = Color(0.47, 0.52, 0.5, 1)
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = null
+shader_parameter/rough_scale = 0.6
+shader_parameter/rough_add = null
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/turn = null
+shader_parameter/cell = Vector2(1.6, 30)
+shader_parameter/cell_origin = null
+shader_parameter/stagger = null
+shader_parameter/joint = 0.005
+shader_parameter/joint_color = Color(0.349, 0.3765, 0.3529, 1)
+shader_parameter/joint_rough = 0.45
+shader_parameter/joint_depth = -0.35
+shader_parameter/joint_metal = null
+shader_parameter/bevel = 0.003
+shader_parameter/cell_tone = 0.035
+shader_parameter/cell_rough = null
+shader_parameter/cell_tilt = 0.001
+shader_parameter/cell_turn = null
+shader_parameter/cell_shuffle = null
+shader_parameter/anisotropy = null
+shader_parameter/cell_step = null
+shader_parameter/cell_warp = null
+shader_parameter/macro_size = null
+shader_parameter/macro_tone = 0.1
+shader_parameter/macro_rough = 0.3
+shader_parameter/macro_tint = null
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.05
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.5
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.25
+shader_parameter/dust_color = null
+shader_parameter/hands = null
+shader_parameter/streaks = null
+shader_parameter/scratches = 0.9
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = null
+shader_parameter/puddles = null
+shader_parameter/rain = null
+shader_parameter/tie_grid = null
+shader_parameter/tie_radius = null
+metadata/surface = &"vinyl"

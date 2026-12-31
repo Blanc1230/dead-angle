@@ -1,0 +1,57 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/surf_layered.gdshader" id="1_3ralw"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_detail.webp" id="2_cybfr"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_macro.webp" id="3_cronu"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/mask_wear.webp" id="4_cpx4y"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/asphalt_c.webp" id="5_funf2"]
+[ext_resource type="Texture2D" path="res://assets/textures/surf/asphalt_n.webp" id="6_8nhqu"]
+
+[resource]
+resource_name = "w17_asphalt"
+render_priority = 0
+shader = ExtResource("1_3ralw")
+shader_parameter/tex_c = ExtResource("5_funf2")
+shader_parameter/tex_n = ExtResource("6_8nhqu")
+shader_parameter/mask_macro = ExtResource("3_cronu")
+shader_parameter/mask_wear = ExtResource("4_cpx4y")
+shader_parameter/mask_detail = ExtResource("2_cybfr")
+shader_parameter/tile = Vector2(2.4, 2.4)
+shader_parameter/tint = null
+shader_parameter/tint_by_mask = null
+shader_parameter/normal_scale = 1.7
+shader_parameter/rough_scale = null
+shader_parameter/rough_add = null
+shader_parameter/metallic = null
+shader_parameter/specular = null
+shader_parameter/shift_tiling = null
+shader_parameter/turn = null
+shader_parameter/anisotropy = null
+shader_parameter/sheen = null
+shader_parameter/macro_size = 7.0
+shader_parameter/macro_tone = 0.12
+shader_parameter/macro_rough = null
+shader_parameter/macro_tint = null
+shader_parameter/detail_size = null
+shader_parameter/detail_normal = 0.25
+shader_parameter/detail_tone = null
+shader_parameter/grime = 0.0
+shader_parameter/grime_height = null
+shader_parameter/grime_color = null
+shader_parameter/dust = 0.0
+shader_parameter/dust_color = null
+shader_parameter/hands = null
+shader_parameter/streaks = null
+shader_parameter/scratches = null
+shader_parameter/edge_wear = null
+shader_parameter/edge_color = null
+shader_parameter/edge_metal = null
+shader_parameter/wetness = 0.38
+shader_parameter/puddles = 0.3
+shader_parameter/rain = 0.0
+shader_parameter/band_height = null
+shader_parameter/band_tint = null
+shader_parameter/band_line = null
+shader_parameter/band_line_tint = null
+shader_parameter/band_gloss = null
+metadata/surface = &"wet"

@@ -1,0 +1,51 @@
+[gd_resource type="Environment" format=3 uid="uid://bh7w5jrp1q8ac"]
+
+[ext_resource type="Shader" uid="uid://3ksjqc8qy7o3" path="res://maps/shaders/arch_night_sky.gdshader" id="1_n8pow"]
+[ext_resource type="Texture2D" uid="uid://c5ky5dmw352ej" path="res://assets/textures/surf/mask_macro.webp" id="2_rhmos"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_o3opt"]
+shader = ExtResource("1_n8pow")
+shader_parameter/top = Color(0.075, 0.1, 0.14, 1)
+shader_parameter/horizon = Color(0.16, 0.2, 0.25, 1)
+shader_parameter/cloud_dark = Color(0.045, 0.06, 0.085, 1)
+shader_parameter/noise = ExtResource("2_rhmos")
+
+[sub_resource type="Sky" id="Sky_nn1dt"]
+sky_material = SubResource("ShaderMaterial_o3opt")
+process_mode = 1
+radiance_size = 2
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_nn1dt")
+ambient_light_source = 2
+ambient_light_color = Color(0.45, 0.55, 0.68, 1)
+ambient_light_energy = 0.03
+reflected_light_source = 2
+tonemap_mode = 4
+tonemap_exposure = 1.35
+tonemap_agx_contrast = 1.18
+ssr_enabled = true
+ssr_max_steps = 56
+ssr_fade_in = 0.1
+ssr_depth_tolerance = 0.3
+ssao_enabled = true
+ssao_radius = 0.7
+ssao_intensity = 1.6
+ssao_power = 1.4
+ssao_light_affect = 0.1
+glow_enabled = true
+glow_intensity = 0.32
+glow_strength = 0.9
+glow_hdr_threshold = 1.2
+fog_enabled = true
+fog_light_color = Color(0.1, 0.13, 0.165, 1)
+fog_light_energy = 0.75
+fog_density = 0.0075
+fog_sky_affect = 0.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.006
+volumetric_fog_length = 40.0
+volumetric_fog_sky_affect = 0.0
+metadata/bake_sky = Color(0.55, 0.68, 0.88, 1)
+metadata/bake_sky_energy = 0.15
